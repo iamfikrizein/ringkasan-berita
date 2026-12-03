@@ -1,0 +1,97 @@
+{
+ "t": 1796308967.7990892,
+ "model": "gemini-3.5-flash-lite",
+ "items": [
+  {
+   "title": "Danantara Jalani Uji Tuntas untuk Jadi Pemegang Saham BEI",
+   "publisher": "CNN Indonesia",
+   "ts": 1796305406.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261203203923-92-1434778/danantara-jalani-uji-tuntas-untuk-jadi-pemegang-saham-bei",
+   "cat": "saham",
+   "poin": [
+    "Badan Pengelola Investasi Danantara sedang melakukan uji tuntas bersama PT Bursa Efek Indonesia.",
+    "Langkah tersebut dilakukan untuk mempersiapkan Danantara menjadi calon pemegang saham bursa dalam proses demutualisasi.",
+    "Ketentuan pemegang saham bursa diatur dalam POJK Nomor 13 Tahun 2026 dan UU P2SK."
+   ],
+   "penting": "Proses demutualisasi dan perubahan status kepemilikan BEI melibatkan regulasi baru serta pengawasan khusus terhadap potensi benturan kepentingan."
+  },
+  {
+   "title": "IHSG Lesu ke 5.413 Sore Ini, 333 Saham Merah",
+   "publisher": "CNN Indonesia",
+   "ts": 1796290383.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261203162749-92-1434671/ihsg-lesu-ke-5413-sore-ini-333-saham-merah",
+   "cat": "saham",
+   "poin": [
+    "Indeks Harga Saham Gabungan ditutup melemah 21,44 poin ke level 5.413 pada perdagangan Kamis sore.",
+    "Total transaksi investor mencapai Rp9,85 triliun dengan volume perdagangan sebanyak 25,02 miliar saham.",
+    "Tercatat sebanyak 294 saham menguat, 333 saham terkoreksi, dan 202 saham berada dalam posisi stagnan."
+   ],
+   "penting": "Pergerakan IHSG yang terkoreksi merefleksikan dinamika transaksi harian di pasar saham domestik di tengah variasi bursa global."
+  },
+  {
+   "title": "Prabowo: Di Tengah Banjir-Kebakaran Hutan, Ekonomi RI Tumbuh 5,4%",
+   "publisher": "CNN Indonesia",
+   "ts": 1796307136.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261203210835-532-1434783/prabowo-di-tengah-banjir-kebakaran-hutan-ekonomi-ri-tumbuh-54",
+   "cat": "makro",
+   "poin": [
+    "Presiden Prabowo Subianto menyatakan perekonomian Indonesia tetap tumbuh di kisaran 5,2 hingga 5,4 persen.",
+    "Pertumbuhan tersebut dicapai di tengah berbagai bencana alam yang melanda negara selama dua tahun terakhir.",
+    "Pemerintah menaikkan batas usia rekrutmen pekerja Koperasi Desa/Kelurahan Merah Putih menjadi 18 hingga 35 tahun."
+   ],
+   "penting": "Data pencapaian pertumbuhan ekonomi nasional menjadi indikator fundamental makro yang diperhatikan pelaku pasar dalam membaca iklim investasi."
+  },
+  {
+   "title": "Amerika Gagal Deteksi Drone Iran, 6 Tentara Tewas",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796291184.0,
+   "link": "https://www.cnbcindonesia.com/news/20261203143215-4-790880/amerika-gagal-deteksi-drone-iran-6-tentara-tewas",
+   "cat": "global",
+   "poin": [
+    "Enam tentara Amerika Serikat tewas akibat serangan drone Iran di Kuwait yang gagal dideteksi pertahanan udara.",
+    "Penyelidikan internal Pentagon mengungkapkan tidak ada satu pun sensor yang mendeteksi kedatangan drone tersebut.",
+    "Serangan di Pelabuhan Shuaiba pada 1 Maret itu juga melukai 30 personel militer lainnya."
+   ],
+   "penting": "Eskalasi geopolitik dan gangguan keamanan di wilayah operasional militer global berdampak langsung pada stabilitas sentimen pasar keuangan internasional."
+  },
+  {
+   "title": "Harga Bitcoin Anjlok 14,52%, Ini Pemicunya",
+   "publisher": "Liputan6",
+   "ts": 1796301677.0,
+   "link": "https://www.liputan6.com/bisnis/read/8347959/harga-bitcoin-anjlok-1452-ini-pemicunya",
+   "cat": "kripto",
+   "poin": [
+    "Harga Bitcoin anjlok 14,52 persen ke kisaran US$52.341 atau setara Rp964,69 juta pada Kamis.",
+    "Sejumlah perusahaan teknologi besar turut mendukung imbauan percepatan enkripsi tahan komputer kuantum tersebut.",
+    "Kondisi ini memicu kekhawatiran pasar terhadap potensi kerentanan teknologi dasar yang melindungi aset kripto."
+   ],
+   "penting": "Perubahan kebijakan keamanan siber dan teknologi enkripsi global mempengaruhi tingkat kepercayaan serta valuasi harga pada aset digital."
+  },
+  {
+   "title": "Perdana! 100 Barel Minyak dari Sumur Rakyat Aceh Mengalir ke Pertamina",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796297401.0,
+   "link": "https://www.cnbcindonesia.com/news/20261203161748-4-790935/perdana-100-barel-minyak-dari-sumur-rakyat-aceh-mengalir-ke-pertamina",
+   "cat": "komoditas",
+   "poin": [
+    "Badan Pengelola Migas Aceh mencatat pengiriman perdana 100 barel minyak sumur rakyat ke PT Pertamina.",
+    "Pengiriman mengacu pada Peraturan Menteri ESDM Nomor 14 Tahun 2025 untuk tata kelola sumur masyarakat.",
+    "Hasil uji laboratorium menunjukkan minyak mentah tersebut memenuhi spesifikasi teknis Pertamina dengan kadar air 0,1%."
+   ],
+   "penting": "Implementasi regulasi baru dalam tata kelola energi domestik memberikan kepastian hukum bagi distribusi hasil produksi sektor hulu migas."
+  },
+  {
+   "title": "Asing Beralih Ke SBN, Peringkat Utang Kunci Stabilitas Ekonomi 2027",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796301012.0,
+   "link": "https://www.cnbcindonesia.com/news/20261203191612-8-790992/asing-beralih-ke-sbn-peringkat-utang-kunci-stabilitas-ekonomi-2027",
+   "cat": "makro",
+   "poin": [
+    "Arus dana asing dilaporkan beralih dari pasar saham ke Surat Berharga Negara di pasar keuangan Indonesia.",
+    "Pergeseran tersebut menunjukkan investor asing masih mempertahankan minat pada instrumen aset domestik.",
+    "Sikap selektif investor asing diambil di tengah kondisi ketidakpastian yang melanda pasar modal."
+   ],
+   "penting": "Pola perpindahan alokasi portofolio asing antar instrumen domestik mencerminkan tingkat kehati-hatian investor dalam membaca risiko makroekonomi."
+  }
+ ]
+}
