@@ -1,0 +1,25 @@
+name: Ringkasan berita
+on:
+  schedule:            # UTC; WIB = UTC+7 → 16.47, 17.17, 17.47 (feed dibuat 18.15)
+    - cron: "47 9 * * *"
+    - cron: "17 10 * * *"
+    - cron: "47 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ringkasan
+jobs:
+  ringkas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m venv /tmp/v && /tmp/v/bin/pip install -q -r requirements.txt
+      - run: /tmp/v/bin/python ringkas.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add digest.json
+          git diff --cached --quiet || (git commit -qm "Ringkasan $(TZ=Asia/Jakarta date '+%d/%m/%Y %H:%M') WIB" && git push -q)
