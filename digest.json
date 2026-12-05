@@ -1,97 +1,97 @@
 {
- "t": 1796412579.7403474,
+ "t": 1796495196.3630679,
  "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "BEI uji coba pemanfaatan AI untuk pengawasan pasar modal",
-   "publisher": "Antara",
-   "ts": 1796394282.0,
-   "link": "https://www.antaranews.com/berita/5899747/bei-uji-coba-pemanfaatan-ai-untuk-pengawasan-pasar-modal",
+   "title": "Daftar 10 Saham Top Gainers Sepekan, Ada BREN hingga EPMT",
+   "publisher": "Liputan6",
+   "ts": 1796479106.0,
+   "link": "https://www.liputan6.com/bisnis/read/8349063/daftar-10-saham-top-gainers-sepekan-ada-bren-hingga-epmt",
    "cat": "saham",
    "poin": [
-    "Bursa Efek Indonesia menguji coba kecerdasan buatan untuk fungsi pencatatan dan pengawasan pasar modal sejak 2025.",
-    "Direktur Utama BEI Jeffrey Hendrik menargetkan teknologi tersebut diimplementasikan secara lebih luas pada awal 2027 mendatang.",
-    "Pemanfaatan AI dipakai memverifikasi laporan free float serta mendeteksi dugaan manipulasi perdagangan saham di bursa."
+    "IHSG melesat 1,35% ke level 5.410,68 sepekan dengan kapitalisasi pasar BEI menembus Rp 9.092 triliun.",
+    "Rata-rata nilai transaksi harian melonjak 23,30% menjadi Rp 11,82 triliun meskipun volume harian turun 2,64%.",
+    "Kenaikan indeks didorong oleh mayoritas sektor, dipimpin penguatan sektor infrastruktur sebesar 4,62%."
    ],
-   "penting": "Peningkatan efektivitas pengawasan bursa melalui AI memengaruhi transparansi data emiten serta tingkat kepercayaan pemodal di pasar saham domestik."
+   "penting": "Data penguatan indeks dan saham penggerak ini mencerminkan dinamika likuiditas serta perputaran modal di bursa saham domestik."
   },
   {
-   "title": "Tutup Pekan, IHSG Melemah ke 5.410",
-   "publisher": "CNN Indonesia",
-   "ts": 1796376776.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261204162933-92-1435092/tutup-pekan-ihsg-melemah-ke-5410",
+   "title": "Daftar 10 Saham Top Losers Sepekan saat IHSG Melompat 1,3%",
+   "publisher": "Liputan6",
+   "ts": 1796478276.0,
+   "link": "https://www.liputan6.com/bisnis/read/8349030/daftar-10-saham-top-losers-sepekan-saat-ihsg-melompat-13",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup melemah tipis 0,05 persen atau turun 2,45 poin ke level 5.410 pada Jumat.",
-    "Nilai transaksi harian bursa mencapai Rp6,67 triliun dengan volume perdagangan tercatat sebanyak 17,76 miliar saham.",
-    "Pelemahan dipicu penurunan sembilan sektor dengan koreksi terdalam pada sektor teknologi sebesar 2,40 persen."
+    "Di tengah penguatan IHSG 1,3%, sejumlah saham mencatat penurunan harga signifikan sepanjang pekan perdagangan.",
+    "Saham AIMS menjadi top loser terdalam setelah anjlok 27,63% ke harga Rp 550 per saham.",
+    "Pelemahan signifikan juga dialami saham MMIX sebesar 16,78% dan PTSP yang merosot 16,12%."
    ],
-   "penting": "Pergerakan IHSG dan dominasi koreksi saham sektoral mencerminkan arah arus modal serta sentimen transaksi investor di pasar domestik."
+   "penting": "Informasi saham terkoreksi membantu investor memantau volatilitas harga serta risiko penurunan di tengah tren pasar yang menghijau."
   },
   {
-   "title": "Sampah Pertamina Eco RunFest 2026 Bakal Diolah Jadi Bernilai Ekonomi",
+   "title": "OJK Kembangkan Aplikasi Lacak Aliran Dana Telusuri Scam",
    "publisher": "CNN Indonesia",
-   "ts": 1796393424.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261204203646-85-1435202/sampah-pertamina-eco-runfest-2026-bakal-diolah-jadi-bernilai-ekonomi",
+   "ts": 1796479903.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261205210759-78-1435417/ojk-kembangkan-aplikasi-lacak-aliran-dana-telusuri-scam",
    "cat": "makro",
    "poin": [
-    "PT Pertamina Persero berkomitmen mengolah seluruh sampah ajang lari Pertamina Eco RunFest 2026 menjadi produk bernilai ekonomi.",
-    "Penyelenggara menerapkan prinsip nol sampah ke TPA melalui kolaborasi bersama Rekosistem dari pra-acara hingga kegiatan selesai.",
-    "Sebanyak 966,6 kilogram sampah telah terkumpul dan jersi peserta diproduksi dari 2,5 ton daur ulang botol plastik."
+    "OJK mengembangkan aplikasi anti-scam dan National Fraud Portal Money Trail guna mempercepat penanganan penipuan keuangan.",
+    "Sistem baru ini berfungsi mendeteksi penipuan sejak dini, menelusuri transaksi, dan mempercepat pengembalian dana korban.",
+    "Melalui Indonesia Anti-Scam Center, sebanyak 792.397 rekening dan dana Rp950,98 miliar telah berhasil diblokir."
    ],
-   "penting": "Inisiatif sirkular ekonomi BUMN menjadi rujukan penerapan praktik operasional ramah lingkungan dan prinsip keberlanjutan bagi pelaku korporasi."
+   "penting": "Inisiatif pengawasan ini memengaruhi tingkat keamanan transaksi dana serta perlindungan hukum bagi nasabah di industri keuangan digital."
   },
   {
-   "title": "AS Mendadak Kirim 500 Pasukan Asing ke Gaza, Mau Apa?",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796396280.0,
-   "link": "https://www.cnbcindonesia.com/news/20261204173025-4-791259/as-mendadak-kirim-500-pasukan-asing-ke-gaza-mau-apa",
+   "title": "Bitcoin Rontok ke Bawah US$48 Ribu, Dihantam Alarm Kuantum Raksasa AS",
+   "publisher": "CNN Indonesia",
+   "ts": 1796491854.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261205185633-92-1435397/bitcoin-rontok-ke-bawah-us-48-ribu-dihantam-alarm-kuantum-raksasa-as",
    "cat": "global",
    "poin": [
-    "Militer Amerika Serikat mengumumkan rencana pengiriman hingga 500 personel pasukan internasional ke Jalur Gaza akhir Januari nanti.",
-    "Komandan ISF Jasper Jeffers menyatakan kesepakatan kontribusi personel telah dicapai bersama Maroko, Kosovo, dan Albania.",
-    "Pengerahan ini merupakan bagian realisasi rencana perdamaian yang didorong Presiden Amerika Serikat Donald Trump untuk menstabilkan kawasan."
+    "Kapitalisasi pasar Bitcoin menyusut ke US$960 miliar setelah anjlok 17,1% sepekan dan 48% secara bulanan.",
+    "Penurunan dipicu pernyataan delapan korporasi teknologi AS mengenai desakan adopsi standar kriptografi pascakuantum.",
+    "Gedung Putih dan NSA turut mendesak percepatan sistem keamanan data terkait temuan riset kecerdasan buatan."
    ],
-   "penting": "Perkembangan situasi geopolitik di Timur Tengah dapat memengaruhi volatilitas harga komoditas energi global dan sentimen risiko investor."
+   "penting": "Perkembangan komputasi kuantum menjadi faktor risiko teknologi yang memengaruhi sentimen pasar dan valuasi aset kripto global."
   },
   {
-   "title": "2 Raja Kripto Pinjamkan Rp7,1 Triliun ke Trump Media, Bayar Utang BTC",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796391600.0,
-   "link": "https://www.cnbcindonesia.com/tech/20261204092050-37-791121/2-raja-kripto-pinjamkan-rp71-triliun-ke-trump-media-bayar-utang-btc",
+   "title": "Bitcoin Anjlok 28% Sepekan, Ancaman Komputer Kuantum Bikin Investor Ketar-ketir",
+   "publisher": "Liputan6",
+   "ts": 1796469651.0,
+   "link": "https://www.liputan6.com/bisnis/read/8349012/bitcoin-anjlok-28-sepekan-ancaman-komputer-kuantum-bikin-investor-ketar-ketir",
    "cat": "kripto",
    "poin": [
-    "Coinbase dan Blockchain.com patungan menyalurkan pinjaman Rp7,1 triliun kepada Trump Media & Technology Group milik Donald Trump.",
-    "Coinbase meminjamkan US$250 juta beragun bitcoin, sementara Blockchain.com mengucurkan US$200 juta dengan bunga 8,15 persen per tahun.",
-    "Fasilitas pembiayaan ini digunakan melunasi utang jatuh tempo senilai US$883,5 juta di tengah penurunan harga Bitcoin 30 persen."
+    "Harga Bitcoin anjlok 28,09% dalam sepekan ke level US$42.548 seiring kekhawatiran ancaman teknologi komputer kuantum.",
+    "Ethereum turut tertekan dengan pelemahan 15,92% sepekan menjadi US$1.386 per keping.",
+    "NSA memaparkan model kecerdasan buatan OpenAI dan Anthropic menemukan titik lemah pada prinsip matematika kriptografi daring."
    ],
-   "penting": "Keterikatan industri kripto dengan pendanaan korporasi politik menjadi perhatian pasar terkait regulasi dan likuiditas aset digital."
+   "penting": "Isu kerentanan kriptografi mendasari fluktuasi harga kripto karena berkaitan langsung dengan keamanan aset digital investor."
   },
   {
-   "title": "EUDR Berlaku 30 Desember, RI dan Negara Produsen CPO Bikin Satgas",
+   "title": "Petani di Jawa Tengah Temukan Emas 16 Kg di Sawah, Begini Nasibnya",
    "publisher": "CNBC Indonesia",
-   "ts": 1796375170.0,
-   "link": "https://www.cnbcindonesia.com/news/20261204155059-4-791219/eudr-berlaku-30-desember-ri-negara-produsen-cpo-bikin-satgas",
+   "ts": 1796472058.0,
+   "link": "https://www.cnbcindonesia.com/market/20261205171958-17-791380/petani-di-jawa-tengah-temukan-emas-16-kg-di-sawah-begini-nasibnya",
    "cat": "komoditas",
    "poin": [
-    "Negara produsen kelapa sawit dalam CPOPC sepakat membentuk gugus tugas menghadapi regulasi deforestasi Uni Eropa atau EUDR.",
-    "Menko Perekonomian Airlangga Hartarto menyatakan gugus tugas dibentuk menjelang pemberlakuan resmi aturan EUDR pada 30 Desember 2026.",
-    "Satuan tugas bertugas melakukan advokasi, konsultasi mendalam, dan menyediakan tenaga ahli guna menjamin perlakuan setara bagi produsen."
+    "Petani Klaten menemukan artefak emas seberat 16 kilogram saat menggali tanah irigasi pada 17 Oktober 1990.",
+    "Temuan yang dikenal sebagai Harta Karun Wonoboyo ini merupakan penemuan arkeologi emas terbesar di Indonesia.",
+    "Koleksi tersebut mencakup guci, 97 gelang, 22 mangkuk, 11 cincin, hingga koin bertuliskan Saragi Diah Bunga."
    ],
-   "penting": "Kelanjutan implementasi EUDR memengaruhi kepatuhan operasional emiten perkebunan serta prospek ekspor komoditas sawit Indonesia ke pasar global."
+   "penting": "Catatan sejarah ini memperlihatkan fungsi emas sejak era kuno sebagai instrumen transaksi ekonomi bernilai besar dan aset berharga."
   },
   {
-   "title": "Temukan Logam Tanah Jarang US$ 200 Miliar, RI Bidik Investor Global",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796395205.0,
-   "link": "https://www.cnbcindonesia.com/news/20261204193848-4-791291/temukan-logam-tanah-jarang-us--200-miliar-ri-bidik-investor-global",
-   "cat": "global",
+   "title": "Transaksi Lebih Fleksibel, I Love Emas Buka Layanan 24 Jam di Jakbar",
+   "publisher": "detikFinance",
+   "ts": 1796481235.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8784953/transaksi-lebih-fleksibel-i-love-emas-buka-layanan-24-jam-di-jakbar",
+   "cat": "komoditas",
    "poin": [
-    "Presiden Prabowo Subianto mengumumkan temuan cadangan baru logam tanah jarang senilai US$200 miliar atau sekitar Rp3.680 triliun.",
-    "Indonesia juga mendeteksi potensi cadangan sumber daya alam tembaga dan emas di lokasi lain senilai US$300 miliar.",
-    "Pernyataan tersebut disampaikan dalam pidato pembukaan New Asia Forum 2026 di Nusa Dua, Badung, Bali."
+    "PT Muara Logam Indonesia meluncurkan operasional gerai I Love Emas selama 24 jam di Jakarta Barat.",
+    "Fasilitas nonstop di Sky Terrace Lagoon Condo ini dihadirkan guna memfasilitasi transaksi jual-beli emas tanpa batasan waktu.",
+    "Perusahaan menyediakan tenaga profesional dan pengamanan khusus untuk menjamin kenyamanan transaksi pada malam hari."
    ],
-   "penting": "Potensi valuasi cadangan mineral baru berdampak terhadap kebijakan hilirisasi nasional dan arah investasi sektor pertambangan Indonesia ke depan."
+   "penting": "Perluasan jam operasional toko emas fisik memengaruhi fleksibilitas dan akses pencairan aset fisik bagi para pemilik emas."
   }
  ]
 }
