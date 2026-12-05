@@ -1,6 +1,6 @@
 {
- "t": 1796496585.4114814,
- "model": "gemini-3.8-flash",
+ "t": 1796497240.7608159,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Daftar 10 Saham Top Gainers Sepekan, Ada BREN hingga EPMT",
@@ -9,11 +9,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8349063/daftar-10-saham-top-gainers-sepekan-ada-bren-hingga-epmt",
    "cat": "saham",
    "poin": [
-    "IHSG menguat 1,35% menuju level 5.410,68 dalam sepekan perdagangan dengan kapitalisasi pasar menyentuh Rp 9.092 triliun.",
-    "Rata-rata nilai transaksi harian bursa melompat 23,30% mencapai Rp 11,82 triliun di tengah kenaikan mayoritas sektor saham.",
-    "Saham PT Futura Energi Global Tbk (FUTR) memimpin kenaikan tertinggi setelah melonjak 79,63% ke harga Rp 194 per saham."
+    "IHSG menguat 1,35% ke level 5.410,68 pada periode 30 November hingga 4 Desember 2026.",
+    "Nilai kapitalisasi pasar BEI naik 1,33% menyentuh angka Rp 9.092 triliun dengan rata-rata transaksi harian Rp 11,82 triliun.",
+    "Penguatan indeks ditopang oleh mayoritas sektor bursa yang dipimpin kenaikan sektor infrastruktur sebesar 4,62%."
    ],
-   "penting": "Data pergerakan indeks dan daftar saham pencetak keuntungan tertinggi mencerminkan likuiditas pasar serta rotasi minat pelaku modal mingguan."
+   "penting": "Data pergerakan indeks dan saham top gainers memperlihatkan sektor serta emiten yang paling aktif mendorong pergerakan IHSG mingguan."
   },
   {
    "title": "Daftar 10 Saham Top Losers Sepekan saat IHSG Melompat 1,3%",
@@ -22,11 +22,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8349030/daftar-10-saham-top-losers-sepekan-saat-ihsg-melompat-13",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan terkoreksi di sejumlah sektor meski secara mingguan naik 1,3% ke level 5.410,68.",
-    "Sektor saham teknologi mencatatkan penurunan terdalam sebesar 2,83%, disusul sektor kesehatan dan properti yang melemah 1,46%.",
-    "Saham PT Artha Mahiya Investama Tbk (AIMS) memimpin pelemahan setelah anjlok 27,63% menjadi Rp 550 per saham."
+    "Sejumlah saham mengalami pelemahan signifikan di saat IHSG menguat 1,3% ke level 5.410,68 sepekan lalu.",
+    "Koreksi pasar terdalam terjadi pada sektor teknologi sebesar 2,83%, serta sektor kesehatan dan properti yang masing-masing terpangkas 1,46%.",
+    "Saham AIMS mencatatkan penurunan terbesar mingguan hingga terperosok 27,63% menuju harga Rp 550 per saham."
    ],
-   "penting": "Informasi saham berkinerja terburuk membantu investor mengidentifikasi dinamika penurunan harga dan meninjau risiko portofolio secara berkala."
+   "penting": "Daftar saham top losers menunjukkan volatilitas dan risiko penurunan harga emiten tertentu meski indeks saham utama sedang menguat."
   },
   {
    "title": "OJK Kembangkan Aplikasi Lacak Aliran Dana Telusuri Scam",
@@ -35,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261205210759-78-1435417/ojk-kembangkan-aplikasi-lacak-aliran-dana-telusuri-scam",
    "cat": "makro",
    "poin": [
-    "OJK merancang aplikasi anti-scam serta portal pelacakan aliran dana otomatis untuk menangani kejahatan keuangan secara cepat.",
-    "Teknologi ini difokuskan guna mendeteksi ancaman penipuan, memblokir rekening perbankan, dan mengefektifkan pengembalian dana korban tindak kejahatan.",
-    "Lembaga IASC telah menerima 780.706 laporan penipuan sekaligus memfasilitasi pembekuan terhadap 792.397 rekening mencurigakan."
+    "OJK mengembangkan aplikasi anti-scam dan National Fraud Portal Money Trail untuk mencegah kejahatan di sektor jasa keuangan.",
+    "Sistem ini dirancang untuk mendeteksi penipuan sebelum transaksi dan mempercepat penelusuran aliran dana korban kejahatan finansial.",
+    "Satuan IASC bentukan OJK bersama 21 kementerian dan lembaga telah menerima lebih dari 780.706 laporan penipuan."
    ],
-   "penting": "Inisiatif pengawasan transaksi digital menjadi referensi bagi pelaku pasar terkait mekanisme perlindungan aset serta penanganan risiko fraud perbankan."
+   "penting": "Penguatan sistem pelacakan dana dan anti-scam mempengaruhi tingkat keamanan serta perlindungan modal investor dalam bertransaksi di sektor keuangan."
   },
   {
    "title": "Bitcoin Rontok ke Bawah US$48 Ribu, Dihantam Alarm Kuantum Raksasa AS",
@@ -48,11 +48,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261205185633-92-1435397/bitcoin-rontok-ke-bawah-us-48-ribu-dihantam-alarm-kuantum-raksasa-as",
    "cat": "global",
    "poin": [
-    "Harga Bitcoin tergelincir di bawah US$ 48 ribu pada Jumat, menyentuh US$ 47.947 dengan kapitalisasi pasar US$ 960 miliar.",
-    "Pelemahan aset kripto ini mencapai 17,1% sepekan dan menghapus reli kenaikan harga di atas US$ 61 ribu.",
-    "Penurunan dipicu peringatan bersama delapan korporasi teknologi Amerika Serikat mengenai ancaman komputasi kuantum terhadap keamanan enkripsi."
+    "Aset kripto ini sempat diperdagangkan di posisi US$ 47.947 dengan kapitalisasi pasar menyusut menjadi US$ 960 miliar.",
+    "Penurunan tersebut memperdalam kejatuhan Bitcoin yang telah melemah 17,1% dalam sepekan dan 48% dalam sebulan terakhir.",
+    "Aksi jual terjadi setelah delapan raksasa teknologi dan pejabat AS memperingatkan kerentanan enkripsi terhadap ancaman komputasi kuantum."
    ],
-   "penting": "Peringatan keamanan sistem komputasi berpotensi memengaruhi persepsi risiko pelaku pasar terhadap ketahanan teknologi instrumen aset kripto global."
+   "penting": "Isu keamanan kriptografi akibat komputasi kuantum menjadi faktor teknologikal yang mempengaruhi valuasi dan risiko aset kripto secara global."
   },
   {
    "title": "Bitcoin Anjlok 28% Sepekan, Ancaman Komputer Kuantum Bikin Investor Ketar-ketir",
@@ -61,11 +61,24 @@
    "link": "https://www.liputan6.com/bisnis/read/8349012/bitcoin-anjlok-28-sepekan-ancaman-komputer-kuantum-bikin-investor-ketar-ketir",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin merosot 28,09% dalam sepekan menuju US$ 42.548, sementara Ethereum terkoreksi 15,92% menjadi US$ 1.386.",
-    "Koreksi menyusul peringatan NSA mengenai potensi kerentanan prinsip matematika pengamanan internet terhadap teknologi komputer kuantum masa depan.",
-    "NSA mencatat model kecerdasan buatan OpenAI dan Anthropic telah mendeteksi kelemahan pada sistem kriptografi yang ada saat ini."
+    "Harga Bitcoin merosot 28,09% dalam sepekan hingga menyentuh US$ 42.548 per koin pada Sabtu, 5 Desember 2026.",
+    "Pada periode yang sama, harga kripto Ethereum juga tergelincir 15,92% menuju posisi US$ 1.386 per koin.",
+    "Pelemahan dipicu temuan model kecerdasan buatan OpenAI dan Anthropic terkait celah matematika pada sistem pengamanan data daring."
    ],
-   "penting": "Isu ketahanan enkripsi menjadi parameter evaluasi mendasar bagi investor dalam menimbang risiko keamanan jangka panjang aset digital."
+   "penting": "Peringatan kerentanan matematis ini berdampak langsung pada sentimen investor terhadap keandalan aset kripto sebagai sarana penyimpan nilai."
+  },
+  {
+   "title": "Transaksi Lebih Fleksibel, I Love Emas Buka Layanan 24 Jam di Jakbar",
+   "publisher": "detikFinance",
+   "ts": 1796481235.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8784953/transaksi-lebih-fleksibel-i-love-emas-buka-layanan-24-jam-di-jakbar",
+   "cat": "komoditas",
+   "poin": [
+    "PT Muara Logam Indonesia atau I Love Emas resmi membuka operasional toko selama 24 jam nonstop di Jakarta Barat.",
+    "Layanan berlokasi di Sky Terrace Lagoon Condo Daan Mogot Baru guna memudahkan pelanggan bertransaksi jual beli emas tanpa batasan waktu.",
+    "Manajer Operasional Nungky Noor Abitasari menyebut layanan ini didukung tim profesional dan sistem keamanan khusus malam hari."
+   ],
+   "penting": "Informasi operasional 24 jam memberi referensi bagi pelaku pasar mengenai fleksibilitas akses likuiditas fisik dalam perdagangan emas ritel."
   },
   {
    "title": "Petani di Jawa Tengah Temukan Emas 16 Kg di Sawah, Begini Nasibnya",
@@ -74,24 +87,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261205171958-17-791380/petani-di-jawa-tengah-temukan-emas-16-kg-di-sawah-begini-nasibnya",
    "cat": "komoditas",
    "poin": [
-    "Cipto Suwarno menemukan artefak emas seberat 16 kilogram saat mencangkul saluran air di Wonoboyo, Klaten, pada 1990.",
-    "Harta karun peninggalan abad ke-9 hingga pertengahan abad ke-10 tersebut terkubur pada kedalaman tanah sekitar 2,5 meter.",
-    "Benda arkeologi yang ditemukan meliputi mangkuk relief Ramayana, koin kuno, 97 gelang, serta puluhan wadah perlengkapan lainnya."
+    "Seorang petani bernama Cipto Suwarno menemukan artefak emas seberat total 16 kilogram di Klaten pada Oktober 1990.",
+    "Penemuan saat menggali saluran irigasi sawah tersebut tercatat sebagai salah satu temuan arkeologi emas terbesar di Indonesia.",
+    "Benda purbakala berbentuk guci, perhiasan, dan koin bertuliskan Saragi Diah Bunga itu diperkirakan berasal dari abad ke-9 hingga ke-10."
    ],
-   "penting": "Rekam jejak sejarah menunjukkan fungsi fundamental emas sebagai komoditas penyimpan kekayaan dan alat pembayaran bernilai tinggi sejak era kuno."
-  },
-  {
-   "title": "Pejabat Amerika Blak-Blakan Teriak Skandal Korupsi Trump",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796481049.0,
-   "link": "https://www.cnbcindonesia.com/tech/20261205171549-37-791378/pejabat-amerika-blak-blakan-teriak-skandal-korupsi-trump",
-   "cat": "global",
-   "poin": [
-    "Senator Elizabeth Warren menyoroti kepemilikan saham Nvidia bernilai puluhan juta dolar milik Presiden Amerika Serikat Donald Trump.",
-    "Pernyataan tersebut disampaikan langsung dalam sidang parlemen bersama Chief Executive Officer Nvidia Jensen Huang pada Kamis (3/12).",
-    "Warren turut menyebut kepemilikan saham oleh keluarga Menteri Perdagangan Howard Lutnick sebagai potensi konflik kepentingan keamanan nasional."
-   ],
-   "penting": "Pemeriksaan etik kepemilikan saham regulator dapat memengaruhi stabilitas persepsi pelaku pasar terhadap tata kelola perusahaan semikonduktor tersebut."
+   "penting": "Sejarah penemuan ini mencerminkan fungsi emas yang telah lama digunakan masyarakat nusantara sebagai alat tukar transaksi bernilai tinggi."
   }
  ]
 }
