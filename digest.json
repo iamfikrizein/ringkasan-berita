@@ -1,97 +1,95 @@
 {
- "t": 1796497240.7608159,
- "model": "gemini-flash-latest",
+ "t": 1796581232.2524707,
+ "model": "gemini-3.5-flash-lite",
  "items": [
   {
-   "title": "Daftar 10 Saham Top Gainers Sepekan, Ada BREN hingga EPMT",
-   "publisher": "Liputan6",
-   "ts": 1796479106.0,
-   "link": "https://www.liputan6.com/bisnis/read/8349063/daftar-10-saham-top-gainers-sepekan-ada-bren-hingga-epmt",
+   "title": "Bank-Bank RI Ini Terdepak dari BEI, Terbaru Akan Menyusul SMBC",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796564723.0,
+   "link": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc",
    "cat": "saham",
    "poin": [
-    "IHSG menguat 1,35% ke level 5.410,68 pada periode 30 November hingga 4 Desember 2026.",
-    "Nilai kapitalisasi pasar BEI naik 1,33% menyentuh angka Rp 9.092 triliun dengan rata-rata transaksi harian Rp 11,82 triliun.",
-    "Penguatan indeks ditopang oleh mayoritas sektor bursa yang dipimpin kenaikan sektor infrastruktur sebesar 4,62%."
+    "PT Bank SMBC Indonesia Tbk berencana keluar dari Bursa Efek Indonesia dan mengubah status menjadi perusahaan tertutup.",
+    "Keputusan ini diambil setelah evaluasi internal menunjukkan likuiditas dan partisipasi investor publik belum mencapai target.",
+    "Manajemen telah berupaya meningkatkan aktivitas perdagangan saham melalui penjualan kembali saham treasuri dan rights issue."
    ],
-   "penting": "Data pergerakan indeks dan saham top gainers memperlihatkan sektor serta emiten yang paling aktif mendorong pergerakan IHSG mingguan."
+   "penting": "Aksi penarikan diri emiten perbankan dari bursa mempengaruhi ketersediaan pilihan saham sektor finansial bagi investor ritel."
   },
   {
-   "title": "Daftar 10 Saham Top Losers Sepekan saat IHSG Melompat 1,3%",
-   "publisher": "Liputan6",
-   "ts": 1796478276.0,
-   "link": "https://www.liputan6.com/bisnis/read/8349030/daftar-10-saham-top-losers-sepekan-saat-ihsg-melompat-13",
+   "title": "Daftar Saham Paling Boncos Jelang Tutup Tahun 2026",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796543100.0,
+   "link": "https://www.cnbcindonesia.com/market/20261206130237-17-791471/daftar-saham-paling-boncos-jelang-tutup-tahun-2026",
    "cat": "saham",
    "poin": [
-    "Sejumlah saham mengalami pelemahan signifikan di saat IHSG menguat 1,3% ke level 5.410,68 sepekan lalu.",
-    "Koreksi pasar terdalam terjadi pada sektor teknologi sebesar 2,83%, serta sektor kesehatan dan properti yang masing-masing terpangkas 1,46%.",
-    "Saham AIMS mencatatkan penurunan terbesar mingguan hingga terperosok 27,63% menuju harga Rp 550 per saham."
+    "Bursa Efek Indonesia merilis daftar sepuluh saham dengan pelemahan paling dalam selama periode November 2026.",
+    "Penurunan harga terbesar dicatatkan oleh PT Multi Medika Internasional Tbk yang terkoreksi sebesar 66,54%.",
+    "Pelemahan saham-saham tersebut terjadi ketika Indeks Harga Saham Gabungan justru mencatatkan penguatan sebesar 6,67%."
    ],
-   "penting": "Daftar saham top losers menunjukkan volatilitas dan risiko penurunan harga emiten tertentu meski indeks saham utama sedang menguat."
+   "penting": "Perbedaan kinerja antara indeks utama dan saham individual menunjukkan pentingnya selektivitas dalam mengelola risiko portofolio."
   },
   {
-   "title": "OJK Kembangkan Aplikasi Lacak Aliran Dana Telusuri Scam",
-   "publisher": "CNN Indonesia",
-   "ts": 1796479903.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261205210759-78-1435417/ojk-kembangkan-aplikasi-lacak-aliran-dana-telusuri-scam",
+   "title": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796539500.0,
+   "link": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
    "cat": "makro",
    "poin": [
-    "OJK mengembangkan aplikasi anti-scam dan National Fraud Portal Money Trail untuk mencegah kejahatan di sektor jasa keuangan.",
-    "Sistem ini dirancang untuk mendeteksi penipuan sebelum transaksi dan mempercepat penelusuran aliran dana korban kejahatan finansial.",
-    "Satuan IASC bentukan OJK bersama 21 kementerian dan lembaga telah menerima lebih dari 780.706 laporan penipuan."
+    "Otoritas Jasa Keuangan menjatuhkan sanksi administratif terhadap enam perusahaan akibat pelanggaran ketentuan pasar modal.",
+    "PT Alumindo Light Metal Industry Tbk dikenai denda ratusan juta hingga miliaran rupiah serta peringatan tertulis.",
+    "Pelanggaran yang dilakukan mencakup tidak dipatuhnya prosedur transaksi afiliasi, transaksi material, dan keterlambatan RUPS."
    ],
-   "penting": "Penguatan sistem pelacakan dana dan anti-scam mempengaruhi tingkat keamanan serta perlindungan modal investor dalam bertransaksi di sektor keuangan."
+   "penting": "Penegakan sanksi oleh regulator menjadi pengingat bagi emiten untuk selalu mematuhi tata kelola perusahaan yang baik."
   },
   {
-   "title": "Bitcoin Rontok ke Bawah US$48 Ribu, Dihantam Alarm Kuantum Raksasa AS",
-   "publisher": "CNN Indonesia",
-   "ts": 1796491854.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261205185633-92-1435397/bitcoin-rontok-ke-bawah-us-48-ribu-dihantam-alarm-kuantum-raksasa-as",
+   "title": "Warga RI Gilai Mobil Listrik China, Begini Nasib Mobil Bensin Bekas",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796560200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261206112056-4-791449/warga-ri-gilai-mobil-listrik-china-begini-nasib-mobil-bensin-bekas",
    "cat": "global",
    "poin": [
-    "Aset kripto ini sempat diperdagangkan di posisi US$ 47.947 dengan kapitalisasi pasar menyusut menjadi US$ 960 miliar.",
-    "Penurunan tersebut memperdalam kejatuhan Bitcoin yang telah melemah 17,1% dalam sepekan dan 48% dalam sebulan terakhir.",
-    "Aksi jual terjadi setelah delapan raksasa teknologi dan pejabat AS memperingatkan kerentanan enkripsi terhadap ancaman komputasi kuantum."
+    "Pedagang mobil bekas di WTC Mangga Dua memberikan tanggapan beragam terhadap maraknya mobil listrik baru.",
+    "Penjualan mobil kecil bekas harga di bawah Rp300 juta dinilai masih stabil meskipun ada mobil listrik murah.",
+    "Segmen mobil diesel bekas harga Rp400 juta hingga Rp500 juta lesu akibat kenaikan harga solar non-subsidi."
    ],
-   "penting": "Isu keamanan kriptografi akibat komputasi kuantum menjadi faktor teknologikal yang mempengaruhi valuasi dan risiko aset kripto secara global."
+   "penting": "Perubahan tren harga energi dan kendaraan baru berdampak langsung pada likuiditas berbagai segmen aset kendaraan bekas."
   },
   {
-   "title": "Bitcoin Anjlok 28% Sepekan, Ancaman Komputer Kuantum Bikin Investor Ketar-ketir",
-   "publisher": "Liputan6",
-   "ts": 1796469651.0,
-   "link": "https://www.liputan6.com/bisnis/read/8349012/bitcoin-anjlok-28-sepekan-ancaman-komputer-kuantum-bikin-investor-ketar-ketir",
+   "title": "Duit Rp3.600 T Lenyap Dalam Semalam di Pasar Kripto, Bisa Balik Lagi?",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796544900.0,
+   "link": "https://www.cnbcindonesia.com/market/20261206120155-17-791458/duit-rp3600-t-lenyap-dalam-semalam-di-pasar-kripto-bisa-balik-lagi",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin merosot 28,09% dalam sepekan hingga menyentuh US$ 42.548 per koin pada Sabtu, 5 Desember 2026.",
-    "Pada periode yang sama, harga kripto Ethereum juga tergelincir 15,92% menuju posisi US$ 1.386 per koin.",
-    "Pelemahan dipicu temuan model kecerdasan buatan OpenAI dan Anthropic terkait celah matematika pada sistem pengamanan data daring."
+    "Bitcoin mengalami kejatuhan tajam hingga menyentuh level US$50.861 yang merupakan titik terendah sejak Agustus 2024.",
+    "Tekanan pasar dipicu oleh peringatan Badan Keamanan Nasional AS mengenai ancaman komputer kuantum terhadap enkripsi."
    ],
-   "penting": "Peringatan kerentanan matematis ini berdampak langsung pada sentimen investor terhadap keandalan aset kripto sebagai sarana penyimpan nilai."
+   "penting": "Isu keamanan teknologi enkripsi global dapat memicu volatilitas tinggi pada valuasi aset digital dalam jangka pendek."
   },
   {
-   "title": "Transaksi Lebih Fleksibel, I Love Emas Buka Layanan 24 Jam di Jakbar",
-   "publisher": "detikFinance",
-   "ts": 1796481235.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8784953/transaksi-lebih-fleksibel-i-love-emas-buka-layanan-24-jam-di-jakbar",
+   "title": "Persiapkan Generasi Emas, Pertamina Hadirkan 35 Sekolah Berbasis STEM",
+   "publisher": "CNN Indonesia",
+   "ts": 1796558693.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261206184653-625-1435629/persiapkan-generasi-emas-pertamina-hadirkan-35-sekolah-berbasis-stem",
    "cat": "komoditas",
    "poin": [
-    "PT Muara Logam Indonesia atau I Love Emas resmi membuka operasional toko selama 24 jam nonstop di Jakarta Barat.",
-    "Layanan berlokasi di Sky Terrace Lagoon Condo Daan Mogot Baru guna memudahkan pelanggan bertransaksi jual beli emas tanpa batasan waktu.",
-    "Manajer Operasional Nungky Noor Abitasari menyebut layanan ini didukung tim profesional dan sistem keamanan khusus malam hari."
+    "PT Pertamina menyalurkan bantuan senilai Rp14 miliar kepada 35 sekolah melalui Program Sekolah Energi Berdikari STEM.",
+    "Bantuan tersebut difokuskan untuk mendukung pembelajaran sains, teknologi, serta literasi energi terbarukan."
    ],
-   "penting": "Informasi operasional 24 jam memberi referensi bagi pelaku pasar mengenai fleksibilitas akses likuiditas fisik dalam perdagangan emas ritel."
+   "penting": "Inisiatif korporasi pada sektor pendidikan dan energi bersih berkontribusi langsung terhadap pembangunan keberlanjutan nasional."
   },
   {
-   "title": "Petani di Jawa Tengah Temukan Emas 16 Kg di Sawah, Begini Nasibnya",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796472058.0,
-   "link": "https://www.cnbcindonesia.com/market/20261205171958-17-791380/petani-di-jawa-tengah-temukan-emas-16-kg-di-sawah-begini-nasibnya",
-   "cat": "komoditas",
+   "title": "Rahasia Warren Buffett Mengelola Uang, Nomor 1 Jangan Asal Investasi",
+   "publisher": "Liputan6",
+   "ts": 1796570840.0,
+   "link": "https://www.liputan6.com/bisnis/read/8349500/rahasia-warren-buffett-mengelola-uang-nomor-1-jangan-asal-investasi",
+   "cat": "global",
    "poin": [
-    "Seorang petani bernama Cipto Suwarno menemukan artefak emas seberat total 16 kilogram di Klaten pada Oktober 1990.",
-    "Penemuan saat menggali saluran irigasi sawah tersebut tercatat sebagai salah satu temuan arkeologi emas terbesar di Indonesia.",
-    "Benda purbakala berbentuk guci, perhiasan, dan koin bertuliskan Saragi Diah Bunga itu diperkirakan berasal dari abad ke-9 hingga ke-10."
+    "Warren Buffett dikenal sebagai investor legendaris yang memimpin konglomerat investasi Berkshire Hathaway selama bertahun-tahun.",
+    "Prinsip utama yang dipegangnya adalah menghindari investasi pada instrumen atau perusahaan yang tidak dipahami.",
+    "Ia menyarankan investor untuk bersabar, berorientasi jangka panjang, serta tidak tergiur jual-beli saham secara aktif."
    ],
-   "penting": "Sejarah penemuan ini mencerminkan fungsi emas yang telah lama digunakan masyarakat nusantara sebagai alat tukar transaksi bernilai tinggi."
+   "penting": "Prinsip manajemen risiko dan disiplin investasi jangka panjang tetap menjadi acuan fundamental bagi pelaku pasar."
   }
  ]
 }
