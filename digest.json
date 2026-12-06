@@ -1,7 +1,19 @@
 {
- "t": 1796581232.2524707,
- "model": "gemini-3.5-flash-lite",
+ "t": 1796582960.7588077,
+ "model": "gemini-3.6-flash",
  "items": [
+  {
+   "title": "Langgar Aturan Pasar Modal, 5 Emiten Didenda OJK",
+   "publisher": "detikFinance",
+   "ts": 1796557088.0,
+   "link": "https://finance.detik.com/bursa-dan-valas/d-8785989/langgar-aturan-pasar-modal-5-emiten-didenda-ojk",
+   "cat": "saham",
+   "poin": [
+    "OJK menjatuhkan sanksi administratif dan denda kepada lima emiten serta pihak terkait atas berbagai pelanggaran aturan pasar modal.",
+    "Pelanggaran mencakup prosedur transaksi afiliasi, transaksi material, keterlambatan pelaksanaan RUPS, hingga ketentuan pembelian kembali saham."
+   ],
+   "penting": "Penegakan sanksi ini mencerminkan komitmen regulator dalam menjaga transparansi tata kelola perusahaan serta perlindungan bagi investor pasar modal."
+  },
   {
    "title": "Bank-Bank RI Ini Terdepak dari BEI, Terbaru Akan Menyusul SMBC",
    "publisher": "CNBC Indonesia",
@@ -9,37 +21,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc",
    "cat": "saham",
    "poin": [
-    "PT Bank SMBC Indonesia Tbk berencana keluar dari Bursa Efek Indonesia dan mengubah status menjadi perusahaan tertutup.",
-    "Keputusan ini diambil setelah evaluasi internal menunjukkan likuiditas dan partisipasi investor publik belum mencapai target.",
-    "Manajemen telah berupaya meningkatkan aktivitas perdagangan saham melalui penjualan kembali saham treasuri dan rights issue."
+    "PT Bank SMBC Indonesia Tbk berencana melakukan delisting dari Bursa Efek Indonesia dan mengubah status menjadi perusahaan tertutup.",
+    "Langkah privatisasi ini diambil setelah perseroan mengevaluasi likuiditas perdagangan, struktur kepemilikan saham, dan partisipasi investor publik.",
+    "Berbagai upaya seperti penjualan saham treasuri hingga Penawaran Umum Terbatas sebelumnya belum berhasil meningkatkan likuiditas perdagangan saham BTPN."
    ],
-   "penting": "Aksi penarikan diri emiten perbankan dari bursa mempengaruhi ketersediaan pilihan saham sektor finansial bagi investor ritel."
-  },
-  {
-   "title": "Daftar Saham Paling Boncos Jelang Tutup Tahun 2026",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796543100.0,
-   "link": "https://www.cnbcindonesia.com/market/20261206130237-17-791471/daftar-saham-paling-boncos-jelang-tutup-tahun-2026",
-   "cat": "saham",
-   "poin": [
-    "Bursa Efek Indonesia merilis daftar sepuluh saham dengan pelemahan paling dalam selama periode November 2026.",
-    "Penurunan harga terbesar dicatatkan oleh PT Multi Medika Internasional Tbk yang terkoreksi sebesar 66,54%.",
-    "Pelemahan saham-saham tersebut terjadi ketika Indeks Harga Saham Gabungan justru mencatatkan penguatan sebesar 6,67%."
-   ],
-   "penting": "Perbedaan kinerja antara indeks utama dan saham individual menunjukkan pentingnya selektivitas dalam mengelola risiko portofolio."
-  },
-  {
-   "title": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796539500.0,
-   "link": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
-   "cat": "makro",
-   "poin": [
-    "Otoritas Jasa Keuangan menjatuhkan sanksi administratif terhadap enam perusahaan akibat pelanggaran ketentuan pasar modal.",
-    "PT Alumindo Light Metal Industry Tbk dikenai denda ratusan juta hingga miliaran rupiah serta peringatan tertulis.",
-    "Pelanggaran yang dilakukan mencakup tidak dipatuhnya prosedur transaksi afiliasi, transaksi material, dan keterlambatan RUPS."
-   ],
-   "penting": "Penegakan sanksi oleh regulator menjadi pengingat bagi emiten untuk selalu mematuhi tata kelola perusahaan yang baik."
+   "penting": "Rencana delisting emiten perbankan memengaruhi ketersediaan pilihan saham serta dinamika likuiditas di sektor keuangan bursa efek."
   },
   {
    "title": "Warga RI Gilai Mobil Listrik China, Begini Nasib Mobil Bensin Bekas",
@@ -48,11 +34,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261206112056-4-791449/warga-ri-gilai-mobil-listrik-china-begini-nasib-mobil-bensin-bekas",
    "cat": "global",
    "poin": [
-    "Pedagang mobil bekas di WTC Mangga Dua memberikan tanggapan beragam terhadap maraknya mobil listrik baru.",
-    "Penjualan mobil kecil bekas harga di bawah Rp300 juta dinilai masih stabil meskipun ada mobil listrik murah.",
-    "Segmen mobil diesel bekas harga Rp400 juta hingga Rp500 juta lesu akibat kenaikan harga solar non-subsidi."
+    "Penjualan mobil bekas konvensional kelas kecil di bawah Rp300 juta masih dinilai stabil di tengah gempuran mobil listrik.",
+    "Sebaliknya, segmen mobil diesel bekas harga Rp400 juta hingga Rp500 juta cenderung lesu akibat tingginya harga BBM non-subsidi.",
+    "Pedagang mencatat penurunan penjualan mobil bekas sekitar 5 persen yang dipicu penurunan daya beli masyarakat."
    ],
-   "penting": "Perubahan tren harga energi dan kendaraan baru berdampak langsung pada likuiditas berbagai segmen aset kendaraan bekas."
+   "penting": "Dinamika pasar kendaraan bekas menggambarkan tren konsumsi masyarakat serta dampaknya terhadap emiten ritel dan pembiayaan otomotif."
   },
   {
    "title": "Duit Rp3.600 T Lenyap Dalam Semalam di Pasar Kripto, Bisa Balik Lagi?",
@@ -61,10 +47,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261206120155-17-791458/duit-rp3600-t-lenyap-dalam-semalam-di-pasar-kripto-bisa-balik-lagi",
    "cat": "kripto",
    "poin": [
-    "Bitcoin mengalami kejatuhan tajam hingga menyentuh level US$50.861 yang merupakan titik terendah sejak Agustus 2024.",
-    "Tekanan pasar dipicu oleh peringatan Badan Keamanan Nasional AS mengenai ancaman komputer kuantum terhadap enkripsi."
+    "Pasar kripto global kehilangan kapitalisasi pasar senilai Rp3.680 triliun dalam kurun waktu satu hari.",
+    "Harga Bitcoin merosot hingga menyentuh kisaran US$50.861, sementara Ethereum terkoreksi ke level US$1.583.",
+    "Pelemahan dipicu oleh peringatan NSA dan raksasa teknologi terkait potensi ancaman komputer kuantum terhadap sistem enkripsi."
    ],
-   "penting": "Isu keamanan teknologi enkripsi global dapat memicu volatilitas tinggi pada valuasi aset digital dalam jangka pendek."
+   "penting": "Volatilitas ekstrim di pasar aset digital ini memberikan gambaran sensitivitas risiko teknologi bagi para pelaku pasar keuangan."
   },
   {
    "title": "Persiapkan Generasi Emas, Pertamina Hadirkan 35 Sekolah Berbasis STEM",
@@ -73,10 +60,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261206184653-625-1435629/persiapkan-generasi-emas-pertamina-hadirkan-35-sekolah-berbasis-stem",
    "cat": "komoditas",
    "poin": [
-    "PT Pertamina menyalurkan bantuan senilai Rp14 miliar kepada 35 sekolah melalui Program Sekolah Energi Berdikari STEM.",
-    "Bantuan tersebut difokuskan untuk mendukung pembelajaran sains, teknologi, serta literasi energi terbarukan."
+    "PT Pertamina Persero menyalurkan bantuan bernilai Rp14 miliar kepada 35 sekolah yang tersebar di seluruh lokasi Indonesia.",
+    "Penyerahan bantuan pendidikan berbasis STEM dilaksanakan dalam kegiatan Pertamina Eco RunFest 2026 di Istora Senayan Jakarta.",
+    "Bantuan tersebut mendukung pemasangan PLTS berkapasitas 147,4 kilowatt peak serta penurunan emisi 179,24 ton CO2 ekuivalen per tahun."
    ],
-   "penting": "Inisiatif korporasi pada sektor pendidikan dan energi bersih berkontribusi langsung terhadap pembangunan keberlanjutan nasional."
+   "penting": "Kegiatan Tanggung Jawab Sosial dan Lingkungan ini mencerminkan komitmen emiten BUMN dalam menerapkan prinsip keberlanjutan dan ESG."
   },
   {
    "title": "Rahasia Warren Buffett Mengelola Uang, Nomor 1 Jangan Asal Investasi",
@@ -85,11 +73,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8349500/rahasia-warren-buffett-mengelola-uang-nomor-1-jangan-asal-investasi",
    "cat": "global",
    "poin": [
-    "Warren Buffett dikenal sebagai investor legendaris yang memimpin konglomerat investasi Berkshire Hathaway selama bertahun-tahun.",
-    "Prinsip utama yang dipegangnya adalah menghindari investasi pada instrumen atau perusahaan yang tidak dipahami.",
-    "Ia menyarankan investor untuk bersabar, berorientasi jangka panjang, serta tidak tergiur jual-beli saham secara aktif."
+    "Investor legendaris sekaligus pendiri Berkshire Hathaway Warren Buffett meninggal dunia pada usia 96 tahun.",
+    "Mendiang meninggalkan berbagai prinsip utama dalam mengelola uang yang menjadi acuan dunia investasi global.",
+    "Buffett menekankan pentingnya berinvestasi pada bisnis yang dipahami serta menghindari godaan transaksi secara terlalu aktif."
    ],
-   "penting": "Prinsip manajemen risiko dan disiplin investasi jangka panjang tetap menjadi acuan fundamental bagi pelaku pasar."
+   "penting": "Prinsip pengelolaan aset Warren Buffett menjadi referensi penting bagi pemikiran filosofis serta strategi pembentukan portofolio investor ritel."
   }
  ]
 }
