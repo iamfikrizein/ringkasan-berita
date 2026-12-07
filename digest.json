@@ -1,32 +1,32 @@
 {
- "t": 1796685821.5613055,
+ "t": 1796687717.9594266,
  "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "Mimpi Founder Bukalapak Punya 1% Saham Perusahaan RI Ini",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796645203.0,
-   "link": "https://www.cnbcindonesia.com/tech/20261207190410-37-791782/mimpi-founder-bukalapak-punya-1-saham-perusahaan-ri-ini",
+   "title": "IHSG Berpotensi Hijau Hari Ini",
+   "publisher": "CNN Indonesia",
+   "ts": 1796685957.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208061220-92-1436087/ihsg-berpotensi-hijau-hari-ini",
    "cat": "saham",
    "poin": [
-    "Pendiri Bukalapak Achmad Zaky bercita-cita menginvestasikan modalnya pada perusahaan asal Indonesia yang mampu menguasai pasar global.",
-    "Zaky berharap bisa memiliki setidaknya 1 persen saham pada perusahaan lokal yang memiliki daya saing dunia tersebut.",
-    "Ia menilai Indonesia membutuhkan lebih banyak pengusaha inovatif seperti pendiri Nvidia untuk mendorong perekonomian nasional secara masif."
+    "IHSG terkoreksi 0,97 persen atau 52,69 poin ke level 5.357 pada penutupan perdagangan Senin (7/12).",
+    "Transaksi harian pasar saham mencatatkan nilai sebesar Rp6,84 triliun dengan volume mencapai 32,17 miliar saham.",
+    "Penurunan ini melibatkan 486 saham yang melemah, sementara 168 saham menguat dan 180 saham stagnan."
    ],
-   "penting": "Pandangan tokoh modal ventura memberikan gambaran pentingnya ketersediaan perusahaan domestik berdaya saing global bagi ekosistem investasi nasional."
+   "penting": "Pergerakan teknikal IHSG dan level support acuan memberikan pandangan bagi investor dalam menentukan strategi perdagangan harian."
   },
   {
-   "title": "IHSG Melemah ke 5.357 Awali Pekan Ini",
-   "publisher": "CNN Indonesia",
-   "ts": 1796635969.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261207162741-92-1435936/ihsg-melemah-ke-5357-awali-pekan-ini",
+   "title": "BEI Buka Loker untuk Fresh Graduate, Simak Syarat dan Cara Daftarnya",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796685636.0,
+   "link": "https://www.cnbcindonesia.com/market/20261207180136-17-791776/bei-buka-loker-untuk-fresh-graduate-simak-syarat-dan-cara-daftarnya",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan terkoreksi sebesar 0,97 persen atau 52,69 poin ke level 5.357 pada perdagangan Senin.",
-    "Nilai transaksi harian pasar modal Indonesia tercatat Rp6,84 triliun dengan keterlibatan sebanyak 32,17 miliar lembar saham.",
-    "Seluruh indeks sektoral mengalami pelemahan yang dipimpin oleh sektor energi dengan penurunan mencapai 2,02 persen."
+    "Bursa Efek Indonesia membuka tujuh lowongan pekerjaan yang mencakup empat posisi khusus bagi lulusan baru sarjana S1.",
+    "Empat posisi lulusan baru tersebut mencakup Procurement, Information Security, IT Strategy and Enterprise Architecture, serta Trading Surveillance Officer.",
+    "Proses rekrutmen pegawai BEI ini meliputi tujuh tahapan seleksi dari pengiriman CV hingga penawaran kerja."
    ],
-   "penting": "Pergerakan IHSG dan bursa global mencerminkan sentimen serta tingkat likuiditas pasar yang memengaruhi keputusan transaksi investor harian."
+   "penting": "Informasi rekrutmen ini memberikan gambaran kebutuhan tenaga kerja serta tata kelola operasional di lingkungan pengelola bursa efek."
   },
   {
    "title": "Defisit APBN Capai Rp464,7 Triliun hingga November 2026.",
@@ -35,11 +35,11 @@
    "link": "https://economy.okezone.com/read/2026/12/07/320/3258417/defisit-apbn-capai-rp464-7-triliun-hingga-november-2026",
    "cat": "makro",
    "poin": [
-    "Anggaran Pendapatan dan Belanja Negara mencatat defisit sebesar Rp464,7 triliun hingga akhir bulan November 2026.",
-    "Angka defisit tersebut setara 1,8 persen dari Produk Domestik Bruto dan dinilai pemerintah masih sesuai rencana target.",
-    "Realisasi belanja negara mencapai Rp3.383,7 triliun atau naik 16,2 persen secara tahunan hingga memenuhi 88,1 persen pagu."
+    "Anggaran Pendapatan dan Belanja Negara 2026 mencatat defisit sebesar Rp464,7 triliun hingga akhir November 2026.",
+    "Angka defisit anggaran tersebut setara dengan 1,8 persen terhadap Produk Domestik Bruto.",
+    "Realisasi belanja negara menembus Rp3.383,7 triliun atau mencapai 88,1 persen dari total pagu anggaran."
    ],
-   "penting": "Realisasi APBN menggambarkan kemampuan fiskal pemerintah dan arah belanja negara yang berpotensi memengaruhi stabilitas makroekonomi domestik."
+   "penting": "Kinerja APBN memengaruhi kondisi makroekonomi nasional yang menjadi landasan pertimbangan bagi investor dalam menilai stabilitas pasar keuangan."
   },
   {
    "title": "Potret China Pamer Jet-Jet Tempur Canggih, \"Pelangi\" Lukis Langit",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261207162607-7-791740/potret-china-pamer-jet-jet-tempur-canggih-pelangi-lukis-langit",
    "cat": "global",
    "poin": [
-    "Pameran kedirgantaraan internasional Airshow China 2026 resmi dibuka di Zhuhai dengan menampilkan berbagai atraksi udara jet tempur.",
-    "Angkatan Udara China menerjunkan lebih dari 60 unit peralatan tempur utama dari 33 jenis teknologi penerbangan.",
-    "Tim aerobatik Bayi bersama peserta asing seperti Rusia dan Uni Emirat Arab berpartisipasi pada ajang dua tahunan tersebut."
+    "Pameran kedirgantaraan Airshow China 2026 resmi dibuka di Zhuhai, Provinsi Guangdong pada Senin (7/12/2026).",
+    "Tim Aerobatik Bayi memamerkan atraksi udara menggunakan enam unit pesawat tempur jenis J-10C.",
+    "Ajang ini memamerkan model konsep platform persenjataan Hanguang Type B berbasis kecerdasan buatan dan teknologi lepas landas vertikal."
    ],
-   "penting": "Perkembangan industri militer dan teknologi pertahanan global dapat memengaruhi pengadaan barang serta dinamika sektor geopolitik internasional."
+   "penting": "Perkembangan industri pertahanan serta teknologi militer global dapat memberikan sentimen bagi saham-saham di sektor kedirgantaraan dan teknologi."
   },
   {
    "title": "Harga Bitcoin Mendekati Titik Terendah, Bos Binance Tepis Isu Kuantum",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8350145/harga-bitcoin-mendekati-titik-terendah-bos-binance-tepis-isu-kuantum",
    "cat": "kripto",
    "poin": [
-    "Co-CEO Binance Richard Teng menyatakan harga Bitcoin telah mendekati titik terendah dari fase penurunan pasar kripto.",
-    "Harga Bitcoin sempat merosot ke kisaran 40.900 dolar AS sebelum memantul ke level 46.463 dolar AS pada Senin.",
-    "Penurunan tajam dipicu kecemasan pasar terhadap peringatan keamanan kriptografi NSA yang memicu likuidasi derivatif 4,5 miliar dolar AS."
+    "Harga Bitcoin sempat merosot ke kisaran US$40.900 sebelum kembali naik melampaui level US$48.000 pada Senin (7/12/2026).",
+    "Peringatan keamanan kriptografi dari NSA memicu kepanikan isu komputasi kuantum hingga melikuidasi pasar derivatif melebihi US$4,5 miliar.",
+    "Co-CEO Binance Richard Teng menepis rumor kuantum tersebut dan menilai harga aset kripto sudah mendekati titik terendah."
    ],
-   "penting": "Informasi perkembangan teknologi dan pergerakan harga aset kripto memengaruhi volatilitas instrumen digital dalam portofolio investor."
+   "penting": "Pergerakan harga dan isu teknis kripto menjadi acuan penting bagi investor dalam mengelola risiko aset digital berkategori volatilitas tinggi."
   },
   {
    "title": "Skandal Minyak Singapura, Broker Untung Ilegal Rp 920 M",
@@ -74,24 +74,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261207162511-4-791739/skandal-minyak-singapura-broker-untung-ilegal-rp-920-m",
    "cat": "komoditas",
    "poin": [
-    "Perusahaan broker BGC Group melaporkan kasus dugaan transaksi ilegal komoditas minyak bumi kepada otoritas kepolisian Singapura.",
-    "Rangkaian perdagangan produk minyak tersebut menghasilkan keuntungan tidak sah hingga mencapai 50 juta dolar AS atau Rp920 miliar.",
-    "Praktik transaksi terlarang periode 2022-2025 tersebut melibatkan mantan pialang BGC, unit usaha Saudi Aramco, dan perusahaan lokal."
+    "Perusahaan perantara keuangan BGC Group melaporkan kasus keuntungan ilegal mantan pialangnya sebesar US$50 juta ke kepolisian Singapura.",
+    "Transaksi mencurigakan tersebut terjadi pada periode 2022 hingga 2025 yang melibatkan perdagangan komoditas nafta dan bensin.",
+    "Kasus terungkap setelah Intercontinental Exchange mendeteksi pola perdagangan tidak wajar antara unit Saudi Aramco dan perusahaan lokal."
    ],
-   "penting": "Kasus pelanggaran kepatuhan di bursa komoditas menunjukkan pentingnya pengawasan tata kelola dan transparansi transaksi pasar jasa keuangan."
+   "penting": "Skandal integritas dan kejahatan perdagangan komoditas memengaruhi kepatuhan serta tingkat kepercayaan investor terhadap institusi jasa keuangan global."
   },
   {
-   "title": "Inflasi November Turun Jadi 3,01%, Mendagri Minta Pemda Tetap Waspada",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796653969.0,
-   "link": "https://www.cnbcindonesia.com/news/20261207212428-4-791810/inflasi-november-turun-jadi-301-mendagri-minta-pemda-tetap-waspada",
-   "cat": "makro",
+   "title": "Begini Gerak Saham MEDC dan BRPT Usai Pengumuman Rebalancing FTSE Desember 2026",
+   "publisher": "Liputan6",
+   "ts": 1796686867.0,
+   "link": "https://www.liputan6.com/bisnis/read/8350251/begini-gerak-saham-medc-dan-brpt-usai-pengumuman-rebalancing-ftse-desember-2026",
+   "cat": "saham",
    "poin": [
-    "Menteri Dalam Negeri Tito Karnavian meminta pemerintah daerah mewaspadai potensi kenaikan harga menjelang periode Natal dan Tahun Baru.",
-    "Inflasi tahunan Indonesia pada November 2026 tercatat melandai ke level 3,01 persen dari posisi sebelumnya 3,23 persen.",
-    "Secara bulanan terjadi deflasi sebesar 0,04 persen yang dipengaruhi oleh penurunan harga kelompok makanan, minuman, dan tembakau."
+    "FTSE Russell mengeluarkan saham BRPT dari FTSE Environmental Opportunities Index dan MEDC dari FTSE Global Equity Shariah Index.",
+    "Perubahan komposisi indeks FTSE tersebut diumumkan pada 4 Desember 2026 dan berlaku efektif mulai 21 Desember 2026.",
+    "Saham BRPT melemah 6,08 persen ke posisi Rp695 per lembar dengan nilai transaksi mencapai Rp381,2 miliar."
    ],
-   "penting": "Perubahan tingkat inflasi nasional dan antardaerah memengaruhi daya beli masyarakat serta arah kebijakan moneter pemerintah secara langsung."
+   "penting": "Penyesuaian konstituen indeks global memengaruhi arus modal investor institusi dan pergerakan harga saham emiten terkait di bursa."
   }
  ]
 }
