@@ -1,95 +1,97 @@
 {
- "t": 1796583303.5555418,
- "model": "gemini-flash-latest",
+ "t": 1796685821.5613055,
+ "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "Langgar Aturan Pasar Modal, 5 Emiten Didenda OJK",
-   "publisher": "detikFinance",
-   "ts": 1796557088.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8785989/langgar-aturan-pasar-modal-5-emiten-didenda-ojk",
+   "title": "Mimpi Founder Bukalapak Punya 1% Saham Perusahaan RI Ini",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796645203.0,
+   "link": "https://www.cnbcindonesia.com/tech/20261207190410-37-791782/mimpi-founder-bukalapak-punya-1-saham-perusahaan-ri-ini",
    "cat": "saham",
    "poin": [
-    "OJK menjatuhkan sanksi administratif dan denda kepada lima emiten serta pihak terkait atas pelanggaran aturan pasar modal.",
-    "Emiten lain yang terlibat meliputi RLCO, PAMG, WINR, LTLS, serta PT Arthakencana Rayatama dan pihak terkait lainnya."
+    "Pendiri Bukalapak Achmad Zaky bercita-cita menginvestasikan modalnya pada perusahaan asal Indonesia yang mampu menguasai pasar global.",
+    "Zaky berharap bisa memiliki setidaknya 1 persen saham pada perusahaan lokal yang memiliki daya saing dunia tersebut.",
+    "Ia menilai Indonesia membutuhkan lebih banyak pengusaha inovatif seperti pendiri Nvidia untuk mendorong perekonomian nasional secara masif."
    ],
-   "penting": "Penegakan sanksi ini menegaskan kepatuhan emiten terhadap tata kelola perusahaan, transparansi transaksi terafiliasi, serta perlindungan hak investor publik."
+   "penting": "Pandangan tokoh modal ventura memberikan gambaran pentingnya ketersediaan perusahaan domestik berdaya saing global bagi ekosistem investasi nasional."
   },
   {
-   "title": "Bank-Bank RI Ini Terdepak dari BEI, Terbaru Akan Menyusul SMBC",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796564723.0,
-   "link": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc",
+   "title": "IHSG Melemah ke 5.357 Awali Pekan Ini",
+   "publisher": "CNN Indonesia",
+   "ts": 1796635969.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261207162741-92-1435936/ihsg-melemah-ke-5357-awali-pekan-ini",
    "cat": "saham",
    "poin": [
-    "PT Bank SMBC Indonesia Tbk berencana melakukan delisting sukarela dari BEI dan mengubah status menjadi perusahaan tertutup.",
-    "Keputusan go private diambil setelah evaluasi mendalam terhadap rendahnya likuiditas perdagangan saham dan kepemilikan publik perseroan.",
-    "Langkah penjualan saham treasuri dan rights issue sebelumnya belum berhasil mencapai target peningkatan partisipasi investor publik SMBC."
+    "Indeks Harga Saham Gabungan terkoreksi sebesar 0,97 persen atau 52,69 poin ke level 5.357 pada perdagangan Senin.",
+    "Nilai transaksi harian pasar modal Indonesia tercatat Rp6,84 triliun dengan keterlibatan sebanyak 32,17 miliar lembar saham.",
+    "Seluruh indeks sektoral mengalami pelemahan yang dipimpin oleh sektor energi dengan penurunan mencapai 2,02 persen."
    ],
-   "penting": "Aksi delisting sukarela membatasi pilihan saham perbankan di bursa dan memicu mekanisme penawaran beli kembali bagi pemegang saham publik."
+   "penting": "Pergerakan IHSG dan bursa global mencerminkan sentimen serta tingkat likuiditas pasar yang memengaruhi keputusan transaksi investor harian."
   },
   {
-   "title": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796539500.0,
-   "link": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
+   "title": "Defisit APBN Capai Rp464,7 Triliun hingga November 2026.",
+   "publisher": "Okezone",
+   "ts": 1796684895.0,
+   "link": "https://economy.okezone.com/read/2026/12/07/320/3258417/defisit-apbn-capai-rp464-7-triliun-hingga-november-2026",
    "cat": "makro",
    "poin": [
-    "OJK menetapkan sanksi administratif terhadap enam entitas perusahaan akibat melanggar sejumlah ketentuan di pasar modal Indonesia.",
-    "Perusahaan yang disanksi mencakup ALMI, RLCO, PAMG, WINR, LTLS, serta entitas non-emiten PT Arthakencana Rayatama."
+    "Anggaran Pendapatan dan Belanja Negara mencatat defisit sebesar Rp464,7 triliun hingga akhir bulan November 2026.",
+    "Angka defisit tersebut setara 1,8 persen dari Produk Domestik Bruto dan dinilai pemerintah masih sesuai rencana target.",
+    "Realisasi belanja negara mencapai Rp3.383,7 triliun atau naik 16,2 persen secara tahunan hingga memenuhi 88,1 persen pagu."
    ],
-   "penting": "Tindakan regulator ini menyoroti risiko operasional serta penegakan hukum terhadap transparansi pelaporan transaksi material di emiten publik."
+   "penting": "Realisasi APBN menggambarkan kemampuan fiskal pemerintah dan arah belanja negara yang berpotensi memengaruhi stabilitas makroekonomi domestik."
   },
   {
-   "title": "Warga RI Gilai Mobil Listrik China, Begini Nasib Mobil Bensin Bekas",
+   "title": "Potret China Pamer Jet-Jet Tempur Canggih, \"Pelangi\" Lukis Langit",
    "publisher": "CNBC Indonesia",
-   "ts": 1796560200.0,
-   "link": "https://www.cnbcindonesia.com/news/20261206112056-4-791449/warga-ri-gilai-mobil-listrik-china-begini-nasib-mobil-bensin-bekas",
+   "ts": 1796655600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261207162607-7-791740/potret-china-pamer-jet-jet-tempur-canggih-pelangi-lukis-langit",
    "cat": "global",
    "poin": [
-    "Penjualan mobil bekas di WTC Mangga Dua terdampak beragam oleh maraknya mobil listrik baru asal pabrikan China.",
-    "Mobil bekas kecil di bawah Rp300 juta tetap stabil karena harga terjangkau bagi pembeli mobil pertama.",
-    "Segmen mobil diesel bekas berharga Rp400 juta hingga Rp500 juta cenderung melemah akibat mahalnya harga solar non-subsidi."
+    "Pameran kedirgantaraan internasional Airshow China 2026 resmi dibuka di Zhuhai dengan menampilkan berbagai atraksi udara jet tempur.",
+    "Angkatan Udara China menerjunkan lebih dari 60 unit peralatan tempur utama dari 33 jenis teknologi penerbangan.",
+    "Tim aerobatik Bayi bersama peserta asing seperti Rusia dan Uni Emirat Arab berpartisipasi pada ajang dua tahunan tersebut."
    ],
-   "penting": "Dinamika pasar mobil bekas memberikan gambaran mengenai tren daya beli masyarakat dan preferensi konsumen terhadap kendaraan konvensional."
+   "penting": "Perkembangan industri militer dan teknologi pertahanan global dapat memengaruhi pengadaan barang serta dinamika sektor geopolitik internasional."
   },
   {
-   "title": "Duit Rp3.600 T Lenyap Dalam Semalam di Pasar Kripto, Bisa Balik Lagi?",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796544900.0,
-   "link": "https://www.cnbcindonesia.com/market/20261206120155-17-791458/duit-rp3600-t-lenyap-dalam-semalam-di-pasar-kripto-bisa-balik-lagi",
+   "title": "Harga Bitcoin Mendekati Titik Terendah, Bos Binance Tepis Isu Kuantum",
+   "publisher": "Liputan6",
+   "ts": 1796651426.0,
+   "link": "https://www.liputan6.com/bisnis/read/8350145/harga-bitcoin-mendekati-titik-terendah-bos-binance-tepis-isu-kuantum",
    "cat": "kripto",
    "poin": [
-    "Total kapitalisasi pasar jatuh di bawah US$2 triliun, sementara Bitcoin anjlok ke US$50.861 sebelum berada di US$53.059,31.",
-    "Penurunan dipicu peringatan NSA dan raksasa teknologi AS mengenai ancaman komputer kuantum terhadap sistem keamanan kriptografi.",
-    "Co-CEO Binance menyatakan komputer kuantum saat ini belum mampu menembus perlindungan kriptografi Bitcoin maupun Ethereum secara langsung."
+    "Co-CEO Binance Richard Teng menyatakan harga Bitcoin telah mendekati titik terendah dari fase penurunan pasar kripto.",
+    "Harga Bitcoin sempat merosot ke kisaran 40.900 dolar AS sebelum memantul ke level 46.463 dolar AS pada Senin.",
+    "Penurunan tajam dipicu kecemasan pasar terhadap peringatan keamanan kriptografi NSA yang memicu likuidasi derivatif 4,5 miliar dolar AS."
    ],
-   "penting": "Perkembangan keamanan siber dan komputasi kuantum menjadi faktor risiko baru yang memicu volatilitas harga aset kripto global."
+   "penting": "Informasi perkembangan teknologi dan pergerakan harga aset kripto memengaruhi volatilitas instrumen digital dalam portofolio investor."
   },
   {
-   "title": "Persiapkan Generasi Emas, Pertamina Hadirkan 35 Sekolah Berbasis STEM",
-   "publisher": "CNN Indonesia",
-   "ts": 1796558693.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261206184653-625-1435629/persiapkan-generasi-emas-pertamina-hadirkan-35-sekolah-berbasis-stem",
+   "title": "Skandal Minyak Singapura, Broker Untung Ilegal Rp 920 M",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796648400.0,
+   "link": "https://www.cnbcindonesia.com/news/20261207162511-4-791739/skandal-minyak-singapura-broker-untung-ilegal-rp-920-m",
    "cat": "komoditas",
    "poin": [
-    "PT Pertamina menyalurkan dana bantuan senilai Rp14 miliar untuk mendukung 35 sekolah melalui program berbasis STEM.",
-    "Bantuan mencakup sarana fasilitas pembelajaran sains, teknologi, serta modul Pembangkit Listrik Tenaga Surya di berbagai wilayah Indonesia.",
-    "Salah satu penerima bantuan adalah SMP Negeri 1 Ulubelu di wilayah operasi PT Pertamina Geothermal Energy Tbk."
+    "Perusahaan broker BGC Group melaporkan kasus dugaan transaksi ilegal komoditas minyak bumi kepada otoritas kepolisian Singapura.",
+    "Rangkaian perdagangan produk minyak tersebut menghasilkan keuntungan tidak sah hingga mencapai 50 juta dolar AS atau Rp920 miliar.",
+    "Praktik transaksi terlarang periode 2022-2025 tersebut melibatkan mantan pialang BGC, unit usaha Saudi Aramco, dan perusahaan lokal."
    ],
-   "penting": "Realisasi anggaran tanggung jawab sosial mencerminkan komitmen emiten energi terhadap tata kelola berkelanjutan dan pengembangan modal manusia."
+   "penting": "Kasus pelanggaran kepatuhan di bursa komoditas menunjukkan pentingnya pengawasan tata kelola dan transparansi transaksi pasar jasa keuangan."
   },
   {
-   "title": "Rahasia Warren Buffett Mengelola Uang, Nomor 1 Jangan Asal Investasi",
-   "publisher": "Liputan6",
-   "ts": 1796570840.0,
-   "link": "https://www.liputan6.com/bisnis/read/8349500/rahasia-warren-buffett-mengelola-uang-nomor-1-jangan-asal-investasi",
-   "cat": "global",
+   "title": "Inflasi November Turun Jadi 3,01%, Mendagri Minta Pemda Tetap Waspada",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796653969.0,
+   "link": "https://www.cnbcindonesia.com/news/20261207212428-4-791810/inflasi-november-turun-jadi-301-mendagri-minta-pemda-tetap-waspada",
+   "cat": "makro",
    "poin": [
-    "Investor legendaris Warren Buffett meninggal dunia pada usia 96 tahun setelah memimpin konglomerat investasi Berkshire Hathaway.",
-    "Buffett menekankan pentingnya berinvestasi hanya pada bisnis yang dipahami serta mendasarkan keputusan pada analisis laporan keuangan.",
-    "Strategi investasinya berfokus pada kesabaran memegang portofolio jangka panjang guna memaksimalkan hasil dari efek bunga majemuk."
+    "Menteri Dalam Negeri Tito Karnavian meminta pemerintah daerah mewaspadai potensi kenaikan harga menjelang periode Natal dan Tahun Baru.",
+    "Inflasi tahunan Indonesia pada November 2026 tercatat melandai ke level 3,01 persen dari posisi sebelumnya 3,23 persen.",
+    "Secara bulanan terjadi deflasi sebesar 0,04 persen yang dipengaruhi oleh penurunan harga kelompok makanan, minuman, dan tembakau."
    ],
-   "penting": "Prinsip investasi nilai jangka panjang Buffett menjadi acuan fundamental bagi strategi pengelolaan modal dan evaluasi risiko investor pasar modal."
+   "penting": "Perubahan tingkat inflasi nasional dan antardaerah memengaruhi daya beli masyarakat serta arah kebijakan moneter pemerintah secara langsung."
   }
  ]
 }
