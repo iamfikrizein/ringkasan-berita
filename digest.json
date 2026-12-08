@@ -1,97 +1,97 @@
 {
- "t": 1796688545.3604255,
- "model": "gemini-3.6-flash",
+ "t": 1796765777.2067862,
+ "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "IHSG Berpotensi Hijau Hari Ini",
+   "title": "OJK: 325 emiten belum penuhi \"free float\" 15 persen per September 2026",
+   "publisher": "Antara",
+   "ts": 1796723787.0,
+   "link": "https://www.antaranews.com/berita/5907047/ojk-325-emiten-belum-penuhi-free-float-15-persen-per-september-2026",
+   "cat": "saham",
+   "poin": [
+    "OJK mencatat sebanyak 325 emiten belum memenuhi batas minimum saham publik sebesar 15 persen per September 2026.",
+    "Sebanyak 241 emiten berkapitalisasi di bawah Rp5 triliun diberi tenggat waktu hingga 31 Maret 2029 untuk mematuhinya.",
+    "Sementara itu, 84 emiten dengan kapitalisasi pasar di atas Rp5 triliun wajib menyelesaikannya paling lambat 31 Maret 2027."
+   ],
+   "penting": "Kepatuhan porsi saham publik memengaruhi tingkat likuiditas transaksi saham serta risiko kelangsungan pencatatan emiten di bursa efek."
+  },
+  {
+   "title": "IHSG Melemah Tipis ke 5.352 Sore Ini",
    "publisher": "CNN Indonesia",
-   "ts": 1796685957.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261208061220-92-1436087/ihsg-berpotensi-hijau-hari-ini",
+   "ts": 1796721760.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208161834-92-1436385/ihsg-melemah-tipis-ke-5352-sore-ini",
    "cat": "saham",
    "poin": [
-    "IHSG terkoreksi 0,97 persen atau 52,69 poin ke level 5.357 pada penutupan perdagangan Senin (7/12).",
-    "Transaksi harian pasar saham mencatatkan nilai sebesar Rp6,84 triliun dengan volume 32,17 miliar saham.",
-    "Analis MNC Sekuritas memproyeksikan IHSG berpotensi menguat menuju rentang 5.520 hingga 5.684."
+    "IHSG ditutup melemah 0,10 persen atau turun 5,37 poin ke level 5.352 pada perdagangan Selasa.",
+    "Nilai transaksi bursa tercatat mencapai Rp6,16 triliun dengan volume perdagangan sebanyak 16,81 miliar lembar saham.",
+    "Penurunan indeks dipimpin pelemahan sektor teknologi sebesar 0,98 persen, meski sektor energi naik 0,7 persen."
    ],
-   "penting": "Informasi proyeksi pergerakan indeks dan level support-resistance membantu investor mengantisipasi arah pasar serta mengelola risiko portofolio saham."
+   "penting": "Perkembangan IHSG dan rotasi sektoral mencerminkan arah pergerakan modal harian serta sentimen pasar modal domestik maupun global."
   },
   {
-   "title": "BEI Buka Loker untuk Fresh Graduate, Simak Syarat dan Cara Daftarnya",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796685636.0,
-   "link": "https://www.cnbcindonesia.com/market/20261207180136-17-791776/bei-buka-loker-untuk-fresh-graduate-simak-syarat-dan-cara-daftarnya",
-   "cat": "saham",
-   "poin": [
-    "Bursa Efek Indonesia membuka tujuh lowongan kerja dengan empat posisi yang dapat dilamar lulusan baru S1.",
-    "Posisi untuk lulusan baru meliputi Procurement, Information Security, IT Strategy and Enterprise Architecture, serta Trading Surveillance Officer.",
-    "Pelamar wajib memiliki Indeks Prestasi Kumulatif minimal 3,00 dari skala 4,00 serta menguasai komputer dan bahasa Inggris."
-   ],
-   "penting": "Informasi rekrutmen ini memberikan wawasan mengenai pemenuhan kebutuhan sumber daya manusia pada lembaga pengelola pasar modal Indonesia."
-  },
-  {
-   "title": "Defisit APBN Capai Rp464,7 Triliun hingga November 2026.",
-   "publisher": "Okezone",
-   "ts": 1796684895.0,
-   "link": "https://economy.okezone.com/read/2026/12/07/320/3258417/defisit-apbn-capai-rp464-7-triliun-hingga-november-2026",
+   "title": "Prabowo Tanya BI Biang Kerok Rupiah Tembus Rp18.400 per Dolar AS",
+   "publisher": "CNN Indonesia",
+   "ts": 1796739586.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as",
    "cat": "makro",
    "poin": [
-    "Defisit Anggaran Pendapatan dan Belanja Negara mencapai Rp464,7 triliun atau 1,8 persen PDB hingga November 2026.",
-    "Realisasi belanja negara tercatat sebesar Rp3.383,7 triliun atau setara 88,1 persen dari total pagu anggaran.",
-    "Pendapatan negara mengumpulkan Rp2.919 triliun atau mencapai 92,6 persen dari target tahunan APBN 2026."
+    "Presiden Prabowo Subianto menanyakan penyebab nilai tukar rupiah yang melemah hingga menembus Rp18.400 per dolar AS kepada BI.",
+    "Gubernur Bank Indonesia Destry Damayanti menyatakan pelemahan mata uang lebih dipicu faktor sentimen pasar global maupun domestik.",
+    "Bank Indonesia menegaskan posisi rupiah saat ini di bawah nilai wajar meski fundamental ekonomi nasional dinilai tetap kuat."
    ],
-   "penting": "Kinerja APBN mencerminkan kondisi fiskal negara yang menjadi salah satu indikator stabilitas makroekonomi bagi para pelaku pasar."
+   "penting": "Fluktuasi nilai tukar rupiah berdampak langsung terhadap beban impor emiten, inflasi, serta stabilitas pasar obligasi dan saham."
   },
   {
-   "title": "Potret China Pamer Jet-Jet Tempur Canggih, \"Pelangi\" Lukis Langit",
+   "title": "Ngeri! 14 Tentara AS Tewas Bunuh Diri sejak Perang Iran Pecah",
    "publisher": "CNBC Indonesia",
-   "ts": 1796655600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261207162607-7-791740/potret-china-pamer-jet-jet-tempur-canggih-pelangi-lukis-langit",
+   "ts": 1796740800.0,
+   "link": "https://www.cnbcindonesia.com/news/20261208144342-4-792059/ngeri-14-tentara-as-tewas-bunuh-diri-sejak-perang-iran-pecah",
    "cat": "global",
    "poin": [
-    "Pameran kedirgantaraan Airshow China ke-16 resmi dibuka di Zhuhai, Provinsi Guangdong pada 7-13 Desember 2026.",
-    "Tim aerobatik Bayi Angkatan Udara China menampilkan atraksi manuver presisi menggunakan enam unit jet tempur J-10C.",
-    "Angkatan Udara China memboyong lebih dari 60 unit peralatan tempur utama dari 33 jenis yang berbeda."
+    "Sebanyak 14 personel militer Amerika Serikat dilaporkan tewas bunuh diri sejak perang melawan Iran pecah pada 28 Februari.",
+    "Laporan tersebut dihimpun kantor Hung Cao atas permintaan anggota Komite Angkatan Bersenjata Senat AS, Tammy Duckworth.",
+    "Tekanan mental operasional turut dipicu oleh durasi penugasan kapal induk yang membengkak hingga mencapai 10 bulan."
    ],
-   "penting": "Perkembangan industri kedirgantaraan dan teknologi pertahanan global menjadi acuan bagi investor dalam mengamati dinamika sektor manufaktur canggih."
+   "penting": "Perkembangan konflik bersenjata global memengaruhi stabilitas geopolitik internasional yang dapat berdampak pada premi risiko pasar keuangan."
   },
   {
-   "title": "Harga Bitcoin Mendekati Titik Terendah, Bos Binance Tepis Isu Kuantum",
-   "publisher": "Liputan6",
-   "ts": 1796651426.0,
-   "link": "https://www.liputan6.com/bisnis/read/8350145/harga-bitcoin-mendekati-titik-terendah-bos-binance-tepis-isu-kuantum",
+   "title": "Transaksi Kripto RI per Oktober Turun 13,52%, Ini Penjelasan OJK",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796712817.0,
+   "link": "https://www.cnbcindonesia.com/market/20261208134946-17-792025/transaksi-kripto-ri-per-oktober-turun-1352-ini-penjelasan-ojk",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin sempat jatuh ke US$40.900 sebelum kembali naik melampaui level US$48.000 pada Senin (7/12/2026).",
-    "Peringatan Badan Keamanan Nasional Amerika Serikat memicu kecemasan ancaman komputasi kuantum hingga melikuidasi derivatif US$4,5 miliar.",
-    "Co-CEO Binance Richard Teng menilai penurunan harga tersebut terdorong oleh isu tidak berdasar yang memicu ketakutan investor."
+    "Nilai transaksi aset kripto di Indonesia pada Oktober 2026 turun 13,52 persen menjadi Rp26,43 triliun secara bulanan.",
+    "Transaksi instrumen derivatif aset keuangan digital juga mengalami penurunan sebesar 21,13 persen menjadi Rp4,58 triliun.",
+    "Di sisi lain, jumlah akun konsumen aset keuangan digital tetap tumbuh 0,79 persen hingga mencapai 23,69 juta akun."
    ],
-   "penting": "Klarifikasi terkait isu teknologi siber dan pergerakan harga aset digital membantu investor memahami faktor pendorong volatilitas pasar kripto."
+   "penting": "Data transaksi dan jumlah pengguna menggambarkan tren likuiditas serta tingkat partisipasi masyarakat dalam industri aset keuangan digital domestik."
   },
   {
-   "title": "Skandal Minyak Singapura, Broker Untung Ilegal Rp 920 M",
+   "title": "China Terus Borong Emas, Selangkah Lagi Jadi Raja Dunia",
    "publisher": "CNBC Indonesia",
-   "ts": 1796648400.0,
-   "link": "https://www.cnbcindonesia.com/news/20261207162511-4-791739/skandal-minyak-singapura-broker-untung-ilegal-rp-920-m",
+   "ts": 1796741400.0,
+   "link": "https://www.cnbcindonesia.com/news/20261208151737-4-792076/china-terus-borong-emas-selangkah-lagi-jadi-raja-dunia",
    "cat": "komoditas",
    "poin": [
-    "BGC Group melaporkan kasus dugaan transaksi ilegal berkeuntungan US$50 juta atau Rp920 miliar ke kepolisian Singapura.",
-    "Perusahaan perdagangan lokal meraih keuntungan tersebut lewat transaksi minyak jenis nafta dan bensin pada periode 2022 hingga 2025.",
-    "Penyelidikan bermula saat Intercontinental Exchange mendeteksi adanya pola perdagangan tidak wajar pada transaksi unit usaha Saudi Aramco."
+    "Bank sentral China membeli tambahan 19,9 ton emas sepanjang November sehingga cadangannya mencapai 2.455,3 ton.",
+    "Nilai total cadangan emas resmi tersebut kini menembus US$288,4 miliar atau setara Rp5.306 triliun.",
+    "Kepemilikan emas China resmi melampaui Prancis dan Italia, menjadikannya terbesar ketiga di bawah Amerika Serikat dan Jerman."
    ],
-   "penting": "Kasus pelanggaran kepatuhan ini memperlihatkan pentingnya integritas serta pengawasan regulasi dalam menjaga stabilitas transaksi pasar komoditas global."
+   "penting": "Akumulasi cadangan emas oleh bank sentral besar memengaruhi dinamika permintaan global dan tren diversifikasi aset cadangan devisa."
   },
   {
-   "title": "Begini Gerak Saham MEDC dan BRPT Usai Pengumuman Rebalancing FTSE Desember 2026",
-   "publisher": "Liputan6",
-   "ts": 1796686867.0,
-   "link": "https://www.liputan6.com/bisnis/read/8350251/begini-gerak-saham-medc-dan-brpt-usai-pengumuman-rebalancing-ftse-desember-2026",
-   "cat": "saham",
+   "title": "OJK Ungkap Danantara akan Bentuk Asuransi Jiwa Syariah, Modal Rp500 M",
+   "publisher": "CNN Indonesia",
+   "ts": 1796738110.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208203257-78-1436515/ojk-ungkap-danantara-akan-bentuk-asuransi-jiwa-syariah-modal-rp500-m",
+   "cat": "makro",
    "poin": [
-    "FTSE Russell mengeluarkan saham BRPT dan MEDC dari dua seri indeks global efektif per 21 Desember 2026.",
-    "Saham BRPT dikeluarkan dari indeks bisnis lingkungan, sedangkan MEDC dikeluarkan dari indeks ekuitas syariah global.",
-    "Menyusul pengumuman evaluasi tersebut, harga saham BRPT pada penutupan Senin (7/12) merosot 6,08 persen ke level Rp695."
+    "BPI Danantara bersama IFG berencana mendirikan entitas baru bernama PT Asuransi Jiwa Syariah Indonesia.",
+    "Permohonan izin resmi telah diterima regulator pada 2 Desember 2026 dengan syarat modal disetor Rp500 miliar.",
+    "OJK menargetkan legalitas rampung akhir 2026, sementara pengalihan portofolio perusahaan anggota diberi tenggat hingga Maret 2027."
    ],
-   "penting": "Perubahan konstituen indeks global seperti FTSE mempengaruhi arus modal institusional serta pergerakan harga saham emiten yang terdampak rebalancing."
+   "penting": "Pembentukan entitas asuransi syariah berskala besar berpotensi mengubah peta persaingan dan struktur permodalan industri keuangan syariah nasional."
   }
  ]
 }
