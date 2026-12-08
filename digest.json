@@ -1,20 +1,7 @@
 {
- "t": 1796767109.1562545,
+ "t": 1796767669.63307,
  "model": "gemini-flash-latest",
  "items": [
-  {
-   "title": "Rencana Indodax Usai Pindah ke Bursa Kripto ICEx",
-   "publisher": "detikFinance",
-   "ts": 1796737906.0,
-   "link": "https://finance.detik.com/fintech/d-8789033/rencana-indodax-usai-pindah-ke-bursa-kripto-icex",
-   "cat": "saham",
-   "poin": [
-    "INDODAX resmi menjadi Anggota Bursa di Indonesia Crypto Exchange (ICEx) terhitung sejak 25 November 2026.",
-    "Transisi keanggotaan ini dirancang guna meningkatkan infrastruktur perdagangan, kualitas layanan, dan inovasi produk aset digital nasional.",
-    "Struktur ekosistem melibatkan ICEx di bawah pengawasan OJK, didukung CACI untuk kliring dan ICC sebagai kustodian aset."
-   ],
-   "penting": "Struktur bursa kripto resmi dan pemisahan fungsi kustodian memengaruhi keamanan operasional serta perlindungan dana investor aset digital domestik."
-  },
   {
    "title": "OJK: 325 emiten belum penuhi \"free float\" 15 persen per September 2026",
    "publisher": "Antara",
@@ -22,11 +9,24 @@
    "link": "https://www.antaranews.com/berita/5907047/ojk-325-emiten-belum-penuhi-free-float-15-persen-per-september-2026",
    "cat": "saham",
    "poin": [
-    "OJK mendata sebanyak 325 emiten belum memenuhi batas minimum porsi saham publik sebesar 15 persen per September 2026.",
-    "Sebanyak 241 perusahaan bermodal di bawah Rp5 triliun memiliki tenggat waktu penyesuaian hingga 31 Maret 2029.",
-    "Sisanya, 84 emiten berkapitalisasi di atas Rp5 triliun wajib memenuhi ketentuan bertahap paling lambat 31 Maret 2027."
+    "OJK mencatat sebanyak 325 emiten belum memenuhi aturan batas minimum porsi saham publik sebesar 15 persen per September 2026.",
+    "Sebanyak 241 emiten berkapitalisasi pasar di bawah Rp5 triliun memiliki tenggat pemenuhan ketentuan hingga 31 Maret 2029.",
+    "Sebanyak 84 emiten berkapitalisasi di atas Rp5 triliun wajib memenuhinya secara bertahap mulai 31 Maret 2027."
    ],
-   "penting": "Ketentuan free float memengaruhi likuiditas perdagangan saham dan potensi penyesuaian struktur kepemilikan emiten di bursa efek."
+   "penting": "Aturan ini memengaruhi likuiditas perdagangan saham publik serta kelangsungan pencatatan sejumlah emiten di Bursa Efek Indonesia."
+  },
+  {
+   "title": "IHSG Melemah Tipis ke 5.352 Sore Ini",
+   "publisher": "CNN Indonesia",
+   "ts": 1796721760.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208161834-92-1436385/ihsg-melemah-tipis-ke-5352-sore-ini",
+   "cat": "saham",
+   "poin": [
+    "IHSG ditutup melemah 0,10 persen atau turun 5,37 poin menuju level 5.352 pada perdagangan Selasa (8/12).",
+    "Nilai transaksi perdagangan bursa mencapai Rp6,16 triliun dengan volume transaksi sebesar 16,81 miliar lembar saham.",
+    "Pelemahan dipimpin penurunan sektor teknologi sebesar 0,98 persen, meski sektor energi mampu menguat hingga 0,7 persen."
+   ],
+   "penting": "Data pergerakan indeks dan sektoral mencerminkan arah arus modal harian serta sentimen penekan perdagangan saham domestik."
   },
   {
    "title": "Prabowo Tanya BI Biang Kerok Rupiah Tembus Rp18.400 per Dolar AS",
@@ -35,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as",
    "cat": "makro",
    "poin": [
-    "Nilai tukar rupiah melemah hingga menembus angka Rp18.400 per dolar AS dalam pergerakan pasar valuta asing.",
-    "Presiden Prabowo Subianto meminta Bank Indonesia tetap menjaga stabilitas nilai mata uang domestik tanpa memberikan arahan khusus.",
-    "Gubernur BI Destry Damayanti menyebut pelemahan dipicu sentimen pasar, meski fundamental ekonomi dan posisi rupiah dinilai masih wajar."
+    "Gubernur BI Destry Damayanti menyatakan pelemahan mata uang dipicu sentimen pasar domestik dan global, bukan faktor fundamental ekonomi.",
+    "Bank Indonesia terus menjaga stabilitas kurs karena menilai posisi rupiah saat ini berada di bawah nilai wajarnya.",
+    "Aliran modal asing masuk tercatat sebesar US$14,13 miliar melalui instrumen SBN dan SRBI didukung insentif biaya lindung nilai."
    ],
-   "penting": "Pergerakan kurs rupiah dan intervensi bank sentral menjadi indikator penting dalam penyesuaian portofolio aset berbasis valuta asing."
+   "penting": "Fluktuasi kurs rupiah dan arus modal asing langsung memengaruhi stabilitas moneter serta beban operasional emiten di pasar modal."
   },
   {
    "title": "Ngeri! 14 Tentara AS Tewas Bunuh Diri sejak Perang Iran Pecah",
@@ -48,24 +48,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261208144342-4-792059/ngeri-14-tentara-as-tewas-bunuh-diri-sejak-perang-iran-pecah",
    "cat": "global",
    "poin": [
-    "Sebanyak 14 personel militer Amerika Serikat dilaporkan tewas bunuh diri sejak pecahnya perang dengan Iran pada 28 Februari.",
-    "Empat kapal induk yang tidak terlibat perang langsung justru mencatatkan 65 percobaan dan enam kematian akibat bunuh diri.",
-    "Data resmi diserahkan oleh Hung Cao kepada Komite Angkatan Bersenjata Senat AS atas permintaan Senator Tammy Duckworth."
+    "Sebanyak 14 prajurit militer Amerika Serikat tewas bunuh diri sejak perang melawan Iran meletus pada 28 Februari.",
+    "Angkatan Laut AS mencatat 124 percobaan bunuh diri pada sembilan gugus tempur kapal induk di seluruh dunia.",
+    "Lima gugus tempur penugasan operasi Iran mencatat delapan kematian, sedangkan empat gugus nonsubjek operasi mencatat enam kematian."
    ],
-   "penting": "Kondisi internal militer Amerika Serikat dapat memengaruhi stabilitas operasi pertahanan dan tensi geopolitik di kawasan Timur Tengah."
+   "penting": "Perkembangan konflik militer global menjadi faktor geopolitik yang memengaruhi tingkat risiko pasar keuangan dan komoditas internasional."
   },
   {
-   "title": "Transaksi Kripto Anjlok 13,5%, Penggunanya Justru Makin Banyak",
-   "publisher": "detikFinance",
-   "ts": 1796716170.0,
-   "link": "https://finance.detik.com/fintech/d-8788609/transaksi-kripto-anjlok-13-5-penggunanya-justru-makin-banyak",
+   "title": "Transaksi Kripto RI per Oktober Turun 13,52%, Ini Penjelasan OJK",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796712817.0,
+   "link": "https://www.cnbcindonesia.com/market/20261208134946-17-792025/transaksi-kripto-ri-per-oktober-turun-1352-ini-penjelasan-ojk",
    "cat": "kripto",
    "poin": [
-    "Nilai transaksi aset kripto di Indonesia merosot 13,52 persen secara bulanan menjadi Rp26,43 triliun pada Oktober 2026.",
-    "Perdagangan derivatif aset keuangan digital ikut anjlok 21,13 persen dibanding bulan sebelumnya ke posisi Rp4,58 triliun.",
-    "Meski nilai perdagangan turun, jumlah akun investor tercatat tumbuh 0,79 persen secara bulanan mencapai 23,69 juta akun."
+    "OJK mencatat nilai transaksi aset kripto di Indonesia turun 13,52 persen menjadi Rp26,43 triliun pada Oktober 2026.",
+    "Transaksi derivatif aset keuangan digital juga mengalami penurunan sebesar 21,13 persen secara bulanan menjadi Rp4,58 triliun.",
+    "Jumlah akun konsumen aset keuangan digital tetap bertumbuh 0,79 persen secara bulanan hingga mencapai 23,69 juta akun."
    ],
-   "penting": "Data volume transaksi dan pertumbuhan basis pemakai memberikan gambaran mengenai tren aktivitas serta regulasi industri kripto domestik."
+   "penting": "Informasi volume transaksi dan regulasi baru menjadi acuan perkembangan aktivitas perdagangan serta tingkat adopsi instrumen kripto domestik."
   },
   {
    "title": "China Terus Borong Emas, Selangkah Lagi Jadi Raja Dunia",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261208151737-4-792076/china-terus-borong-emas-selangkah-lagi-jadi-raja-dunia",
    "cat": "komoditas",
    "poin": [
-    "Akumulasi tersebut menempatkan China melampaui Prancis dan Italia sebagai pemilik cadangan emas resmi terbesar ketiga di dunia.",
-    "Porsi emas baru mencakup delapan persen dari total cadangan devisa negara China yang nilainya sebesar US$3,7 triliun.",
-    "Pembelian bulanan terus dilakukan PBOC untuk diversifikasi cadangan di tengah penurunan harga emas dunia menjadi US$3.767 per ons."
+    "Akumulasi ini membuat cadangan emas China melampaui kepemilikan Prancis dan Italia di peringkat global.",
+    "Posisi China kini berada di bawah cadangan milik Amerika Serikat sebanyak 8.133,5 ton dan Jerman sebesar 3.349,1 ton.",
+    "Aksi borong dilakukan saat harga emas terkoreksi sekitar 33 persen dari rekor tertinggi ke kisaran US$3.767 per ons."
    ],
-   "penting": "Tindakan akumulasi emas oleh bank sentral besar dapat memengaruhi dinamika permintaan global serta pergerakan harga komoditas logam mulia."
+   "penting": "Pembelian emas oleh bank sentral memengaruhi dinamika pasokan fisik, tren harga emas dunia, serta diversifikasi cadangan devisa."
   },
   {
    "title": "OJK Ungkap Danantara akan Bentuk Asuransi Jiwa Syariah, Modal Rp500 M",
@@ -87,11 +87,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261208203257-78-1436515/ojk-ungkap-danantara-akan-bentuk-asuransi-jiwa-syariah-modal-rp500-m",
    "cat": "makro",
    "poin": [
-    "OJK memproses pendirian PT Asuransi Jiwa Syariah Indonesia yang dibentuk di bawah naungan IFG dan BPI Danantara.",
-    "Permohonan perizinan entitas baru tersebut diajukan pada 2 Desember 2026 dengan syarat modal disetor senilai Rp500 miliar.",
-    "Otoritas memberikan tenggat waktu pengalihan portofolio perusahaan yang bergabung ke entitas syariah hingga Maret 2027 mendatang."
+    "BPI Danantara bersama IFG berencana mendirikan PT Asuransi Jiwa Syariah Indonesia dengan setoran modal sebesar Rp500 miliar.",
+    "OJK menerima permohonan izin pendirian pada 2 Desember 2026 dan menargetkan proses legalitas rampung akhir tahun 2026.",
+    "Pengalihan portofolio dari entitas yang tergabung ke perusahaan asuransi syariah baru tersebut diberi batas waktu hingga Maret 2027."
    ],
-   "penting": "Konsolidasi industri asuransi syariah berskala negara menjadi perhatian bagi pemegang polis terkait kepastian pengalihan portofolio produk keuangan mereka."
+   "penting": "Pembentukan entitas asuransi syariah berskala besar berpotensi mengubah lanskap industri keuangan nonbank dan kepatuhan spin-off di Indonesia."
   }
  ]
 }
