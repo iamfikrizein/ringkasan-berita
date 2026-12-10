@@ -1,6 +1,6 @@
 {
- "t": 1796862247.409956,
- "model": "gemini-3.8-flash",
+ "t": 1796864271.1928098,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "IHSG Anjlok 1,68%, Asing Malah Borong 10 Saham Ini",
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261210064616-17-792755/ihsg-anjlok-168-asing-malah-borong-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup melemah 1,68 persen ke level 5.262,60 pada perdagangan Rabu (9/12/2026).",
-    "Total nilai transaksi bursa mencapai Rp5,89 triliun dengan aksi jual bersih investor asing sebesar Rp197,7 miliar.",
-    "Investor asing mencatatkan transaksi beli sebesar Rp2,1 triliun dan penjualan senilai Rp2,3 triliun di seluruh pasar."
+    "IHSG ditutup melemah 1,68 persen atau 90,02 poin ke level 5.262,60 pada perdagangan Rabu (9/12/2026).",
+    "Total nilai transaksi perdagangan bursa kemarin mencapai Rp5,89 triliun dengan volume 203,65 juta lot.",
+    "Investor asing membukukan penjualan bersih sebesar Rp197,7 miliar di pasar saham domestik pada sesi II."
    ],
-   "penting": "Data transaksi asing memberikan gambaran arah pergerakan dana institusi pada saham-saham tertentu di tengah pelemahan indeks."
+   "penting": "Arah pergerakan dana asing pada saham berkapitalisasi besar dapat mencerminkan rotasi portofolio di tengah pelemahan indeks bursa domestik."
   },
   {
    "title": "Dana Asing Kabur Rp197,9 M, Asing Lepas 10 Saham Ini",
@@ -22,37 +22,37 @@
    "link": "https://www.cnbcindonesia.com/market/20261210064236-17-792754/dana-asing-kabur-rp1979-m-asing-lepas-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "Investor asing membukukan penjualan bersih senilai Rp197,7 miliar saat IHSG terkoreksi ke 5.262,60 pada Rabu (9/12/2026).",
-    "Total penjualan asing tercatat sebesar Rp2,3 triliun, melampaui nilai pembelian yang hanya mencapai Rp2,1 triliun.",
-    "Saham GOTO dan BREN menjadi yang paling banyak dijual asing dengan nilai masing-masing Rp65 miliar dan Rp58 miliar."
+    "Investor asing mencatatkan aksi jual bersih senilai Rp197,7 miliar pada perdagangan bursa hari Rabu (9/12/2026).",
+    "Pelepasan saham oleh asing terjadi saat IHSG terkoreksi 1,68 persen ke level 5.262,60 dengan transaksi Rp5,89 triliun.",
+    "Total nilai penjualan investor asing tercatat Rp2,3 triliun, melampaui nilai pembelian mereka sebesar Rp2,1 triliun."
    ],
-   "penting": "Informasi distribusi pelepasan aset oleh asing membantu investor mencermati saham mana saja yang mengalami tekanan jual terbesar."
+   "penting": "Distribusi aksi jual bersih oleh investor asing memberikan indikasi saham-saham likuid yang sedang mengalami tekanan keluar dana pasar modal."
   },
   {
-   "title": "The Fed Naikkan Suku Bunga ke 4,25% dan Abaikan Kritik Keras Trump",
-   "publisher": "CNN Indonesia",
-   "ts": 1796861862.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
+   "title": "BI Bongkar Kondisi Ekonomi Jakarta Jelang Tutup Tahun 2026",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796862300.0,
+   "link": "https://www.cnbcindonesia.com/news/20261210065450-4-792756/bi-bongkar-kondisi-ekonomi-jakarta-jelang-tutup-tahun-2026",
    "cat": "makro",
    "poin": [
-    "Ketua The Fed Kevin Warsh menegaskan kenaikan diputuskan secara bulat demi meredam inflasi yang masih dinilai tinggi.",
-    "Sebanyak 52 persen komponen indeks belanja personal konsumsi tahunan di AS masih berada di atas target 2 persen.",
-    "Mayoritas pejabat The Fed memproyeksikan potensi kenaikan suku bunga lanjutan setidaknya 50 basis poin pada tahun 2027."
+    "Ekonomi DKI Jakarta tumbuh 5,87 persen secara tahunan pada kuartal III-2026, meningkat dari kuartal II sebesar 5,52 persen.",
+    "Kinerja pertumbuhan ekonomi Ibu Kota tersebut didorong oleh konsumsi rumah tangga serta investasi yang masih terjaga kuat.",
+    "Tingkat inflasi Jakarta tercatat melandai dari 2,52 persen pada Oktober 2026 menjadi 2,26 persen pada November 2026."
    ],
-   "penting": "Kebijakan suku bunga bank sentral AS memengaruhi likuiditas global, pergerakan nilai tukar, dan arus modal di pasar berkembang."
+   "penting": "Data pertumbuhan ekonomi dan inflasi regional mencerminkan kondisi daya beli masyarakat serta tren konsumsi yang memengaruhi kinerja pasar domestik."
   },
   {
-   "title": "RI Kebut 5 Kerja Sama Dagang, Bidik Pasar Eropa-AS",
-   "publisher": "CNN Indonesia",
-   "ts": 1796849107.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261208174428-532-1436454/ri-kebut-5-kerja-sama-dagang-bidik-pasar-eropa-as",
+   "title": "Potret Horor Penembakan di Klinik Gigi Jepang, 2 Orang Ditemukan Tewas",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796863200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261208194127-7-792194/potret-horor-penembakan-di-klinik-gigi-jepang-2-orang-ditemukan-tewas",
    "cat": "global",
    "poin": [
-    "Pemerintah menargetkan implementasi lima perjanjian kerja sama perdagangan internasional mulai berlaku pada Januari 2027.",
-    "Perundingan dagang yang dipercepat meliputi kesepakatan dengan Uni Eropa, Amerika Serikat, Kanada, Eurasia, serta aksesi pada CPTPP.",
-    "Langkah tersebut ditempuh untuk menekan beban tarif ekspor produk Indonesia ke Eropa yang kini mencapai 12 hingga 17 persen."
+    "Dua orang ditemukan meninggal dunia akibat dugaan insiden penembakan di klinik gigi Kota Hiroshima pada Rabu (9/12/2026).",
+    "Pihak kepolisian setempat mengonfirmasi kematian korban dan menemukan objek menyerupai senjata api di lokasi tempat kejadian.",
+    "Salah satu korban diduga berprofesi dokter gigi, sementara pelaku dicurigai menembak korban sebelum kemudian mengakhiri hidupnya sendiri."
    ],
-   "penting": "Kesepakatan tarif dan kemudahan ekspor memengaruhi kinerja pendapatan emiten sektor manufaktur serta perdagangan di bursa domestik."
+   "penting": "Perkembangan keamanan di negara mitra ekonomi utama menjadi faktor pemantauan risiko terhadap stabilitas hukum dan ketertiban sosial kawasan."
   },
   {
    "title": "Transaksi Kripto Ilegal Rp1.000 Triliun, Negara Terancam Kehilangan Pajak",
@@ -61,37 +61,37 @@
    "link": "https://economy.okezone.com/read/2026/12/09/320/3258928/transaksi-kripto-ilegal-rp1-000-triliun-negara-terancam-kehilangan-pajak",
    "cat": "kripto",
    "poin": [
-    "Transaksi kripto domestik pada platform luar negeri tanpa izin diproyeksikan menembus lebih dari Rp1.000 triliun per tahun.",
-    "Nilai transaksi ilegal tersebut setara 2,7 kali lipat dari transaksi legal 2025 yang tercatat sebesar Rp482,23 triliun.",
-    "Celios menyatakan perbedaan aturan perpajakan menjadi pemicu kebocoran transaksi kripto ke luar negeri hingga Rp2.500 triliun."
+    "Nilai transaksi aset kripto pada platform luar negeri tanpa izin diperkirakan melampaui Rp1.000 triliun per tahun.",
+    "Volume transaksi tidak berizin tersebut tercatat mencapai 2,7 kali lebih tinggi dibandingkan transaksi legal 2025 sebesar Rp482,23 triliun.",
+    "Direktur Celios Nailul Huda menyebut disparitas regulasi pajak memicu sekitar Rp2.500 triliun transaksi keluar tanpa tercatat resmi."
    ],
-   "penting": "Pengawasan transaksi dan regulasi pajak aset digital menjadi penentu arah kepatuhan serta tingkat risiko perlindungan modal investor."
+   "penting": "Pengawasan transaksi aset digital memengaruhi potensi penerimaan pajak negara serta standar mitigasi risiko bagi konsumen sektor keuangan."
   },
   {
-   "title": "Lifting Minyak RI Belum Sentuh 600.000 Barel per Desember 2026",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796825404.0,
-   "link": "https://www.cnbcindonesia.com/news/20261209164103-4-792504/lifting-minyak-ri-belum-sentuh-600000-barel-per-desember-2026",
+   "title": "Harga Emas Terbang Meski The Fed Naikkan Bunga",
+   "publisher": "Liputan6",
+   "ts": 1796862601.0,
+   "link": "https://www.liputan6.com/bisnis/read/8351655/harga-emas-terbang-meski-the-fed-naikkan-bunga",
    "cat": "komoditas",
    "poin": [
-    "Realisasi lifting minyak mentah nasional dilaporkan telah mendekati besaran 600.000 barel per hari per Desember 2026.",
-    "Volume tersebut masih belum memenuhi target Anggaran Pendapatan dan Belanja Negara 2026 yang ditetapkan sebesar 610.000 barel per hari.",
-    "Kondisi mayoritas sumur migas yang menua menjadi pemicu utama penurunan produksi alamiah pada industri hulu migas."
+    "Harga emas spot melonjak 73,80 dolar AS atau 1,96 persen menjadi 3.832,10 dolar AS per ons pada Rabu.",
+    "Penguatan emas terjadi bersamaan dengan turunnya imbal hasil obligasi pemerintah AS tenor 10 tahun mendekati 4,95 persen.",
+    "Bank sentral AS sebelumnya telah menaikkan suku bunga acuan 25 basis poin ke kisaran 4,00 hingga 4,25 persen."
    ],
-   "penting": "Realisasi lifting minyak menentukan capaian penerimaan negara dan memengaruhi proyeksi kinerja emiten yang bergerak di sektor hulu migas."
+   "penting": "Pergerakan harga komoditas emas menggambarkan penyesuaian pasar terhadap perubahan imbal hasil surat utang dan peningkatan risiko geopolitik global."
   },
   {
-   "title": "IHSG Diproyeksi Bakal Lesu Hari Ini",
+   "title": "The Fed Naikkan Suku Bunga ke 4,25% dan Abaikan Kritik Keras Trump",
    "publisher": "CNN Indonesia",
-   "ts": 1796858647.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261210061559-92-1437002/ihsg-diproyeksi-bakal-lesu-hari-ini",
-   "cat": "saham",
+   "ts": 1796861862.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
+   "cat": "makro",
    "poin": [
-    "IHSG diproyeksikan melemah pada Kamis (10/12) setelah terkoreksi 1,68 persen menuju posisi 5.262 pada perdagangan sebelumnya.",
-    "Analis Mirae Asset Sekuritas menilai sentimen kebijakan hawkish The Fed serta arus modal keluar masih menekan indeks domestik.",
-    "Kajian teknikal memproyeksikan area batas bawah IHSG berada pada kisaran 4.961 hingga 5.182."
+    "Keputusan diambil secara bulat oleh pejabat moneter karena laju inflasi AS dinilai masih berada di atas target.",
+    "Langkah tersebut menegaskan independensi bank sentral sekaligus mengabaikan desakan Presiden Donald Trump untuk memangkas suku bunga acuan.",
+    "Mayoritas pembuat kebijakan The Fed memproyeksikan potensi kenaikan suku bunga lanjutan setidaknya 50 basis poin pada tahun 2027."
    ],
-   "penting": "Proyeksi teknikal dan faktor pemicu tekanan pasar menjadi referensi investor untuk menentukan batasan risiko dalam transaksi harian."
+   "penting": "Arah kebijakan moneter bank sentral Amerika Serikat memengaruhi likuiditas global, biaya pinjaman, dan aliran modal asing antarnegara."
   }
  ]
 }
