@@ -1,97 +1,97 @@
 {
- "t": 1796767669.63307,
- "model": "gemini-flash-latest",
+ "t": 1796862247.409956,
+ "model": "gemini-3.8-flash",
  "items": [
   {
-   "title": "OJK: 325 emiten belum penuhi \"free float\" 15 persen per September 2026",
-   "publisher": "Antara",
-   "ts": 1796723787.0,
-   "link": "https://www.antaranews.com/berita/5907047/ojk-325-emiten-belum-penuhi-free-float-15-persen-per-september-2026",
+   "title": "IHSG Anjlok 1,68%, Asing Malah Borong 10 Saham Ini",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796862016.0,
+   "link": "https://www.cnbcindonesia.com/market/20261210064616-17-792755/ihsg-anjlok-168-asing-malah-borong-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "OJK mencatat sebanyak 325 emiten belum memenuhi aturan batas minimum porsi saham publik sebesar 15 persen per September 2026.",
-    "Sebanyak 241 emiten berkapitalisasi pasar di bawah Rp5 triliun memiliki tenggat pemenuhan ketentuan hingga 31 Maret 2029.",
-    "Sebanyak 84 emiten berkapitalisasi di atas Rp5 triliun wajib memenuhinya secara bertahap mulai 31 Maret 2027."
+    "IHSG ditutup melemah 1,68 persen ke level 5.262,60 pada perdagangan Rabu (9/12/2026).",
+    "Total nilai transaksi bursa mencapai Rp5,89 triliun dengan aksi jual bersih investor asing sebesar Rp197,7 miliar.",
+    "Investor asing mencatatkan transaksi beli sebesar Rp2,1 triliun dan penjualan senilai Rp2,3 triliun di seluruh pasar."
    ],
-   "penting": "Aturan ini memengaruhi likuiditas perdagangan saham publik serta kelangsungan pencatatan sejumlah emiten di Bursa Efek Indonesia."
+   "penting": "Data transaksi asing memberikan gambaran arah pergerakan dana institusi pada saham-saham tertentu di tengah pelemahan indeks."
   },
   {
-   "title": "IHSG Melemah Tipis ke 5.352 Sore Ini",
-   "publisher": "CNN Indonesia",
-   "ts": 1796721760.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261208161834-92-1436385/ihsg-melemah-tipis-ke-5352-sore-ini",
+   "title": "Dana Asing Kabur Rp197,9 M, Asing Lepas 10 Saham Ini",
+   "publisher": "CNBC Indonesia",
+   "ts": 1796861436.0,
+   "link": "https://www.cnbcindonesia.com/market/20261210064236-17-792754/dana-asing-kabur-rp1979-m-asing-lepas-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup melemah 0,10 persen atau turun 5,37 poin menuju level 5.352 pada perdagangan Selasa (8/12).",
-    "Nilai transaksi perdagangan bursa mencapai Rp6,16 triliun dengan volume transaksi sebesar 16,81 miliar lembar saham.",
-    "Pelemahan dipimpin penurunan sektor teknologi sebesar 0,98 persen, meski sektor energi mampu menguat hingga 0,7 persen."
+    "Investor asing membukukan penjualan bersih senilai Rp197,7 miliar saat IHSG terkoreksi ke 5.262,60 pada Rabu (9/12/2026).",
+    "Total penjualan asing tercatat sebesar Rp2,3 triliun, melampaui nilai pembelian yang hanya mencapai Rp2,1 triliun.",
+    "Saham GOTO dan BREN menjadi yang paling banyak dijual asing dengan nilai masing-masing Rp65 miliar dan Rp58 miliar."
    ],
-   "penting": "Data pergerakan indeks dan sektoral mencerminkan arah arus modal harian serta sentimen penekan perdagangan saham domestik."
+   "penting": "Informasi distribusi pelepasan aset oleh asing membantu investor mencermati saham mana saja yang mengalami tekanan jual terbesar."
   },
   {
-   "title": "Prabowo Tanya BI Biang Kerok Rupiah Tembus Rp18.400 per Dolar AS",
+   "title": "The Fed Naikkan Suku Bunga ke 4,25% dan Abaikan Kritik Keras Trump",
    "publisher": "CNN Indonesia",
-   "ts": 1796739586.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as",
+   "ts": 1796861862.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
    "cat": "makro",
    "poin": [
-    "Gubernur BI Destry Damayanti menyatakan pelemahan mata uang dipicu sentimen pasar domestik dan global, bukan faktor fundamental ekonomi.",
-    "Bank Indonesia terus menjaga stabilitas kurs karena menilai posisi rupiah saat ini berada di bawah nilai wajarnya.",
-    "Aliran modal asing masuk tercatat sebesar US$14,13 miliar melalui instrumen SBN dan SRBI didukung insentif biaya lindung nilai."
+    "Ketua The Fed Kevin Warsh menegaskan kenaikan diputuskan secara bulat demi meredam inflasi yang masih dinilai tinggi.",
+    "Sebanyak 52 persen komponen indeks belanja personal konsumsi tahunan di AS masih berada di atas target 2 persen.",
+    "Mayoritas pejabat The Fed memproyeksikan potensi kenaikan suku bunga lanjutan setidaknya 50 basis poin pada tahun 2027."
    ],
-   "penting": "Fluktuasi kurs rupiah dan arus modal asing langsung memengaruhi stabilitas moneter serta beban operasional emiten di pasar modal."
+   "penting": "Kebijakan suku bunga bank sentral AS memengaruhi likuiditas global, pergerakan nilai tukar, dan arus modal di pasar berkembang."
   },
   {
-   "title": "Ngeri! 14 Tentara AS Tewas Bunuh Diri sejak Perang Iran Pecah",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796740800.0,
-   "link": "https://www.cnbcindonesia.com/news/20261208144342-4-792059/ngeri-14-tentara-as-tewas-bunuh-diri-sejak-perang-iran-pecah",
+   "title": "RI Kebut 5 Kerja Sama Dagang, Bidik Pasar Eropa-AS",
+   "publisher": "CNN Indonesia",
+   "ts": 1796849107.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261208174428-532-1436454/ri-kebut-5-kerja-sama-dagang-bidik-pasar-eropa-as",
    "cat": "global",
    "poin": [
-    "Sebanyak 14 prajurit militer Amerika Serikat tewas bunuh diri sejak perang melawan Iran meletus pada 28 Februari.",
-    "Angkatan Laut AS mencatat 124 percobaan bunuh diri pada sembilan gugus tempur kapal induk di seluruh dunia.",
-    "Lima gugus tempur penugasan operasi Iran mencatat delapan kematian, sedangkan empat gugus nonsubjek operasi mencatat enam kematian."
+    "Pemerintah menargetkan implementasi lima perjanjian kerja sama perdagangan internasional mulai berlaku pada Januari 2027.",
+    "Perundingan dagang yang dipercepat meliputi kesepakatan dengan Uni Eropa, Amerika Serikat, Kanada, Eurasia, serta aksesi pada CPTPP.",
+    "Langkah tersebut ditempuh untuk menekan beban tarif ekspor produk Indonesia ke Eropa yang kini mencapai 12 hingga 17 persen."
    ],
-   "penting": "Perkembangan konflik militer global menjadi faktor geopolitik yang memengaruhi tingkat risiko pasar keuangan dan komoditas internasional."
+   "penting": "Kesepakatan tarif dan kemudahan ekspor memengaruhi kinerja pendapatan emiten sektor manufaktur serta perdagangan di bursa domestik."
   },
   {
-   "title": "Transaksi Kripto RI per Oktober Turun 13,52%, Ini Penjelasan OJK",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796712817.0,
-   "link": "https://www.cnbcindonesia.com/market/20261208134946-17-792025/transaksi-kripto-ri-per-oktober-turun-1352-ini-penjelasan-ojk",
+   "title": "Transaksi Kripto Ilegal Rp1.000 Triliun, Negara Terancam Kehilangan Pajak",
+   "publisher": "Okezone",
+   "ts": 1796818098.0,
+   "link": "https://economy.okezone.com/read/2026/12/09/320/3258928/transaksi-kripto-ilegal-rp1-000-triliun-negara-terancam-kehilangan-pajak",
    "cat": "kripto",
    "poin": [
-    "OJK mencatat nilai transaksi aset kripto di Indonesia turun 13,52 persen menjadi Rp26,43 triliun pada Oktober 2026.",
-    "Transaksi derivatif aset keuangan digital juga mengalami penurunan sebesar 21,13 persen secara bulanan menjadi Rp4,58 triliun.",
-    "Jumlah akun konsumen aset keuangan digital tetap bertumbuh 0,79 persen secara bulanan hingga mencapai 23,69 juta akun."
+    "Transaksi kripto domestik pada platform luar negeri tanpa izin diproyeksikan menembus lebih dari Rp1.000 triliun per tahun.",
+    "Nilai transaksi ilegal tersebut setara 2,7 kali lipat dari transaksi legal 2025 yang tercatat sebesar Rp482,23 triliun.",
+    "Celios menyatakan perbedaan aturan perpajakan menjadi pemicu kebocoran transaksi kripto ke luar negeri hingga Rp2.500 triliun."
    ],
-   "penting": "Informasi volume transaksi dan regulasi baru menjadi acuan perkembangan aktivitas perdagangan serta tingkat adopsi instrumen kripto domestik."
+   "penting": "Pengawasan transaksi dan regulasi pajak aset digital menjadi penentu arah kepatuhan serta tingkat risiko perlindungan modal investor."
   },
   {
-   "title": "China Terus Borong Emas, Selangkah Lagi Jadi Raja Dunia",
+   "title": "Lifting Minyak RI Belum Sentuh 600.000 Barel per Desember 2026",
    "publisher": "CNBC Indonesia",
-   "ts": 1796741400.0,
-   "link": "https://www.cnbcindonesia.com/news/20261208151737-4-792076/china-terus-borong-emas-selangkah-lagi-jadi-raja-dunia",
+   "ts": 1796825404.0,
+   "link": "https://www.cnbcindonesia.com/news/20261209164103-4-792504/lifting-minyak-ri-belum-sentuh-600000-barel-per-desember-2026",
    "cat": "komoditas",
    "poin": [
-    "Akumulasi ini membuat cadangan emas China melampaui kepemilikan Prancis dan Italia di peringkat global.",
-    "Posisi China kini berada di bawah cadangan milik Amerika Serikat sebanyak 8.133,5 ton dan Jerman sebesar 3.349,1 ton.",
-    "Aksi borong dilakukan saat harga emas terkoreksi sekitar 33 persen dari rekor tertinggi ke kisaran US$3.767 per ons."
+    "Realisasi lifting minyak mentah nasional dilaporkan telah mendekati besaran 600.000 barel per hari per Desember 2026.",
+    "Volume tersebut masih belum memenuhi target Anggaran Pendapatan dan Belanja Negara 2026 yang ditetapkan sebesar 610.000 barel per hari.",
+    "Kondisi mayoritas sumur migas yang menua menjadi pemicu utama penurunan produksi alamiah pada industri hulu migas."
    ],
-   "penting": "Pembelian emas oleh bank sentral memengaruhi dinamika pasokan fisik, tren harga emas dunia, serta diversifikasi cadangan devisa."
+   "penting": "Realisasi lifting minyak menentukan capaian penerimaan negara dan memengaruhi proyeksi kinerja emiten yang bergerak di sektor hulu migas."
   },
   {
-   "title": "OJK Ungkap Danantara akan Bentuk Asuransi Jiwa Syariah, Modal Rp500 M",
+   "title": "IHSG Diproyeksi Bakal Lesu Hari Ini",
    "publisher": "CNN Indonesia",
-   "ts": 1796738110.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261208203257-78-1436515/ojk-ungkap-danantara-akan-bentuk-asuransi-jiwa-syariah-modal-rp500-m",
-   "cat": "makro",
+   "ts": 1796858647.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261210061559-92-1437002/ihsg-diproyeksi-bakal-lesu-hari-ini",
+   "cat": "saham",
    "poin": [
-    "BPI Danantara bersama IFG berencana mendirikan PT Asuransi Jiwa Syariah Indonesia dengan setoran modal sebesar Rp500 miliar.",
-    "OJK menerima permohonan izin pendirian pada 2 Desember 2026 dan menargetkan proses legalitas rampung akhir tahun 2026.",
-    "Pengalihan portofolio dari entitas yang tergabung ke perusahaan asuransi syariah baru tersebut diberi batas waktu hingga Maret 2027."
+    "IHSG diproyeksikan melemah pada Kamis (10/12) setelah terkoreksi 1,68 persen menuju posisi 5.262 pada perdagangan sebelumnya.",
+    "Analis Mirae Asset Sekuritas menilai sentimen kebijakan hawkish The Fed serta arus modal keluar masih menekan indeks domestik.",
+    "Kajian teknikal memproyeksikan area batas bawah IHSG berada pada kisaran 4.961 hingga 5.182."
    ],
-   "penting": "Pembentukan entitas asuransi syariah berskala besar berpotensi mengubah lanskap industri keuangan nonbank dan kepatuhan spin-off di Indonesia."
+   "penting": "Proyeksi teknikal dan faktor pemicu tekanan pasar menjadi referensi investor untuk menentukan batasan risiko dalam transaksi harian."
   }
  ]
 }
