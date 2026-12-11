@@ -1,5 +1,5 @@
 {
- "t": 1796957752.1979525,
+ "t": 1796959953.6144161,
  "model": "gemini-flash-latest",
  "items": [
   {
@@ -9,11 +9,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261211092109-92-1437524/ihsg-jatuh-lebih-dari-1-persen-ke-5250-jelang-pemilihan-wapres-di-mpr",
    "cat": "saham",
    "poin": [
-    "IHSG melemah 1,16 persen atau 61,43 poin ke level 5.250 pada perdagangan Jumat (11/12) pagi.",
-    "Pelemahan indeks terjadi menjelang proses pemilihan wakil presiden di gedung MPR.",
-    "Sebanyak 372 saham tercatat terkoreksi, 140 saham menguat, dan 222 saham bergerak stagnan pada pembukaan."
+    "IHSG dibuka merosot 61,43 poin atau 1,16 persen ke level 5.250 pada Jumat (11/12).",
+    "Pelemahan indeks terjadi menjelang pelaksanaan proses pemilihan wakil presiden di gedung MPR.",
+    "Tercatat 372 saham mengalami penurunan, dengan nilai transaksi awal mencapai Rp927,68 miliar dan volume 6,93 miliar saham."
    ],
-   "penting": "Pergerakan IHSG mencerminkan respons pasar domestik terhadap dinamika politik nasional dan pergerakan teknikal indeks saham."
+   "penting": "Sentimen politik domestik memicu volatilitas jangka pendek dan mempengaruhi pergerakan harga saham di pasar modal Indonesia."
   },
   {
    "title": "IHSG Jumat dibuka melemah 39,88 poin ke posisi 5.272",
@@ -22,11 +22,10 @@
    "link": "https://www.antaranews.com/berita/5914027/ihsg-jumat-dibuka-melemah-3988-poin-ke-posisi-5272",
    "cat": "saham",
    "poin": [
-    "Indeks LQ45 yang memuat 45 saham unggulan turut terkoreksi 4,44 poin atau 0,80 persen menuju 552,29.",
-    "Penurunan ini mencatatkan pelemahan serentak pada indeks acuan utama dan kelompok saham likuid.",
-    "Laporan pembukaan bursa tersebut tidak memuat penjelasan mengenai pemicu penurunan pergerakan harga saham."
+    "Penurunan ini memperlihatkan pergerakan zona merah pada indeks acuan serta saham-saham berkapitalisasi besar.",
+    "Data pergerakan indeks tersebut dicatat pada sesi pembukaan perdagangan bursa saham domestik akhir pekan."
    ],
-   "penting": "Pelemahan IHSG dan LQ45 di awal sesi memberikan gambaran sentimen pembukaan perdagangan saham bagi investor domestik."
+   "penting": "Pelemahan indeks acuan dan LQ45 menjadi indikator pergerakan kinerja portofolio saham-saham likuid bagi pelaku pasar."
   },
   {
    "title": "Tak Cuma Andalkan Investasi, Ini Cara Pemerintah Kejar Ekonomi 6% 2027",
@@ -35,11 +34,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261211090925-4-793156/tak-cuma-andalkan-investasi-ini-cara-pemerintah-kejar-ekonomi-6-2027",
    "cat": "makro",
    "poin": [
-    "Pemerintah mematok target pertumbuhan ekonomi sebesar 6 persen pada 2027 dengan sasaran pertumbuhan investasi 7 persen.",
-    "Wakil Menteri Keuangan Luky Alfirman menyatakan investasi harus diimbangi peningkatan produktivitas, teknologi, dan alokasi modal.",
-    "Belanja negara kuartal I-2027 akan dipacu untuk momentum Idulfitri, termasuk penyaluran tunjangan hari raya."
+    "Pemerintah menetapkan target pertumbuhan ekonomi sebesar 6 persen untuk 2027 melalui dorongan investasi sebesar 7 persen.",
+    "Wamenkeu Luky Alfirman menyatakan pertumbuhan jangka panjang menuntut peningkatan produktivitas serta efisiensi pemanfaatan modal investasi.",
+    "Menko Perekonomian Airlangga Hartarto merencanakan akselerasi belanja pada kuartal I-2027 bertepatan momentum Idulfitri pada 8 Februari."
    ],
-   "penting": "Target pertumbuhan ekonomi dan alokasi belanja negara mempengaruhi perputaran likuiditas serta prospek kinerja sektor riil dan emiten."
+   "penting": "Proyeksi belanja negara dan target pertumbuhan ekonomi memberikan gambaran mengenai arah likuiditas serta aktivitas sektor riil Indonesia."
   },
   {
    "title": "Lihat Chat yang Dihapus Pakai Fitur Rahasia di WhatsApp",
@@ -48,11 +47,11 @@
    "link": "https://www.cnbcindonesia.com/tech/20261211094904-37-793174/lihat-chat-yang-dihapus-pakai-fitur-rahasia-di-whatsapp",
    "cat": "global",
    "poin": [
-    "Pengguna Android dapat membaca pesan WhatsApp yang dihapus melalui fitur bawaan Riwayat Notifikasi.",
-    "Fitur ini merekam seluruh pemberitahuan yang masuk dalam kurun waktu 24 jam terakhir.",
-    "Pesan dari kontak yang dibisukan atau tidak memunculkan notifikasi tidak akan tercatat pada log."
+    "Pesan WhatsApp yang telah dihapus tetap dapat dibaca pengguna Android memanfaatkan fitur Riwayat Notifikasi.",
+    "Fitur sistem tersebut merekam pemberitahuan masuk dari berbagai aplikasi teks dan percakapan selama 24 jam terakhir.",
+    "Isi pesan hanya tersimpan jika kontak pengirim tidak dibisukan serta notifikasi aplikasi dalam status aktif."
    ],
-   "penting": "Informasi fitur teknologi ini memaparkan fungsionalitas privasi serta pengelolaan pesan bagi pengguna ponsel pintar Android."
+   "penting": "Fitur ini berkaitan dengan pengelolaan data pesan serta privasi komunikasi digital yang digunakan dalam aktivitas harian investor."
   },
   {
    "title": "Harga Kripto 11 Desember 2026: Bitcoin Cs Kompak Tersungkur",
@@ -61,37 +60,37 @@
    "link": "https://www.liputan6.com/bisnis/read/8352368/harga-kripto-11-desember-2026-bitcoin-cs-kompak-tersungkur",
    "cat": "kripto",
    "poin": [
-    "Pasar aset kripto melemah dengan kapitalisasi pasar global turun 3,43 persen ke US$1,72 triliun pada Jumat (11/12/2026).",
-    "Harga Bitcoin merosot 4,26 persen dalam 24 jam terakhir ke posisi US$47.157 atau Rp866,58 juta.",
-    "Ethereum tertekan 1,76 persen ke US$1.453,92, sementara penurunan terdalam dialami Hyperliquid sebesar 4,55 persen."
+    "Kapitalisasi pasar aset kripto global merosot 3,43 persen dalam 24 jam menjadi US$1,72 triliun.",
+    "Harga Bitcoin terkoreksi 4,26 persen ke level US$47.157 atau setara Rp866,58 juta pada Jumat pagi.",
+    "Ethereum turut melemah 1,76 persen ke posisi US$1.453,92 dan terkoreksi 9,52 persen dalam sepekan."
    ],
-   "penting": "Koreksi serentak harga kripto mengindikasikan fluktuasi nilai aset berisiko tinggi yang mempengaruhi portofolio investor digital."
+   "penting": "Koreksi serentak harga kripto mencerminkan perubahan selera risiko investor terhadap kelas aset digital secara global."
   },
   {
-   "title": "Harga Emas Antam Hari Ini Jumat 11 Desember 2026 Anjlok Rp 45.000 Jadi Segini",
-   "publisher": "Republika",
-   "ts": 1796956704.0,
-   "link": "https://ekonomi.republika.co.id/berita/tpv0o0370/harga-emas-antam-hari-ini-jumat-11-desember-2026-anjlok-rp-45000-jadi-segini",
+   "title": "Harga Minyak Dunia Turun ke US$89,02 saat Ketegangan Geopolitik Mereda",
+   "publisher": "CNN Indonesia",
+   "ts": 1796959037.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261211094213-85-1437535/harga-minyak-dunia-turun-ke-us-8902-saat-ketegangan-geopolitik-mereda",
    "cat": "komoditas",
    "poin": [
-    "Harga emas batangan Antam anjlok Rp45.000 menjadi Rp2.485.000 per gram pada Jumat (11/12/2026).",
-    "Harga pembelian kembali atau buyback merosot sebesar Rp80.000 menjadi Rp2.195.000 per gram.",
-    "Transaksi buyback di atas Rp10.000.000 dikenakan potongan Pajak Penghasilan Pasal 22 sebesar 1,5 persen."
+    "Harga minyak Brent turun ke US$89,02 per barel dan WTI melemah ke US$80,73 per barel.",
+    "DPR AS meloloskan resolusi pembatasan perang Iran sehingga meredakan kekhawatiran gangguan pasokan energi Timur Tengah.",
+    "Penggantian Perdana Menteri Israel dari Benjamin Netanyahu ke Gadi Eisenkot menumbuhkan ekspektasi deeskalasi konflik regional."
    ],
-   "penting": "Penurunan harga emas batangan dan buyback mempengaruhi nilai lindung nilai serta kalkulasi imbal hasil komoditas fisik investor."
+   "penting": "Penurunan harga minyak mentah mempengaruhi ekspektasi inflasi global, subsidi energi APBN, dan beban emiten terkait komoditas."
   },
   {
-   "title": "Rupiah Dibuka Melemah ke Rp18.400 Jelang Pemilihan Wapres",
+   "title": "Harga Emas Antam Anjlok Jadi Rp2,485 Juta, Buyback Rontok Rp80 Ribu",
    "publisher": "CNN Indonesia",
-   "ts": 1796955549.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261211091404-78-1437521/rupiah-dibuka-melemah-ke-rp18400-jelang-pemilihan-wapres",
-   "cat": "makro",
+   "ts": 1796957925.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261211085910-92-1437517/harga-emas-antam-anjlok-jadi-rp2485-juta-buyback-rontok-rp80-ribu",
+   "cat": "komoditas",
    "poin": [
-    "Nilai tukar rupiah terdepresiasi 11 poin atau 0,06 persen ke level Rp18.400 per dolar AS pada Jumat (11/12).",
-    "Pelemahan rupiah berlangsung menjelang pemilihan wakil presiden oleh Majelis Permusyawaratan Rakyat.",
-    "Analis Lukman Leong menyebut tekanan mata uang dipicu sentimen penghindaran risiko akibat aksi jual saham global."
+    "Harga emas batangan 1 gram Antam turun Rp45 ribu menjadi Rp2,485 juta pada Jumat (11/12).",
+    "Nilai pembelian kembali atau buyback emas Antam merosot Rp80 ribu ke posisi Rp2,195 juta per gram.",
+    "Rentang selisih antara harga jual dan nilai buyback emas Antam saat ini berada di angka Rp290 ribu."
    ],
-   "penting": "Fluktuasi rupiah terhadap dolar AS mempengaruhi biaya impor, beban utang valuta asing, dan sentimen pasar modal domestik."
+   "penting": "Penurunan harga serta pelebaran spread buyback mempengaruhi valuasi aset likuid dan perhitungan hasil jual investor emas fisik."
   }
  ]
 }
