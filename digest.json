@@ -1,97 +1,97 @@
 {
- "t": 1796865141.799127,
- "model": "gemini-3.8-flash",
+ "t": 1796957752.1979525,
+ "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "IHSG Anjlok 1,68%, Asing Malah Borong 10 Saham Ini",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796862016.0,
-   "link": "https://www.cnbcindonesia.com/market/20261210064616-17-792755/ihsg-anjlok-168-asing-malah-borong-10-saham-ini",
+   "title": "IHSG Jatuh Lebih dari 1 Persen ke 5.250 Jelang Pemilihan Wapres di MPR",
+   "publisher": "CNN Indonesia",
+   "ts": 1796955942.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261211092109-92-1437524/ihsg-jatuh-lebih-dari-1-persen-ke-5250-jelang-pemilihan-wapres-di-mpr",
    "cat": "saham",
    "poin": [
-    "IHSG terkoreksi 1,68% atau 90,02 poin menuju posisi 5.262,60 pada penutupan perdagangan Rabu (9/12/2026).",
-    "Investor asing membukukan penjualan bersih senilai Rp197,7 miliar, dengan total transaksi pasar mencapai Rp5,89 triliun.",
-    "Penjualan oleh pemodal asing tercatat Rp2,3 triliun, melampaui angka pembelian yang sebesar Rp2,1 triliun."
+    "IHSG melemah 1,16 persen atau 61,43 poin ke level 5.250 pada perdagangan Jumat (11/12) pagi.",
+    "Pelemahan indeks terjadi menjelang proses pemilihan wakil presiden di gedung MPR.",
+    "Sebanyak 372 saham tercatat terkoreksi, 140 saham menguat, dan 222 saham bergerak stagnan pada pembukaan."
    ],
-   "penting": "Data aliran dana asing membantu pelaku pasar memantau minat terhadap saham tertentu saat indeks mengalami tekanan."
+   "penting": "Pergerakan IHSG mencerminkan respons pasar domestik terhadap dinamika politik nasional dan pergerakan teknikal indeks saham."
   },
   {
-   "title": "Dana Asing Kabur Rp197,9 M, Asing Lepas 10 Saham Ini",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796861436.0,
-   "link": "https://www.cnbcindonesia.com/market/20261210064236-17-792754/dana-asing-kabur-rp1979-m-asing-lepas-10-saham-ini",
+   "title": "IHSG Jumat dibuka melemah 39,88 poin ke posisi 5.272",
+   "publisher": "Antara",
+   "ts": 1796955688.0,
+   "link": "https://www.antaranews.com/berita/5914027/ihsg-jumat-dibuka-melemah-3988-poin-ke-posisi-5272",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup melemah 1,68% ke 5.262,60 pada perdagangan Rabu (9/12/2026) dengan transaksi Rp5,89 triliun.",
-    "Pemodal asing mencatatkan pelepasan bersih sebesar Rp197,7 miliar di pasar saham domestik sesi II.",
-    "Nilai penjualan saham oleh pihak asing menyentuh Rp2,3 triliun berbanding pembelian sebesar Rp2,1 triliun."
+    "Indeks LQ45 yang memuat 45 saham unggulan turut terkoreksi 4,44 poin atau 0,80 persen menuju 552,29.",
+    "Penurunan ini mencatatkan pelemahan serentak pada indeks acuan utama dan kelompok saham likuid.",
+    "Laporan pembukaan bursa tersebut tidak memuat penjelasan mengenai pemicu penurunan pergerakan harga saham."
    ],
-   "penting": "Arah distribusi modal asing dapat memberikan gambaran pergerakan likuiditas dan tekanan jual pada saham berkapitalisasi besar."
+   "penting": "Pelemahan IHSG dan LQ45 di awal sesi memberikan gambaran sentimen pembukaan perdagangan saham bagi investor domestik."
   },
   {
-   "title": "BI Bongkar Kondisi Ekonomi Jakarta Jelang Tutup Tahun 2026",
+   "title": "Tak Cuma Andalkan Investasi, Ini Cara Pemerintah Kejar Ekonomi 6% 2027",
    "publisher": "CNBC Indonesia",
-   "ts": 1796862300.0,
-   "link": "https://www.cnbcindonesia.com/news/20261210065450-4-792756/bi-bongkar-kondisi-ekonomi-jakarta-jelang-tutup-tahun-2026",
+   "ts": 1796955600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261211090925-4-793156/tak-cuma-andalkan-investasi-ini-cara-pemerintah-kejar-ekonomi-6-2027",
    "cat": "makro",
    "poin": [
-    "Pertumbuhan ekonomi DKI Jakarta tercatat mencapai 5,87% secara tahunan pada kuartal III-2026.",
-    "Capaian ini meningkat dari kuartal II-2026 sebesar 5,52%, ditopang konsumsi rumah tangga dan investasi.",
-    "Inflasi tahunan Jakarta melandai dari 2,52% pada Oktober menjadi 2,26% pada November 2026."
+    "Pemerintah mematok target pertumbuhan ekonomi sebesar 6 persen pada 2027 dengan sasaran pertumbuhan investasi 7 persen.",
+    "Wakil Menteri Keuangan Luky Alfirman menyatakan investasi harus diimbangi peningkatan produktivitas, teknologi, dan alokasi modal.",
+    "Belanja negara kuartal I-2027 akan dipacu untuk momentum Idulfitri, termasuk penyaluran tunjangan hari raya."
    ],
-   "penting": "Stabilitas ekonomi dan inflasi daerah mencerminkan kondisi daya beli masyarakat yang menopang kinerja sektor konsumsi."
+   "penting": "Target pertumbuhan ekonomi dan alokasi belanja negara mempengaruhi perputaran likuiditas serta prospek kinerja sektor riil dan emiten."
   },
   {
-   "title": "Potret Horor Penembakan di Klinik Gigi Jepang, 2 Orang Ditemukan Tewas",
+   "title": "Lihat Chat yang Dihapus Pakai Fitur Rahasia di WhatsApp",
    "publisher": "CNBC Indonesia",
-   "ts": 1796863200.0,
-   "link": "https://www.cnbcindonesia.com/news/20261208194127-7-792194/potret-horor-penembakan-di-klinik-gigi-jepang-2-orang-ditemukan-tewas",
+   "ts": 1796957448.0,
+   "link": "https://www.cnbcindonesia.com/tech/20261211094904-37-793174/lihat-chat-yang-dihapus-pakai-fitur-rahasia-di-whatsapp",
    "cat": "global",
    "poin": [
-    "Insiden dugaan penembakan di sebuah klinik gigi Kota Hiroshima menewaskan dua orang pada Rabu (9/12/2026).",
-    "Pihak kepolisian setempat menemukan benda menyerupai senjata api serta menyelidiki kemungkinan kasus pembunuhan.",
-    "Salah satu korban diduga merupakan dokter gigi, sedangkan pria lainnya disinyalir menembak sebelum mengakhiri hidupnya."
+    "Pengguna Android dapat membaca pesan WhatsApp yang dihapus melalui fitur bawaan Riwayat Notifikasi.",
+    "Fitur ini merekam seluruh pemberitahuan yang masuk dalam kurun waktu 24 jam terakhir.",
+    "Pesan dari kontak yang dibisukan atau tidak memunculkan notifikasi tidak akan tercatat pada log."
    ],
-   "penting": "Perkembangan keamanan global menjadi bagian dari pemantauan risiko stabilitas sosial dan hukum di tingkat internasional."
+   "penting": "Informasi fitur teknologi ini memaparkan fungsionalitas privasi serta pengelolaan pesan bagi pengguna ponsel pintar Android."
   },
   {
-   "title": "Transaksi Kripto Ilegal Rp1.000 Triliun, Negara Terancam Kehilangan Pajak",
-   "publisher": "Okezone",
-   "ts": 1796818098.0,
-   "link": "https://economy.okezone.com/read/2026/12/09/320/3258928/transaksi-kripto-ilegal-rp1-000-triliun-negara-terancam-kehilangan-pajak",
+   "title": "Harga Kripto 11 Desember 2026: Bitcoin Cs Kompak Tersungkur",
+   "publisher": "Liputan6",
+   "ts": 1796954637.0,
+   "link": "https://www.liputan6.com/bisnis/read/8352368/harga-kripto-11-desember-2026-bitcoin-cs-kompak-tersungkur",
    "cat": "kripto",
    "poin": [
-    "Angka perkiraan tersebut mencapai 2,7 kali lipat dibandingkan transaksi legal 2025 senilai Rp482,23 triliun.",
-    "Celios menyebut ketimpangan perpajakan mendorong sekitar Rp2.500 triliun transaksi keluar tanpa tercatat oleh otoritas.",
-    "OJK mengimbau publik bertransaksi pada platform resmi setelah terjadinya insiden peretasan global bernilai USD6,3 miliar."
+    "Pasar aset kripto melemah dengan kapitalisasi pasar global turun 3,43 persen ke US$1,72 triliun pada Jumat (11/12/2026).",
+    "Harga Bitcoin merosot 4,26 persen dalam 24 jam terakhir ke posisi US$47.157 atau Rp866,58 juta.",
+    "Ethereum tertekan 1,76 persen ke US$1.453,92, sementara penurunan terdalam dialami Hyperliquid sebesar 4,55 persen."
    ],
-   "penting": "Tingkat kepatuhan platform transaksi digital memengaruhi penerimaan pajak negara dan tingkat perlindungan dana para investor."
+   "penting": "Koreksi serentak harga kripto mengindikasikan fluktuasi nilai aset berisiko tinggi yang mempengaruhi portofolio investor digital."
   },
   {
-   "title": "Stok Melonjak, Harga Minyak Dunia Tertekan",
-   "publisher": "Liputan6",
-   "ts": 1796864408.0,
-   "link": "https://www.liputan6.com/bisnis/read/8351662/stok-melonjak-harga-minyak-dunia-tertekan",
+   "title": "Harga Emas Antam Hari Ini Jumat 11 Desember 2026 Anjlok Rp 45.000 Jadi Segini",
+   "publisher": "Republika",
+   "ts": 1796956704.0,
+   "link": "https://ekonomi.republika.co.id/berita/tpv0o0370/harga-emas-antam-hari-ini-jumat-11-desember-2026-anjlok-rp-45000-jadi-segini",
    "cat": "komoditas",
    "poin": [
-    "Harga minyak Brent turun menjadi US$89,70 per barel dan WTI melemah ke US$82,01 per barel.",
-    "Penurunan harga dipicu oleh naiknya persediaan minyak mentah komersial Amerika Serikat sebesar 2,4 juta barel.",
-    "Stok bensin AS bertambah 4,4 juta barel dan produk distilat naik 5,9 juta barel."
+    "Harga emas batangan Antam anjlok Rp45.000 menjadi Rp2.485.000 per gram pada Jumat (11/12/2026).",
+    "Harga pembelian kembali atau buyback merosot sebesar Rp80.000 menjadi Rp2.195.000 per gram.",
+    "Transaksi buyback di atas Rp10.000.000 dikenakan potongan Pajak Penghasilan Pasal 22 sebesar 1,5 persen."
    ],
-   "penting": "Fluktuasi harga minyak mentah menjadi faktor penentu biaya energi emiten serta memengaruhi laju inflasi global."
+   "penting": "Penurunan harga emas batangan dan buyback mempengaruhi nilai lindung nilai serta kalkulasi imbal hasil komoditas fisik investor."
   },
   {
-   "title": "The Fed Naikkan Suku Bunga ke 4,25% dan Abaikan Kritik Keras Trump",
+   "title": "Rupiah Dibuka Melemah ke Rp18.400 Jelang Pemilihan Wapres",
    "publisher": "CNN Indonesia",
-   "ts": 1796861862.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
+   "ts": 1796955549.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261211091404-78-1437521/rupiah-dibuka-melemah-ke-rp18400-jelang-pemilihan-wapres",
    "cat": "makro",
    "poin": [
-    "The Fed resmi menaikkan suku bunga acuan 25 basis poin ke rentang 4% hingga 4,25%.",
-    "Keputusan moneter tersebut diambil dengan suara bulat meski terdapat desakan pemangkasan dari Presiden Donald Trump.",
-    "Ketua The Fed Kevin Warsh menyatakan 52% komponen inflasi PCE masih berada di atas 3%."
+    "Nilai tukar rupiah terdepresiasi 11 poin atau 0,06 persen ke level Rp18.400 per dolar AS pada Jumat (11/12).",
+    "Pelemahan rupiah berlangsung menjelang pemilihan wakil presiden oleh Majelis Permusyawaratan Rakyat.",
+    "Analis Lukman Leong menyebut tekanan mata uang dipicu sentimen penghindaran risiko akibat aksi jual saham global."
    ],
-   "penting": "Kebijakan suku bunga bank sentral Amerika Serikat memengaruhi arus modal lintas negara serta beban biaya pinjaman."
+   "penting": "Fluktuasi rupiah terhadap dolar AS mempengaruhi biaya impor, beban utang valuta asing, dan sentimen pasar modal domestik."
   }
  ]
 }
