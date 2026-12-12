@@ -1,6 +1,6 @@
 {
- "t": 1797046032.5570588,
- "model": "gemini-3.8-flash",
+ "t": 1797047298.25122,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Saham Afiliasi Haji Isam Menguat Usai Amran Sulaiman Jadi Wapres, Ini Kata Analis",
@@ -9,11 +9,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8352989/saham-afiliasi-haji-isam-menguat-usai-amran-sulaiman-jadi-wapres-ini-kata-analis",
    "cat": "saham",
    "poin": [
-    "Sejumlah saham terafiliasi Haji Isam menguat seiring penetapan Andi Amran Sulaiman sebagai wakil presiden baru.",
-    "Saham JARR melonjak 10,18 persen ke level Rp 2.490 dan PGUN naik 3,03 persen menjadi Rp 8.500 per saham.",
-    "Di sisi lain, saham terafiliasi lain seperti TEBE terkoreksi 1,99 persen dan BYAN merosot 4,79 persen."
+    "Saham emiten terafiliasi Haji Isam bergerak menguat menyusul terpilihnya Andi Amran Sulaiman sebagai wakil presiden baru.",
+    "Kenaikan dipimpin saham JARR sebesar 10,18% ke Rp 2.490, diikuti PGUN menguat 3,03% dan PACK naik 1,32%.",
+    "Kendati demikian, saham TEBE justru terkoreksi 1,99% ke Rp 1.720 dan BYAN terpangkas 4,79% menjadi Rp 8.950."
    ],
-   "penting": "Perkembangan politik domestik dapat memicu volatilitas pada saham-saham tertentu terlepas dari arah pergerakan indeks secara keseluruhan."
+   "penting": "Dinamika politik domestik memicu respons pasar yang beragam pada saham-saham kelompok bisnis tertentu di tengah tren penurunan indeks acuan."
   },
   {
    "title": "Wall Street Coba Bangkit, Saham Teknologi Mulai Dilirik Lagi",
@@ -22,11 +22,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8352975/wall-street-coba-bangkit-saham-teknologi-mulai-dilirik-lagi",
    "cat": "saham",
    "poin": [
-    "Indeks Nasdaq memimpin penguatan bursa Wall Street dengan kenaikan 1,09 persen ke posisi 23.587,96.",
-    "Kenaikan didorong saham teknologi seperti Micron dan Meta yang masing-masing melesat sekitar enam persen.",
-    "Sebaliknya, Dow Jones turun 0,31 persen ke 48.993,88 akibat tekanan inflasi dan kekhawatiran investasi kecerdasan buatan."
+    "Indeks saham Wall Street bergerak variatif setelah pelaku pasar kembali mengoleksi saham sektor teknologi berkapitalisasi besar.",
+    "Nasdaq menguat 1,09% ke 23.587,96 dan S&P 500 naik 0,28%, namun Dow Jones terkoreksi 0,31% ke 48.993,88.",
+    "Penguatan disokong kenaikan saham Micron sebesar 6%, Meta hampir 6%, Anthropic 4%, serta Amazon sebesar 1%."
    ],
-   "penting": "Arah suku bunga The Fed dan tren sektor teknologi global mempengaruhi sentimen risiko pasar saham dunia."
+   "penting": "Arah kebijakan moneter Amerika Serikat dan volatilitas saham teknologi global menjadi acuan penting pembentukan sentimen pasar ekuitas domestik."
   },
   {
    "title": "OJK Catat Transaksi Kripto RI Capai Rp251,27 T hingga Oktober 2026",
@@ -35,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261211201820-78-1437897/ojk-catat-transaksi-kripto-ri-capai-rp25127-t-hingga-oktober-2026",
    "cat": "makro",
    "poin": [
-    "Otoritas Jasa Keuangan mencatat transaksi spot aset kripto Indonesia mencapai Rp251,27 triliun per Oktober 2026.",
-    "Jumlah akun aset keuangan digital dan kripto telah menyentuh angka 23,69 juta akun.",
-    "OJK meluncurkan Peta Jalan IAKD 2027-2031 yang memuat target peluncuran stablecoin rupiah pada kuartal I 2027."
+    "OJK mencatat nilai transaksi spot aset keuangan digital dan kripto menembus Rp251,27 triliun hingga Oktober 2026.",
+    "Jumlah akun konsumen aset digital mencapai 23,69 juta akun beserta 268,30 juta permintaan pemeringkat kredit alternatif.",
+    "Otoritas resmi merilis Peta Jalan IAKD 2027-2031 untuk memperkuat regulasi, infrastruktur pasar, serta perlindungan konsumen."
    ],
-   "penting": "Regulasi dan infrastruktur baru dari OJK memperjelas tata kelola serta kepastian bertransaksi di pasar aset kripto nasional."
+   "penting": "Pertumbuhan basis pengguna dan pembaruan regulasi OJK memberi kepastian kerangka hukum bagi transaksi aset digital di Indonesia."
   },
   {
    "title": "Pegawai Indomaret-Alfamart Bisa Punah, Penggantinya Muncul di China",
@@ -48,24 +48,37 @@
    "link": "https://www.cnbcindonesia.com/tech/20261211225104-37-793533/pegawai-indomaret-alfamart-bisa-punah-penggantinya-muncul-di-china",
    "cat": "global",
    "poin": [
-    "Perusahaan rintisan Galbot mengoperasikan toko ritel otonom pertama yang sepenuhnya dijalankan robot humanoid di Beijing.",
-    "Robot Galbot G-1 melayani pesanan makanan ringan hingga obat-obatan tanpa memerlukan kendali jarak jauh.",
-    "Operasional robot ini masih menghadapi kendala teknis pada kecepatan layanan serta pengenalan suara pelanggan."
+    "Startup Galbot mengoperasikan toko ritel pertama di dunia yang sepenuhnya dijalankan robot humanoid di Beijing, China.",
+    "Robot Galbot G-1 melayani transaksi ribuan pelanggan mandiri melalui dukungan sistem terintegrasi GroceryVLA dan GraspVLA.",
+    "Kendala teknis seperti respons suara di lingkungan ramai serta kelincahan mobilitas robot masih dalam tahap pengembangan."
    ],
-   "penting": "Perkembangan otomatisasi ritel di China memberikan gambaran potensi perubahan efisiensi operasional dan ketenagakerjaan di sektor konsumsi."
+   "penting": "Otomatisasi kecerdasan buatan pada sektor ritel menunjukkan arah perubahan struktur biaya dan tenaga kerja pada industri konsumsi modern."
   },
   {
-   "title": "Transaksi Kripto Tembus Rp251,2 Triliun, OJK Siapkan 6 Jurus Baru",
-   "publisher": "CNBC Indonesia",
-   "ts": 1796983421.0,
-   "link": "https://www.cnbcindonesia.com/market/20261211165206-17-793412/transaksi-kripto-tembus-rp2512-triliun-ojk-siapkan-6-jurus-baru",
+   "title": "Akun Kripto RI Tembus 23,69 Juta, Transaksinya Sampai Rp 251 T",
+   "publisher": "detikFinance",
+   "ts": 1796984571.0,
+   "link": "https://finance.detik.com/fintech/d-8793969/akun-kripto-ri-tembus-23-69-juta-transaksinya-sampai-rp-251-t",
    "cat": "kripto",
    "poin": [
-    "OJK merilis Peta Jalan IAKD 2027-2031 menyusul nilai transaksi kripto yang menembus Rp251,27 triliun.",
-    "Regulator menyiapkan enam program utama termasuk implementasi Single Investor Identification dan Centralized Trading Venue.",
-    "OJK juga mendorong pembentukan dana perlindungan konsumen serta tokenisasi aset dunia nyata dan stablecoin."
+    "OJK mencatat akumulasi transaksi spot aset keuangan digital dan kripto mencapai Rp 251,27 triliun hingga Oktober 2026.",
+    "Pengguna aset kripto tercatat sebanyak 23,69 juta akun dan permintaan skor kredit alternatif mencapai 268,30 juta.",
+    "OJK merilis Peta Jalan IAKD 2027-2031 dengan lima fokus utama termasuk tokenisasi aset riil dan penguatan keamanan siber."
    ],
-   "penting": "Standardisasi pengawasan dan perlindungan investor menjadi kerangka penting dalam ekspansi produk finansial berbasis teknologi digital."
+   "penting": "Penyusunan peta jalan dan standardisasi identitas investor memberikan kejelasan struktur pengawasan pada industri instrumen keuangan digital."
+  },
+  {
+   "title": "Harga Emas Antam Hari Ini Naik Jadi Segini",
+   "publisher": "detikFinance",
+   "ts": 1797046253.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794706/harga-emas-antam-hari-ini-naik-jadi-segini",
+   "cat": "komoditas",
+   "poin": [
+    "Harga emas batangan Antam 24 karat naik Rp 10.000 menjadi Rp 2.495.000 per gram pada Sabtu, 12 Desember 2026.",
+    "Nilai beli kembali atau buyback meningkat Rp 28.000 per gram hingga berada pada level Rp 2.223.000 per gram.",
+    "Satuan terkecil 0,5 gram dipatok Rp 1.297.500, sementara ukuran terbesar 1.000 gram dihargai Rp 2.435.600.000."
+   ],
+   "penting": "Perubahan harga jual dan beli kembali memengaruhi kalkulasi imbal hasil serta spread bagi pemegang instrumen emas fisik."
   },
   {
    "title": "Penghasilan BUMN Rp 260 T, Prabowo Bandingkan Danantara dan Temasek",
@@ -74,24 +87,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261211232200-4-793537/penghasilan-bumn-rp-260-t-prabowo-bandingkan-danantara-dan-temasek",
    "cat": "komoditas",
    "poin": [
-    "Presiden Prabowo Subianto menyatakan penghasilan BUMN melonjak dari Rp 89 triliun menjadi Rp 260 triliun di bawah Danantara.",
-    "Pemerintah telah menutup celah kebocoran anggaran dan menghentikan kerugian pada 430 perusahaan pelat merah.",
-    "Danantara berhasil menyelesaikan audit dan menerbitkan laporan keuangan perdana dalam kurun waktu 1,5 tahun berdiri."
+    "Presiden Prabowo Subianto menyatakan penghasilan BUMN di bawah kelolaan BPI Danantara melonjak menjadi Rp 260 triliun.",
+    "Angka pendapatan tersebut meningkat hampir 300% dibandingkan capaian awal yang berada di kisaran Rp 89 triliun.",
+    "Perbaikan tata kelola berhasil menutup kebocoran serta menekan kerugian pada sekitar 430 perusahaan pelat merah."
    ],
-   "penting": "Kinerja konsolidasi dan transparansi laporan keuangan BUMN menjadi indikator penting dalam mengevaluasi efisiensi aset milik negara."
-  },
-  {
-   "title": "Jurus Anak Presiden Selamatkan Rupiah, Ajak Warga Kompak Buang Dolar",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797041700.0,
-   "link": "https://www.cnbcindonesia.com/market/20261211221423-17-793529/jurus-anak-presiden-selamatkan-rupiah-ajak-warga-kompak-buang-dolar",
-   "cat": "makro",
-   "poin": [
-    "Nilai tukar rupiah sempat menyentuh rekor Rp16.000 per dolar AS saat krisis moneter melanda Indonesia pada 1998.",
-    "Siti Hardijanti Rukmana memprakarsai Gerakan Cinta Rupiah dengan menukarkan 50 ribu dolar AS dana pribadinya.",
-    "Aksi konversi valas pejabat mengumpulkan 650 ribu dolar AS, termasuk penukaran 1.300 dolar AS oleh Susilo Bambang Yudhoyono."
-   ],
-   "penting": "Catatan sejarah krisis moneter memperlihatkan dinamika stabilitas kurs rupiah serta respons koordinasi likuiditas devisa domestik."
+   "penting": "Kinerja konsolidasi dan pelaporan keuangan BUMN menjadi indikator penting dalam mengevaluasi efisiensi aset negara yang dikelola pemerintah."
   }
  ]
 }
