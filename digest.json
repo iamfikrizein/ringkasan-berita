@@ -1,97 +1,84 @@
 {
- "t": 1797047298.25122,
- "model": "gemini-flash-latest",
+ "t": 1797125773.823685,
+ "model": "gemini-3.8-flash",
  "items": [
   {
-   "title": "Saham Afiliasi Haji Isam Menguat Usai Amran Sulaiman Jadi Wapres, Ini Kata Analis",
-   "publisher": "Liputan6",
-   "ts": 1797037794.0,
-   "link": "https://www.liputan6.com/bisnis/read/8352989/saham-afiliasi-haji-isam-menguat-usai-amran-sulaiman-jadi-wapres-ini-kata-analis",
+   "title": "WFA Selama Libur Natal dan Tahun Baru, Upah Pekerja Dijamin Tak Dipotong",
+   "publisher": "Okezone",
+   "ts": 1797123752.0,
+   "link": "https://economy.okezone.com/read/2026/12/12/320/3259455/wfa-selama-libur-natal-dan-tahun-baru-upah-pekerja-dijamin-tak-dipotong",
    "cat": "saham",
    "poin": [
-    "Saham emiten terafiliasi Haji Isam bergerak menguat menyusul terpilihnya Andi Amran Sulaiman sebagai wakil presiden baru.",
-    "Kenaikan dipimpin saham JARR sebesar 10,18% ke Rp 2.490, diikuti PGUN menguat 3,03% dan PACK naik 1,32%.",
-    "Kendati demikian, saham TEBE justru terkoreksi 1,99% ke Rp 1.720 dan BYAN terpangkas 4,79% menjadi Rp 8.950."
+    "Kemnaker mengimbau perusahaan swasta menerapkan kebijakan bekerja dari mana saja pada 23 Desember 2026 dan 4 Januari 2027.",
+    "Pekerja yang menjalani skema tersebut tetap berhak menerima upah secara penuh tanpa pemotongan hak cuti tahunan.",
+    "Menaker Yassierli menyatakan langkah ini bertujuan menyeimbangkan fleksibilitas karyawan dengan kelancaran operasional perusahaan saat libur akhir tahun."
    ],
-   "penting": "Dinamika politik domestik memicu respons pasar yang beragam pada saham-saham kelompok bisnis tertentu di tengah tren penurunan indeks acuan."
+   "penting": "Kebijakan ketenagakerjaan ini memengaruhi pola operasional dan beban biaya tenaga kerja perusahaan selama masa libur akhir tahun."
   },
   {
-   "title": "Wall Street Coba Bangkit, Saham Teknologi Mulai Dilirik Lagi",
-   "publisher": "Liputan6",
-   "ts": 1797036051.0,
-   "link": "https://www.liputan6.com/bisnis/read/8352975/wall-street-coba-bangkit-saham-teknologi-mulai-dilirik-lagi",
+   "title": "Jelang Tutup Tahun 7 Perusahaan Antre IPO, Mayoritas Beraset Jumbo",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797083145.0,
+   "link": "https://www.cnbcindonesia.com/market/20261212180443-17-793629/jelang-tutup-tahun-7-perusahaan-antre-ipo-mayoritas-beraset-jumbo",
    "cat": "saham",
    "poin": [
-    "Indeks saham Wall Street bergerak variatif setelah pelaku pasar kembali mengoleksi saham sektor teknologi berkapitalisasi besar.",
-    "Nasdaq menguat 1,09% ke 23.587,96 dan S&P 500 naik 0,28%, namun Dow Jones terkoreksi 0,31% ke 48.993,88.",
-    "Penguatan disokong kenaikan saham Micron sebesar 6%, Meta hampir 6%, Anthropic 4%, serta Amazon sebesar 1%."
+    "Sebanyak tujuh perusahaan tercatat mengantre untuk menggelar penawaran umum perdana saham di Bursa Efek Indonesia menjelang penutupan 2026.",
+    "Antrean tersebut terdiri dari empat perusahaan beraset di atas Rp250 miliar serta tiga perusahaan beraset Rp50 miliar hingga Rp250 miliar.",
+    "Calon emiten itu berasal dari sektor bahan baku sebanyak tiga entitas, energi dua, serta keuangan dan kesehatan masing-masing satu."
    ],
-   "penting": "Arah kebijakan moneter Amerika Serikat dan volatilitas saham teknologi global menjadi acuan penting pembentukan sentimen pasar ekuitas domestik."
+   "penting": "Pipa penawaran umum perdana mencerminkan ketersediaan pilihan instrumen baru serta likuiditas modal yang masuk ke bursa saham."
   },
   {
-   "title": "OJK Catat Transaksi Kripto RI Capai Rp251,27 T hingga Oktober 2026",
-   "publisher": "CNN Indonesia",
-   "ts": 1797038445.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261211201820-78-1437897/ojk-catat-transaksi-kripto-ri-capai-rp25127-t-hingga-oktober-2026",
+   "title": "Ini Cara Ikut Penghapusan Sanksi Pajak, Bisa Dapat 100% di Akhir 2026",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797125400.0,
+   "link": "https://www.cnbcindonesia.com/news/20261213064458-4-793656/ini-cara-ikut-penghapusan-sanksi-pajak-bisa-dapat-100-di-akhir-2026",
    "cat": "makro",
    "poin": [
-    "OJK mencatat nilai transaksi spot aset keuangan digital dan kripto menembus Rp251,27 triliun hingga Oktober 2026.",
-    "Jumlah akun konsumen aset digital mencapai 23,69 juta akun beserta 268,30 juta permintaan pemeringkat kredit alternatif.",
-    "Otoritas resmi merilis Peta Jalan IAKD 2027-2031 untuk memperkuat regulasi, infrastruktur pasar, serta perlindungan konsumen."
+    "Direktorat Jenderal Pajak membuka program penghapusan sanksi administrasi hingga 100 persen melalui sistem perpajakan Coretax.",
+    "Keringanan sanksi sebesar 100 persen berlaku hingga 31 Desember 2026, lalu turun bertahap menjadi 50 persen dan 25 persen pada 2027.",
+    "Program berdasarkan PMK Nomor 71 Tahun 2026 ini mencakup sanksi keterlambatan SPT, pembetulan sukarela, hingga denda administrasi PBB."
    ],
-   "penting": "Pertumbuhan basis pengguna dan pembaruan regulasi OJK memberi kepastian kerangka hukum bagi transaksi aset digital di Indonesia."
+   "penting": "Keringanan sanksi ini memengaruhi manajemen arus kas dan kepatuhan kewajiban perpajakan bagi investor maupun emiten."
   },
   {
-   "title": "Pegawai Indomaret-Alfamart Bisa Punah, Penggantinya Muncul di China",
+   "title": "Prabowo ke KTT G20 AS, Indonesia Bidik Investasi dan Akses Pasar",
    "publisher": "CNBC Indonesia",
-   "ts": 1797036300.0,
-   "link": "https://www.cnbcindonesia.com/tech/20261211225104-37-793533/pegawai-indomaret-alfamart-bisa-punah-penggantinya-muncul-di-china",
+   "ts": 1797117652.0,
+   "link": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar",
    "cat": "global",
    "poin": [
-    "Startup Galbot mengoperasikan toko ritel pertama di dunia yang sepenuhnya dijalankan robot humanoid di Beijing, China.",
-    "Robot Galbot G-1 melayani transaksi ribuan pelanggan mandiri melalui dukungan sistem terintegrasi GroceryVLA dan GraspVLA.",
-    "Kendala teknis seperti respons suara di lingkungan ramai serta kelincahan mobilitas robot masih dalam tahap pengembangan."
+    "Presiden Prabowo Subianto menghadiri KTT G20 di Miami pada 14 hingga 15 Desember 2026 didampingi Menko Perekonomian Airlangga Hartarto.",
+    "Pemerintah memanfaatkan forum internasional tersebut untuk memperkuat investasi, akses pasar perdagangan, serta stabilitas ketahanan energi nasional.",
+    "Pertemuan puncak presidensi Amerika Serikat ini berfokus pada pertumbuhan ekonomi, deregulasi, ketersediaan energi, inovasi, dan perdagangan global."
    ],
-   "penting": "Otomatisasi kecerdasan buatan pada sektor ritel menunjukkan arah perubahan struktur biaya dan tenaga kerja pada industri konsumsi modern."
+   "penting": "Hasil forum diplomasi ekonomi ini berdampak pada kepastian iklim investasi asing serta arah arus perdagangan internasional Indonesia."
   },
   {
-   "title": "Akun Kripto RI Tembus 23,69 Juta, Transaksinya Sampai Rp 251 T",
-   "publisher": "detikFinance",
-   "ts": 1796984571.0,
-   "link": "https://finance.detik.com/fintech/d-8793969/akun-kripto-ri-tembus-23-69-juta-transaksinya-sampai-rp-251-t",
-   "cat": "kripto",
-   "poin": [
-    "OJK mencatat akumulasi transaksi spot aset keuangan digital dan kripto mencapai Rp 251,27 triliun hingga Oktober 2026.",
-    "Pengguna aset kripto tercatat sebanyak 23,69 juta akun dan permintaan skor kredit alternatif mencapai 268,30 juta.",
-    "OJK merilis Peta Jalan IAKD 2027-2031 dengan lima fokus utama termasuk tokenisasi aset riil dan penguatan keamanan siber."
-   ],
-   "penting": "Penyusunan peta jalan dan standardisasi identitas investor memberikan kejelasan struktur pengawasan pada industri instrumen keuangan digital."
-  },
-  {
-   "title": "Harga Emas Antam Hari Ini Naik Jadi Segini",
-   "publisher": "detikFinance",
-   "ts": 1797046253.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8794706/harga-emas-antam-hari-ini-naik-jadi-segini",
+   "title": "Harga Emas Antam Sepekan Turun Rp 45.000, Ini Daftar Lengkapnya",
+   "publisher": "Liputan6",
+   "ts": 1797124119.0,
+   "link": "https://www.liputan6.com/bisnis/read/8353221/harga-emas-antam-sepekan-turun-rp-45000-ini-daftar-lengkapnya",
    "cat": "komoditas",
    "poin": [
-    "Harga emas batangan Antam 24 karat naik Rp 10.000 menjadi Rp 2.495.000 per gram pada Sabtu, 12 Desember 2026.",
-    "Nilai beli kembali atau buyback meningkat Rp 28.000 per gram hingga berada pada level Rp 2.223.000 per gram.",
-    "Satuan terkecil 0,5 gram dipatok Rp 1.297.500, sementara ukuran terbesar 1.000 gram dihargai Rp 2.435.600.000."
+    "Harga emas batangan Antam terkoreksi Rp45.000 atau sekitar 1,77 persen sepanjang pekan kedua Desember 2026.",
+    "Emas Antam ditutup pada level Rp2.495.000 per gram pada Sabtu, 12 Desember 2026.",
+    "Harga pembelian kembali atau buyback juga melemah Rp36.000 dalam sepekan menjadi Rp2.223.000 per gram."
    ],
-   "penting": "Perubahan harga jual dan beli kembali memengaruhi kalkulasi imbal hasil serta spread bagi pemegang instrumen emas fisik."
+   "penting": "Fluktuasi harga emas batangan menjadi pertimbangan likuiditas dan diversifikasi aset lindung nilai bagi portofolio investor."
   },
   {
-   "title": "Penghasilan BUMN Rp 260 T, Prabowo Bandingkan Danantara dan Temasek",
+   "title": "KTT G20 Jadi Panggung Trump, Siap Teken Kesepakatan Dagang Baru",
    "publisher": "CNBC Indonesia",
-   "ts": 1797035400.0,
-   "link": "https://www.cnbcindonesia.com/news/20261211232200-4-793537/penghasilan-bumn-rp-260-t-prabowo-bandingkan-danantara-dan-temasek",
-   "cat": "komoditas",
+   "ts": 1797116448.0,
+   "link": "https://www.cnbcindonesia.com/news/20261213054048-4-793648/ktt-g20-jadi-panggung-trump-siap-teken-kesepakatan-dagang-baru",
+   "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto menyatakan penghasilan BUMN di bawah kelolaan BPI Danantara melonjak menjadi Rp 260 triliun.",
-    "Angka pendapatan tersebut meningkat hampir 300% dibandingkan capaian awal yang berada di kisaran Rp 89 triliun.",
-    "Perbaikan tata kelola berhasil menutup kebocoran serta menekan kerugian pada sekitar 430 perusahaan pelat merah."
+    "Presiden Donald Trump dijadwalkan menandatangani kesepakatan dagang dengan Vietnam pada perhelatan KTT G20 di Florida.",
+    "Trump juga berencana menggelar pertemuan bilateral dengan Presiden China Xi Jinping di Miami di tengah tensi perdagangan global.",
+    "Pertemuan kedua pemimpin tersebut membahas hubungan ekonomi bilateral dan peluang perpanjangan gencatan senjata dagang sebelum 10 Januari."
    ],
-   "penting": "Kinerja konsolidasi dan pelaporan keuangan BUMN menjadi indikator penting dalam mengevaluasi efisiensi aset negara yang dikelola pemerintah."
+   "penting": "Dinamika hubungan dagang Amerika Serikat dengan para mitra dagangnya memengaruhi stabilitas rantai pasok dan sentimen pasar modal dunia."
   }
  ]
 }
