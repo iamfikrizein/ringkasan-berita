@@ -1,7 +1,20 @@
 {
- "t": 1797125773.823685,
- "model": "gemini-3.8-flash",
+ "t": 1797127314.1860926,
+ "model": "gemini-flash-latest",
  "items": [
+  {
+   "title": "Top 3: Sinyal Dana Asing ke Saham RI",
+   "publisher": "Liputan6",
+   "ts": 1797126643.0,
+   "link": "https://www.liputan6.com/bisnis/read/8353370/top-3-sinyal-dana-asing-ke-saham-ri",
+   "cat": "saham",
+   "poin": [
+    "Elandry Pratama dari Panin Sekuritas menilai keputusan tersebut tidak langsung memicu aksi beli maupun jual investor asing.",
+    "Harga emas Pegadaian produk Galeri24 naik menjadi Rp 2.366.000 dan Antam mencapai Rp 2.533.000 per gram.",
+    "BEI mencatat tujuh perusahaan masuk antrean pencatatan saham setelah total penghimpunan dana IPO mencapai Rp 2,25 triliun."
+   ],
+   "penting": "Dinamika kepemimpinan nasional, pergerakan komoditas emas, dan antrean penawaran perdana saham menjadi indikator pergerakan likuiditas pasar modal domestik."
+  },
   {
    "title": "WFA Selama Libur Natal dan Tahun Baru, Upah Pekerja Dijamin Tak Dipotong",
    "publisher": "Okezone",
@@ -9,24 +22,11 @@
    "link": "https://economy.okezone.com/read/2026/12/12/320/3259455/wfa-selama-libur-natal-dan-tahun-baru-upah-pekerja-dijamin-tak-dipotong",
    "cat": "saham",
    "poin": [
-    "Kemnaker mengimbau perusahaan swasta menerapkan kebijakan bekerja dari mana saja pada 23 Desember 2026 dan 4 Januari 2027.",
-    "Pekerja yang menjalani skema tersebut tetap berhak menerima upah secara penuh tanpa pemotongan hak cuti tahunan.",
-    "Menaker Yassierli menyatakan langkah ini bertujuan menyeimbangkan fleksibilitas karyawan dengan kelancaran operasional perusahaan saat libur akhir tahun."
+    "Kemnaker mengimbau perusahaan memberikan kebijakan bekerja dari lokasi lain atau WFA pada 23 Desember 2026 dan 4 Januari 2027.",
+    "Pekerja yang menjalankan WFA tetap berhak menerima upah penuh tanpa adanya pengurangan jatah cuti tahunan.",
+    "Menaker Yassierli menyampaikan kebijakan ini bertujuan menjaga keseimbangan libur akhir tahun dengan kelancaran operasional perusahaan."
    ],
-   "penting": "Kebijakan ketenagakerjaan ini memengaruhi pola operasional dan beban biaya tenaga kerja perusahaan selama masa libur akhir tahun."
-  },
-  {
-   "title": "Jelang Tutup Tahun 7 Perusahaan Antre IPO, Mayoritas Beraset Jumbo",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797083145.0,
-   "link": "https://www.cnbcindonesia.com/market/20261212180443-17-793629/jelang-tutup-tahun-7-perusahaan-antre-ipo-mayoritas-beraset-jumbo",
-   "cat": "saham",
-   "poin": [
-    "Sebanyak tujuh perusahaan tercatat mengantre untuk menggelar penawaran umum perdana saham di Bursa Efek Indonesia menjelang penutupan 2026.",
-    "Antrean tersebut terdiri dari empat perusahaan beraset di atas Rp250 miliar serta tiga perusahaan beraset Rp50 miliar hingga Rp250 miliar.",
-    "Calon emiten itu berasal dari sektor bahan baku sebanyak tiga entitas, energi dua, serta keuangan dan kesehatan masing-masing satu."
-   ],
-   "penting": "Pipa penawaran umum perdana mencerminkan ketersediaan pilihan instrumen baru serta likuiditas modal yang masuk ke bursa saham."
+   "penting": "Kebijakan ketenagakerjaan akhir tahun memengaruhi kesinambungan produktivitas emiten dan pengelolaan beban operasional tenaga kerja korporasi."
   },
   {
    "title": "Ini Cara Ikut Penghapusan Sanksi Pajak, Bisa Dapat 100% di Akhir 2026",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261213064458-4-793656/ini-cara-ikut-penghapusan-sanksi-pajak-bisa-dapat-100-di-akhir-2026",
    "cat": "makro",
    "poin": [
-    "Direktorat Jenderal Pajak membuka program penghapusan sanksi administrasi hingga 100 persen melalui sistem perpajakan Coretax.",
-    "Keringanan sanksi sebesar 100 persen berlaku hingga 31 Desember 2026, lalu turun bertahap menjadi 50 persen dan 25 persen pada 2027.",
-    "Program berdasarkan PMK Nomor 71 Tahun 2026 ini mencakup sanksi keterlambatan SPT, pembetulan sukarela, hingga denda administrasi PBB."
+    "Wajib pajak dapat mengajukan permohonan penghapusan sanksi administrasi pajak hingga 100 persen melalui sistem Coretax DJP.",
+    "Fasilitas pembebasan 100 persen berlaku hingga 31 Desember 2026, lalu turun menjadi 50 persen dan 25 persen pada 2027.",
+    "Aturan KEP-239/PJ/2026 dan PMK 71/2026 ini mencakup denda keterlambatan SPT serta denda administrasi PBB."
    ],
-   "penting": "Keringanan sanksi ini memengaruhi manajemen arus kas dan kepatuhan kewajiban perpajakan bagi investor maupun emiten."
+   "penting": "Ketentuan penghapusan denda pajak membantu perencanaan arus kas dan kepatuhan hukum bagi pelaku bisnis serta investor perorangan."
   },
   {
    "title": "Prabowo ke KTT G20 AS, Indonesia Bidik Investasi dan Akses Pasar",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto menghadiri KTT G20 di Miami pada 14 hingga 15 Desember 2026 didampingi Menko Perekonomian Airlangga Hartarto.",
-    "Pemerintah memanfaatkan forum internasional tersebut untuk memperkuat investasi, akses pasar perdagangan, serta stabilitas ketahanan energi nasional.",
-    "Pertemuan puncak presidensi Amerika Serikat ini berfokus pada pertumbuhan ekonomi, deregulasi, ketersediaan energi, inovasi, dan perdagangan global."
+    "Presiden Prabowo Subianto dijadwalkan menghadiri KTT G20 pada 14-15 Desember 2026 di Miami, Amerika Serikat.",
+    "Pemerintah memanfaatkan forum tersebut untuk mendorong kerja sama investasi, pembukaan akses pasar, serta penguatan ketahanan energi.",
+    "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mendampingi delegasi untuk memastikan ruang kebijakan ekonomi negara berkembang terlindungi."
    ],
-   "penting": "Hasil forum diplomasi ekonomi ini berdampak pada kepastian iklim investasi asing serta arah arus perdagangan internasional Indonesia."
+   "penting": "Pertemuan ekonomi tingkat tinggi menentukan arah arus modal internasional dan kebijakan perdagangan lintas batas antarnegara mitra strategis."
   },
   {
    "title": "Harga Emas Antam Sepekan Turun Rp 45.000, Ini Daftar Lengkapnya",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8353221/harga-emas-antam-sepekan-turun-rp-45000-ini-daftar-lengkapnya",
    "cat": "komoditas",
    "poin": [
-    "Harga emas batangan Antam terkoreksi Rp45.000 atau sekitar 1,77 persen sepanjang pekan kedua Desember 2026.",
-    "Emas Antam ditutup pada level Rp2.495.000 per gram pada Sabtu, 12 Desember 2026.",
-    "Harga pembelian kembali atau buyback juga melemah Rp36.000 dalam sepekan menjadi Rp2.223.000 per gram."
+    "Harga emas batangan Antam merosot Rp 45.000 menjadi Rp 2.495.000 per gram pada penutupan pekan, Sabtu (12/12/2026).",
+    "Nilai pembelian kembali atau buyback juga mengalami penurunan Rp 36.000 ke posisi Rp 2.223.000 per gram.",
+    "Sepanjang periode 7 hingga 12 Desember 2026, harga emas mencatat frekuensi tiga kali penguatan dan tiga kali pelemahan."
    ],
-   "penting": "Fluktuasi harga emas batangan menjadi pertimbangan likuiditas dan diversifikasi aset lindung nilai bagi portofolio investor."
+   "penting": "Perubahan harga emas fisik dan ketentuan pajak transaksi menjadi acuan dalam perhitungan nilai portofolio lindung nilai investor."
   },
   {
    "title": "KTT G20 Jadi Panggung Trump, Siap Teken Kesepakatan Dagang Baru",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261213054048-4-793648/ktt-g20-jadi-panggung-trump-siap-teken-kesepakatan-dagang-baru",
    "cat": "global",
    "poin": [
-    "Presiden Donald Trump dijadwalkan menandatangani kesepakatan dagang dengan Vietnam pada perhelatan KTT G20 di Florida.",
-    "Trump juga berencana menggelar pertemuan bilateral dengan Presiden China Xi Jinping di Miami di tengah tensi perdagangan global.",
-    "Pertemuan kedua pemimpin tersebut membahas hubungan ekonomi bilateral dan peluang perpanjangan gencatan senjata dagang sebelum 10 Januari."
+    "Presiden AS Donald Trump dijadwalkan meneken kesepakatan dagang bilateral dengan Vietnam pada KTT G20 di Florida.",
+    "Trump juga diagendakan bertemu Presiden China Xi Jinping guna membahas perpanjangan periode gencatan senjata tarif perdagangan.",
+    "Gedung Putih menegaskan persoalan penyelidikan chip semikonduktor Nvidia tidak akan diangkat dalam pertemuan kedua kepala negara."
    ],
-   "penting": "Dinamika hubungan dagang Amerika Serikat dengan para mitra dagangnya memengaruhi stabilitas rantai pasok dan sentimen pasar modal dunia."
+   "penting": "Kebijakan tarif dan stabilitas relasi dagang kekuatan ekonomi dunia secara langsung mempengaruhi rantai pasok serta sentimen bursa global."
   }
  ]
 }
