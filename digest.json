@@ -1,7 +1,20 @@
 {
- "t": 1797211377.1363227,
+ "t": 1797213453.8923116,
  "model": "gemini-flash-latest",
  "items": [
+  {
+   "title": "Bursa Asia Hijau di Awal Pekan, Nikkei Melesat 1,54%, Kospi Nyaris 2%",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797211823.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214081123-17-793806/bursa-asia-hijau-di-awal-pekan-nikkei-melesat-154-kospi-nyaris-2",
+   "cat": "saham",
+   "poin": [
+    "Mayoritas bursa Asia-Pasifik menguat pada Senin (14/12/2026), dipimpin kenaikan indeks Nikkei 225 sebesar 1,54% dan Kospi sebesar 1,99%.",
+    "Penguatan bursa Jepang ditopang survei Tankan kuartal IV-2026 dengan indeks manufaktur besar naik ke 27 dan nonmanufaktur mencapai level 36.",
+    "Berbeda dari tren kawasan, indeks S&P/ASX 200 Australia justru turun 0,11%, sementara indeks Kosdaq Korea Selatan melesat 2,09%."
+   ],
+   "penting": "Pergerakan bursa regional dan data ekonomi global memberikan gambaran arah sentimen serta kebijakan moneter yang memengaruhi pasar modal domestik."
+  },
   {
    "title": "IHSG Merah Kala Amran Jadi Wapres, Tapi Asing Borong 10 Saham Ini",
    "publisher": "CNBC Indonesia",
@@ -9,24 +22,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261214055205-17-793779/ihsg-merah-kala-amran-jadi-wapres-tapi-asing-borong-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup melemah 2,22% ke level 5.194,49 dengan nilai transaksi mencapai Rp6,54 triliun pada perdagangan Jumat (11/12/2026).",
-    "Penurunan indeks terjadi bertepatan dengan penetapan Andi Amran Sulaiman sebagai Wakil Presiden RI periode 2024–2029 oleh MPR.",
-    "Investor asing membukukan penjualan bersih sebesar Rp2,85 triliun, didorong aksi lepas saham SOHO Rp1,83 triliun di pasar negosiasi."
+    "IHSG anjlok 2,22% ke level 5.194,49 pada penutupan Jumat (11/12/2026) dengan total nilai transaksi sebesar Rp6,54 triliun.",
+    "Investor asing membukukan jual bersih Rp2,85 triliun di seluruh pasar, termasuk transaksi penjualan saham SOHO senilai Rp1,83 triliun.",
+    "Koreksi indeks bertepatan dengan penetapan resmi Andi Amran Sulaiman sebagai Wakil Presiden RI sisa masa jabatan 2024–2029 oleh MPR."
    ],
-   "penting": "Pergerakan IHSG dan pergeseran dana asing ini menggambarkan respons pasar saham terhadap dinamika politik nasional serta rotasi aset pelaku pasar."
-  },
-  {
-   "title": "Pengumuman Wapres Dana Asing Kabur Rp2,8 T, Asing Lepas 10 Saham Ini",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797207010.0,
-   "link": "https://www.cnbcindonesia.com/market/20261214054210-17-793777/pengumuman-wapres-dana-asing-kabur-rp28-t-asing-lepas-10-saham-ini",
-   "cat": "saham",
-   "poin": [
-    "IHSG terkoreksi 4% selama periode 7–11 Desember 2026 dan berakhir pada level 5.194,490 di akhir pekan.",
-    "Aktivitas bursa mengalami penurunan dengan rata-rata nilai transaksi harian anjlok 38,01% menjadi Rp7,33 triliun dari pekan sebelumnya.",
-    "Investor asing mencatatkan jual bersih Rp2,85 triliun di seluruh pasar saat penetapan Andi Amran Sulaiman sebagai Wakil Presiden."
-   ],
-   "penting": "Penurunan likuiditas transaksi harian dan keluarnya modal asing menjadi indikator kehati-hatian investor dalam memperdagangkan saham-saham berkapitalisasi besar."
+   "penting": "Arus modal keluar asing dan dinamika politik dalam negeri menjadi indikator penting dalam mencermati likuiditas serta pergerakan indeks acuan."
   },
   {
    "title": "18 Pinjol Tersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
@@ -35,24 +35,24 @@
    "link": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
    "cat": "makro",
    "poin": [
-    "Tingkat kredit macet industri pinjol atau TWP90 meningkat menjadi 5,93% per Oktober 2026, melampaui batas aman 5%.",
-    "OJK mencatat sebanyak 18 penyelenggara fintech lending memiliki TWP90 di atas batas toleransi, naik dari 17 entitas pada September.",
-    "Penurunan kemampuan bayar peminjam dipicu kondisi finansial serta risiko dari gelombang PHK terhadap 80.801 pekerja hingga November 2026."
+    "OJK mencatat rasio kredit macet pinjaman online melonjak menjadi 5,93% per Oktober 2026, melampaui batas aman 5%.",
+    "Sebanyak 18 penyelenggara pinjol kini memiliki tingkat TWP90 di atas 5%, bertambah dari 17 entitas pada September 2026.",
+    "Agusman menyatakan penurunan kemampuan bayar peminjam dan gelombang PHK terhadap 80.801 pekerja berisiko meningkatkan kredit bermasalah."
    ],
-   "penting": "Kenaikan kredit macet pinjaman daring memberikan informasi penting mengenai tingkat risiko kredit dan kesehatan industri teknologi finansial pembiayaan."
+   "penting": "Kenaikan rasio gagal bayar mencerminkan kondisi daya beli masyarakat dan risiko kredit dalam industri pembiayaan berbasis teknologi."
   },
   {
-   "title": "892 Perusahaan Jepang Bangkrut Pada Nomvember2026, Ada Apa?",
+   "title": "892 Perusahaan Jepang Bangkrut Pada November 2026, Ada Apa?",
    "publisher": "CNN Indonesia",
    "ts": 1797210332.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261214075412-92-1438426/892-perusahaan-jepang-bangkrut-pada-nomvember2026-ada-apa",
+   "link": "https://www.cnnindonesia.com/ekonomi/20261214075412-92-1438426/892-perusahaan-jepang-bangkrut-pada-november-2026-ada-apa",
    "cat": "global",
    "poin": [
-    "Sebanyak 892 perusahaan di Jepang dinyatakan bangkrut pada November 2026, mencatat level bulanan tertinggi dalam kurun 14 tahun.",
-    "Tokyo Shoko Research mencatat akumulasi kebangkrutan sepanjang Januari hingga November 2026 telah menembus 9.861 kasus korporasi.",
-    "Masalah kekurangan tenaga kerja dan kenaikan biaya upah memicu penutupan usaha, dengan dampak terbesar di sektor jasa dan konstruksi."
+    "Tokyo Shoko Research melaporkan sebanyak 892 perusahaan di Jepang bangkrut sepanjang November 2026, naik 14,6% dibanding tahun sebelumnya.",
+    "Angka ini merupakan rekor tertinggi untuk periode November sejak 2012, didominasi perusahaan kecil dengan utang di bawah 100 juta yen.",
+    "Sektor jasa menyumbang kebangkrutan terbanyak dengan 282 kasus, diikuti sektor konstruksi yang melonjak 25,8% menjadi 185 perusahaan."
    ],
-   "penting": "Tingginya angka kebangkrutan di Jepang mencerminkan tekanan beban operasional korporasi akibat isu kelangkaan tenaga kerja di pasar global."
+   "penting": "Lonjakan kebangkrutan mengindikasikan tekanan beban operasional dan keterbatasan tenaga kerja yang tengah dialami dunia usaha di Jepang."
   },
   {
    "title": "Harga Kripto Sepekan: Bitcoin Melesat 9%, Zcash Anjlok 11%",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8353392/harga-kripto-sepekan-bitcoin-melesat-9-zcash-anjlok-11",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin naik 9,65% dalam sepekan ke posisi US$ 47.909,42 pada perdagangan Minggu pagi (13/12/2026).",
-    "Mayoritas aset kripto utama turut menguat, tetapi Zcash justru terkoreksi 11,68% dalam rentang waktu tujuh hari terakhir.",
-    "Total nilai kapitalisasi pasar kripto dunia mencapai US$ 1,73 triliun dengan dominasi kepemilikan Bitcoin sebesar 55,5%."
+    "Harga Bitcoin naik 1,19% dalam 24 jam terakhir ke posisi US$47.909,42 atau mencatatkan penguatan 9,65% dalam sepekan.",
+    "Mayoritas aset kripto utama seperti Ethereum dan BNB turut menguat, sedangkan Zcash anjlok 11,68% dalam rentang tujuh hari.",
+    "Total kapitalisasi pasar kripto global mencapai US$1,73 triliun dengan volume transaksi harian sebesar US$36,1 miliar."
    ],
-   "penting": "Data pergerakan harga dan likuidasi derivatif membantu pelaku pasar menilai tingkat risiko serta sentimen likuiditas pada aset digital."
+   "penting": "Pergerakan harga dan indeks sentimen memperlihatkan volatilitas aset kripto di tengah sikap investor yang tetap sangat berhati-hati."
   },
   {
    "title": "Tambang Batu Bara Tiba-Tiba Meledak! 2 Orang Tewas-48 Terjebak",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261214072642-4-793798/tambang-batu-bara-tiba-tiba-meledak-2-orang-tewas-48-terjebak",
    "cat": "komoditas",
    "poin": [
-    "Peristiwa di area kerja Eastern Coalfields Limited itu menewaskan dua orang dan menyebabkan 48 pekerja lainnya terjebak.",
-    "Tim evakuasi gabungan berhasil menyelamatkan empat pekerja dari total 82 orang yang bertugas pada jadwal kerja tersebut.",
-    "Penyelidikan awal memperkirakan ledakan dipicu oleh konsentrasi gas metana selama kegiatan penambangan batu bara berlangsung."
+    "Ledakan tambang batu bara bawah tanah di Asansol, India, menewaskan dua pekerja dan menyebabkan 48 orang lainnya terjebak.",
+    "Insiden terjadi di Tambang Chinakuri No. 3 yang dioperasikan Eastern Coalfields Limited saat terdapat 82 pekerja di lokasi.",
+    "Tim gabungan berhasil mengevakuasi empat pekerja, sementara akumulasi gas metana selama proses penambangan diduga menjadi pemicu ledakan."
    ],
-   "penting": "Kecelakaan fatal pada fasilitas tambang batu bara dapat memengaruhi kelancaran operasional produksi dan ketersediaan pasokan komoditas energi regional."
+   "penting": "Gangguan keselamatan tambang berskala besar dapat memengaruhi kontinuitas operasional produsen dan dinamika rantai pasok batu bara global."
   },
   {
    "title": "RANS Buka Suara soal Aliran Dana APBN Rp14,69 M Buat Jasa Influencer",
@@ -87,11 +87,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261214070216-92-1438414/rans-buka-suara-soal-aliran-dana-apbn-rp1469-m-buat-jasa-influencer",
    "cat": "makro",
    "poin": [
-    "Direktur Utama PT RANS Entertainment Indonesia Tbk Nagita Slavina mengklarifikasi penerimaan dana APBN senilai Rp14,69 miliar.",
-    "Laporan ICW mengungkap dana tersebut bersumber dari pengadaan jasa pemengaruh oleh dua kementerian dan anak usaha Telkom.",
-    "Nagita menyatakan kerja sama dengan kementerian dan BUMN tersebut telah melalui prosedur resmi sebelum suaminya menjabat di pemerintahan."
+    "Nagita Slavina mengklarifikasi penerimaan dana APBN senilai Rp14,69 miliar oleh PT RANS Entertainment Indonesia Tbk untuk jasa pemengaruh.",
+    "Aliran dana kementerian tersebut sebelumnya diungkap melalui temuan investigasi yang dilakukan oleh organisasi Indonesia Corruption Watch.",
+    "RANS menegaskan seluruh kontrak kementerian, BUMN, dan swasta telah mematuhi prosedur resmi pengadaan barang serta jasa yang berlaku."
    ],
-   "penting": "Keterbukaan informasi mengenai kontrak kerja sama pemerintah dan kepatuhan pengadaan menjadi perhatian bagi tata kelola perusahaan publik."
+   "penting": "Transparansi tata kelola dan kepatuhan kontrak korporasi terhadap regulasi negara menjadi perhatian penting bagi pemegang saham publik."
   }
  ]
 }
