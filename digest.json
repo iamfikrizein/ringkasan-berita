@@ -1,32 +1,31 @@
 {
- "t": 1797213453.8923116,
+ "t": 1797214453.6079898,
  "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "Bursa Asia Hijau di Awal Pekan, Nikkei Melesat 1,54%, Kospi Nyaris 2%",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797211823.0,
-   "link": "https://www.cnbcindonesia.com/market/20261214081123-17-793806/bursa-asia-hijau-di-awal-pekan-nikkei-melesat-154-kospi-nyaris-2",
+   "title": "IHSG Senin dibuka menguat 11,08 poin ke posisi 5.205",
+   "publisher": "Antara",
+   "ts": 1797214005.0,
+   "link": "https://www.antaranews.com/berita/5919031/ihsg-senin-dibuka-menguat-1108-poin-ke-posisi-5205",
    "cat": "saham",
    "poin": [
-    "Mayoritas bursa Asia-Pasifik menguat pada Senin (14/12/2026), dipimpin kenaikan indeks Nikkei 225 sebesar 1,54% dan Kospi sebesar 1,99%.",
-    "Penguatan bursa Jepang ditopang survei Tankan kuartal IV-2026 dengan indeks manufaktur besar naik ke 27 dan nonmanufaktur mencapai level 36.",
-    "Berbeda dari tren kawasan, indeks S&P/ASX 200 Australia justru turun 0,11%, sementara indeks Kosdaq Korea Selatan melesat 2,09%."
+    "Aktivitas perdagangan kedua indeks tersebut tercatat di Bursa Efek Indonesia pada awal sesi.",
+    "Pemberitaan tidak merinci volume maupun nilai transaksi pada sesi pembukaan pasar tersebut."
    ],
-   "penting": "Pergerakan bursa regional dan data ekonomi global memberikan gambaran arah sentimen serta kebijakan moneter yang memengaruhi pasar modal domestik."
+   "penting": "Pergerakan pembukaan indeks menjadi indikator awal arah transaksi di pasar modal domestik bagi investor."
   },
   {
-   "title": "IHSG Merah Kala Amran Jadi Wapres, Tapi Asing Borong 10 Saham Ini",
+   "title": "Awal Pekan, IHSG Menguat 0,21% ke Level 5.205",
    "publisher": "CNBC Indonesia",
-   "ts": 1797207605.0,
-   "link": "https://www.cnbcindonesia.com/market/20261214055205-17-793779/ihsg-merah-kala-amran-jadi-wapres-tapi-asing-borong-10-saham-ini",
+   "ts": 1797213736.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214085410-17-793819/awal-pekan-ihsg-menguat-021-ke-level-5205",
    "cat": "saham",
    "poin": [
-    "IHSG anjlok 2,22% ke level 5.194,49 pada penutupan Jumat (11/12/2026) dengan total nilai transaksi sebesar Rp6,54 triliun.",
-    "Investor asing membukukan jual bersih Rp2,85 triliun di seluruh pasar, termasuk transaksi penjualan saham SOHO senilai Rp1,83 triliun.",
-    "Koreksi indeks bertepatan dengan penetapan resmi Andi Amran Sulaiman sebagai Wakil Presiden RI sisa masa jabatan 2024–2029 oleh MPR."
+    "IHSG menguat ke posisi 5.213,76 dengan nilai transaksi Rp113,15 miliar pada awal perdagangan Senin.",
+    "Kementerian Keuangan akan merilis laporan APBN setelah defisit fiskal mencapai Rp379,3 triliun per Oktober.",
+    "Bank Indonesia akan menggelar rapat penentuan suku bunga setelah sebelumnya menetapkan BI Rate 6 persen."
    ],
-   "penting": "Arus modal keluar asing dan dinamika politik dalam negeri menjadi indikator penting dalam mencermati likuiditas serta pergerakan indeks acuan."
+   "penting": "Rangkaian agenda kebijakan moneter dan fiskal pekan ini mempengaruhi likuiditas serta sentimen pasar modal domestik."
   },
   {
    "title": "18 Pinjol Tersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
@@ -35,24 +34,24 @@
    "link": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
    "cat": "makro",
    "poin": [
-    "OJK mencatat rasio kredit macet pinjaman online melonjak menjadi 5,93% per Oktober 2026, melampaui batas aman 5%.",
-    "Sebanyak 18 penyelenggara pinjol kini memiliki tingkat TWP90 di atas 5%, bertambah dari 17 entitas pada September 2026.",
-    "Agusman menyatakan penurunan kemampuan bayar peminjam dan gelombang PHK terhadap 80.801 pekerja berisiko meningkatkan kredit bermasalah."
+    "Sebanyak 18 penyelenggara pinjol memiliki kredit macet di atas ambang batas 5 persen per Oktober 2026.",
+    "Rasio TWP90 industri pinjaman daring naik dari 5,36 persen menjadi 5,93 persen.",
+    "Penurunan daya bayar serta pemutusan hubungan kerja 80.801 pekerja dinilai mempengaruhi kondisi peminjam."
    ],
-   "penting": "Kenaikan rasio gagal bayar mencerminkan kondisi daya beli masyarakat dan risiko kredit dalam industri pembiayaan berbasis teknologi."
+   "penting": "Kenaikan kredit macet pinjol mencerminkan risiko pembiayaan ritel yang dipengaruhi oleh kapasitas keuangan peminjam."
   },
   {
-   "title": "892 Perusahaan Jepang Bangkrut Pada November 2026, Ada Apa?",
-   "publisher": "CNN Indonesia",
-   "ts": 1797210332.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261214075412-92-1438426/892-perusahaan-jepang-bangkrut-pada-november-2026-ada-apa",
+   "title": "Detik-Detik Prabowo Mendarat di Miami, Bersiap Temui Trump di KTT G20",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797214200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261214070406-7-793788/detik-detik-prabowo-mendarat-di-miami-bersiap-temui-trump-di-ktt-g20",
    "cat": "global",
    "poin": [
-    "Tokyo Shoko Research melaporkan sebanyak 892 perusahaan di Jepang bangkrut sepanjang November 2026, naik 14,6% dibanding tahun sebelumnya.",
-    "Angka ini merupakan rekor tertinggi untuk periode November sejak 2012, didominasi perusahaan kecil dengan utang di bawah 100 juta yen.",
-    "Sektor jasa menyumbang kebangkrutan terbanyak dengan 282 kasus, diikuti sektor konstruksi yang melonjak 25,8% menjadi 185 perusahaan."
+    "KTT G20 Miami membahas pertumbuhan ekonomi, deregulasi, ketahanan energi, inovasi, serta perdagangan internasional.",
+    "Duta Besar Dwisuryo Indroyono Soesilo dan Marsma TNI Yose Ridha menyambut kedatangan delegasi Indonesia.",
+    "Partisipasi Indonesia difokuskan guna memperluas kerja sama internasional dan menjajaki peluang investasi."
    ],
-   "penting": "Lonjakan kebangkrutan mengindikasikan tekanan beban operasional dan keterbatasan tenaga kerja yang tengah dialami dunia usaha di Jepang."
+   "penting": "Hasil pertemuan G20 menjadi perhatian pasar terkait arah kebijakan perdagangan dan stabilitas geopolitik global."
   },
   {
    "title": "Harga Kripto Sepekan: Bitcoin Melesat 9%, Zcash Anjlok 11%",
@@ -61,11 +60,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8353392/harga-kripto-sepekan-bitcoin-melesat-9-zcash-anjlok-11",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin naik 1,19% dalam 24 jam terakhir ke posisi US$47.909,42 atau mencatatkan penguatan 9,65% dalam sepekan.",
-    "Mayoritas aset kripto utama seperti Ethereum dan BNB turut menguat, sedangkan Zcash anjlok 11,68% dalam rentang tujuh hari.",
-    "Total kapitalisasi pasar kripto global mencapai US$1,73 triliun dengan volume transaksi harian sebesar US$36,1 miliar."
+    "Bitcoin naik 9,65 persen dalam sepekan hingga berada di level US$ 47.909,42.",
+    "Zcash mencatat penurunan mingguan terdalam di antara sepuluh kripto teratas sebesar 11,68 persen.",
+    "Indeks Fear and Greed CoinMarketCap menyentuh angka 5 yang tergolong kategori ketakutan ekstrem."
    ],
-   "penting": "Pergerakan harga dan indeks sentimen memperlihatkan volatilitas aset kripto di tengah sikap investor yang tetap sangat berhati-hati."
+   "penting": "Tingkat ketakutan ekstrem dan fluktuasi harga aset kripto menjadi gambaran sentimen kehati-hatian investor digital."
   },
   {
    "title": "Tambang Batu Bara Tiba-Tiba Meledak! 2 Orang Tewas-48 Terjebak",
@@ -74,24 +73,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261214072642-4-793798/tambang-batu-bara-tiba-tiba-meledak-2-orang-tewas-48-terjebak",
    "cat": "komoditas",
    "poin": [
-    "Ledakan tambang batu bara bawah tanah di Asansol, India, menewaskan dua pekerja dan menyebabkan 48 orang lainnya terjebak.",
-    "Insiden terjadi di Tambang Chinakuri No. 3 yang dioperasikan Eastern Coalfields Limited saat terdapat 82 pekerja di lokasi.",
-    "Tim gabungan berhasil mengevakuasi empat pekerja, sementara akumulasi gas metana selama proses penambangan diduga menjadi pemicu ledakan."
+    "Ledakan tambang Chinakuri No. 3 di Benggala Barat, India, menewaskan dua orang pekerja.",
+    "Sebanyak 48 pekerja diduga terjebak, sementara empat orang berhasil diselamatkan dari lokasi.",
+    "Tambang bawah tanah tersebut beroperasi di bawah naungan perusahaan Eastern Coalfields Limited."
    ],
-   "penting": "Gangguan keselamatan tambang berskala besar dapat memengaruhi kontinuitas operasional produsen dan dinamika rantai pasok batu bara global."
+   "penting": "Insiden operasional pada industri komoditas energi dapat memengaruhi keselamatan kerja dan stabilitas pasokan batu bara."
   },
   {
-   "title": "RANS Buka Suara soal Aliran Dana APBN Rp14,69 M Buat Jasa Influencer",
-   "publisher": "CNN Indonesia",
-   "ts": 1797207150.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261214070216-92-1438414/rans-buka-suara-soal-aliran-dana-apbn-rp1469-m-buat-jasa-influencer",
-   "cat": "makro",
+   "title": "Bursa Asia Hijau di Awal Pekan, Nikkei Melesat 1,54%, Kospi Nyaris 2%",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797211823.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214081123-17-793806/bursa-asia-hijau-di-awal-pekan-nikkei-melesat-154-kospi-nyaris-2",
+   "cat": "saham",
    "poin": [
-    "Nagita Slavina mengklarifikasi penerimaan dana APBN senilai Rp14,69 miliar oleh PT RANS Entertainment Indonesia Tbk untuk jasa pemengaruh.",
-    "Aliran dana kementerian tersebut sebelumnya diungkap melalui temuan investigasi yang dilakukan oleh organisasi Indonesia Corruption Watch.",
-    "RANS menegaskan seluruh kontrak kementerian, BUMN, dan swasta telah mematuhi prosedur resmi pengadaan barang serta jasa yang berlaku."
+    "Bursa Asia mayoritas menguat dengan kenaikan indeks Kospi 1,99 persen dan Nikkei 225 1,54 persen.",
+    "Survei Tankan Bank of Japan mencatat indeks manufaktur besar naik ke angka 27.",
+    "Indeks nonmanufaktur besar Jepang menembus 36, mencapai rekor tertinggi sejak data tersedia tahun 2004."
    ],
-   "penting": "Transparansi tata kelola dan kepatuhan kontrak korporasi terhadap regulasi negara menjadi perhatian penting bagi pemegang saham publik."
+   "penting": "Pergerakan bursa kawasan dan data ekonomi mitra dagang utama memberikan petunjuk sentimen bagi pasar regional."
   }
  ]
 }
