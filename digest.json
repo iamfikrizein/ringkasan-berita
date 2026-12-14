@@ -1,84 +1,97 @@
 {
- "t": 1797128598.3886194,
+ "t": 1797211377.1363227,
  "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "Top 3: Sinyal Dana Asing ke Saham RI",
-   "publisher": "Liputan6",
-   "ts": 1797126643.0,
-   "link": "https://www.liputan6.com/bisnis/read/8353370/top-3-sinyal-dana-asing-ke-saham-ri",
-   "cat": "saham",
-   "poin": [
-    "MPR menetapkan Andi Amran Sulaiman sebagai wakil presiden terpilih, membuka peluang masuknya dana asing ke pasar saham.",
-    "Analis Panin Sekuritas Elandry Pratama menilai keputusan politik tersebut tidak serta-merta memicu transaksi beli maupun jual investor asing.",
-    "Sementara itu, harga emas Antam di Pegadaian naik menjadi Rp 2.533.000 per gram dan Galeri24 menjadi Rp 2.366.000 per gram."
-   ],
-   "penting": "Dinamika politik, pergerakan komoditas emas, dan antrean IPO memengaruhi likuiditas serta sentimen modal asing di pasar modal Indonesia."
-  },
-  {
-   "title": "WFA Selama Libur Natal dan Tahun Baru, Upah Pekerja Dijamin Tak Dipotong",
-   "publisher": "Okezone",
-   "ts": 1797123752.0,
-   "link": "https://economy.okezone.com/read/2026/12/12/320/3259455/wfa-selama-libur-natal-dan-tahun-baru-upah-pekerja-dijamin-tak-dipotong",
-   "cat": "saham",
-   "poin": [
-    "Kementerian Ketenagakerjaan mengimbau perusahaan swasta memberikan opsi bekerja dari mana saja pada 23 Desember 2026 dan 4 Januari 2027.",
-    "Selama masa fleksibilitas kerja tersebut, upah pekerja dipastikan tidak dipotong dan hak cuti tahunan tidak dikurangi.",
-    "Menteri Ketenagakerjaan Yassierli menegaskan pekerja tetap berkewajiban menjalankan tugas dan tanggung jawab sesuai kontrak kerja yang berlaku."
-   ],
-   "penting": "Kebijakan ketenagakerjaan ini berkaitan langsung dengan efisiensi operasional dan beban biaya tenaga kerja bagi emiten selama libur akhir tahun."
-  },
-  {
-   "title": "Kemenkeu Buka 1.915 Formasi CPNS 2026, Bea Cukai dan Pajak Paling Banyak",
+   "title": "IHSG Merah Kala Amran Jadi Wapres, Tapi Asing Borong 10 Saham Ini",
    "publisher": "CNBC Indonesia",
-   "ts": 1797127227.0,
-   "link": "https://www.cnbcindonesia.com/news/20261213070427-4-793665/kemenkeu-buka-1915-formasi-cpns-2026-bea-cukai-pajak-paling-banyak",
+   "ts": 1797207605.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214055205-17-793779/ihsg-merah-kala-amran-jadi-wapres-tapi-asing-borong-10-saham-ini",
+   "cat": "saham",
+   "poin": [
+    "IHSG ditutup melemah 2,22% ke level 5.194,49 dengan nilai transaksi mencapai Rp6,54 triliun pada perdagangan Jumat (11/12/2026).",
+    "Penurunan indeks terjadi bertepatan dengan penetapan Andi Amran Sulaiman sebagai Wakil Presiden RI periode 2024–2029 oleh MPR.",
+    "Investor asing membukukan penjualan bersih sebesar Rp2,85 triliun, didorong aksi lepas saham SOHO Rp1,83 triliun di pasar negosiasi."
+   ],
+   "penting": "Pergerakan IHSG dan pergeseran dana asing ini menggambarkan respons pasar saham terhadap dinamika politik nasional serta rotasi aset pelaku pasar."
+  },
+  {
+   "title": "Pengumuman Wapres Dana Asing Kabur Rp2,8 T, Asing Lepas 10 Saham Ini",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797207010.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214054210-17-793777/pengumuman-wapres-dana-asing-kabur-rp28-t-asing-lepas-10-saham-ini",
+   "cat": "saham",
+   "poin": [
+    "IHSG terkoreksi 4% selama periode 7–11 Desember 2026 dan berakhir pada level 5.194,490 di akhir pekan.",
+    "Aktivitas bursa mengalami penurunan dengan rata-rata nilai transaksi harian anjlok 38,01% menjadi Rp7,33 triliun dari pekan sebelumnya.",
+    "Investor asing mencatatkan jual bersih Rp2,85 triliun di seluruh pasar saat penetapan Andi Amran Sulaiman sebagai Wakil Presiden."
+   ],
+   "penting": "Penurunan likuiditas transaksi harian dan keluarnya modal asing menjadi indikator kehati-hatian investor dalam memperdagangkan saham-saham berkapitalisasi besar."
+  },
+  {
+   "title": "18 Pinjol Tersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797208831.0,
+   "link": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
    "cat": "makro",
    "poin": [
-    "Kementerian Keuangan resmi membuka rekrutmen CPNS tahun 2026 dengan menyediakan total 1.915 alokasi formasi.",
-    "Direktorat Jenderal Bea dan Cukai serta Direktorat Jenderal Pajak menyerap sekitar 78% formasi melalui pembukaan 898 dan 599 posisi.",
-    "Pendaftaran seleksi dilakukan daring melalui portal SSCASN BKN sejak 29 November hingga 21 Desember 2026."
+    "Tingkat kredit macet industri pinjol atau TWP90 meningkat menjadi 5,93% per Oktober 2026, melampaui batas aman 5%.",
+    "OJK mencatat sebanyak 18 penyelenggara fintech lending memiliki TWP90 di atas batas toleransi, naik dari 17 entitas pada September.",
+    "Penurunan kemampuan bayar peminjam dipicu kondisi finansial serta risiko dari gelombang PHK terhadap 80.801 pekerja hingga November 2026."
    ],
-   "penting": "Perekrutan pegawai ini mencerminkan kapasitas operasional instansi pengumpul penerimaan negara yang menjadi motor utama pendapatan dalam APBN."
+   "penting": "Kenaikan kredit macet pinjaman daring memberikan informasi penting mengenai tingkat risiko kredit dan kesehatan industri teknologi finansial pembiayaan."
   },
   {
-   "title": "Prabowo ke KTT G20 AS, Indonesia Bidik Investasi dan Akses Pasar",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797117652.0,
-   "link": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar",
+   "title": "892 Perusahaan Jepang Bangkrut Pada Nomvember2026, Ada Apa?",
+   "publisher": "CNN Indonesia",
+   "ts": 1797210332.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261214075412-92-1438426/892-perusahaan-jepang-bangkrut-pada-nomvember2026-ada-apa",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto dijadwalkan menghadiri Konferensi Tingkat Tinggi G20 di Miami, Amerika Serikat pada 14-15 Desember 2026.",
-    "Pemerintah Indonesia memanfaatkan forum ini untuk mendorong investasi asing, memperluas akses pasar perdagangan, serta memperkuat ketahanan energi.",
-    "Menko Perekonomian Airlangga Hartarto mendampingi Presiden dalam perundingan yang berfokus pada pertumbuhan, deregulasi, pasokan energi, inovasi, dan perdagangan global."
+    "Sebanyak 892 perusahaan di Jepang dinyatakan bangkrut pada November 2026, mencatat level bulanan tertinggi dalam kurun 14 tahun.",
+    "Tokyo Shoko Research mencatat akumulasi kebangkrutan sepanjang Januari hingga November 2026 telah menembus 9.861 kasus korporasi.",
+    "Masalah kekurangan tenaga kerja dan kenaikan biaya upah memicu penutupan usaha, dengan dampak terbesar di sektor jasa dan konstruksi."
    ],
-   "penting": "Pertemuan bilateral dan kesepakatan global G20 dapat memengaruhi arus investasi modal asing serta regulasi perdagangan internasional bagi pelaku usaha."
+   "penting": "Tingginya angka kebangkrutan di Jepang mencerminkan tekanan beban operasional korporasi akibat isu kelangkaan tenaga kerja di pasar global."
   },
   {
-   "title": "Harga Emas Antam Sepekan Turun Rp 45.000, Ini Daftar Lengkapnya",
+   "title": "Harga Kripto Sepekan: Bitcoin Melesat 9%, Zcash Anjlok 11%",
    "publisher": "Liputan6",
-   "ts": 1797124119.0,
-   "link": "https://www.liputan6.com/bisnis/read/8353221/harga-emas-antam-sepekan-turun-rp-45000-ini-daftar-lengkapnya",
+   "ts": 1797146140.0,
+   "link": "https://www.liputan6.com/bisnis/read/8353392/harga-kripto-sepekan-bitcoin-melesat-9-zcash-anjlok-11",
+   "cat": "kripto",
+   "poin": [
+    "Harga Bitcoin naik 9,65% dalam sepekan ke posisi US$ 47.909,42 pada perdagangan Minggu pagi (13/12/2026).",
+    "Mayoritas aset kripto utama turut menguat, tetapi Zcash justru terkoreksi 11,68% dalam rentang waktu tujuh hari terakhir.",
+    "Total nilai kapitalisasi pasar kripto dunia mencapai US$ 1,73 triliun dengan dominasi kepemilikan Bitcoin sebesar 55,5%."
+   ],
+   "penting": "Data pergerakan harga dan likuidasi derivatif membantu pelaku pasar menilai tingkat risiko serta sentimen likuiditas pada aset digital."
+  },
+  {
+   "title": "Tambang Batu Bara Tiba-Tiba Meledak! 2 Orang Tewas-48 Terjebak",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797210300.0,
+   "link": "https://www.cnbcindonesia.com/news/20261214072642-4-793798/tambang-batu-bara-tiba-tiba-meledak-2-orang-tewas-48-terjebak",
    "cat": "komoditas",
    "poin": [
-    "Harga emas batangan Antam turun Rp 45.000 atau 1,77 persen sepanjang pekan menjadi Rp 2.495.000 per gram pada 12 Desember 2026.",
-    "Nilai pembelian kembali atau buyback emas ikut merosot Rp 36.000 ke posisi Rp 2.223.000 per gram.",
-    "Selama sepekan, harga tertinggi berada di Rp 2.550.000 per gram pada Senin, sedangkan terendah tercatat Rp 2.485.000 pada Jumat."
+    "Peristiwa di area kerja Eastern Coalfields Limited itu menewaskan dua orang dan menyebabkan 48 pekerja lainnya terjebak.",
+    "Tim evakuasi gabungan berhasil menyelamatkan empat pekerja dari total 82 orang yang bertugas pada jadwal kerja tersebut.",
+    "Penyelidikan awal memperkirakan ledakan dipicu oleh konsentrasi gas metana selama kegiatan penambangan batu bara berlangsung."
    ],
-   "penting": "Penurunan harga emas fisik ini memberikan acuan valuasi dan spread likuidasi bagi investor dalam diversifikasi aset lindung nilai."
+   "penting": "Kecelakaan fatal pada fasilitas tambang batu bara dapat memengaruhi kelancaran operasional produksi dan ketersediaan pasokan komoditas energi regional."
   },
   {
-   "title": "Ini Cara Ikut Penghapusan Sanksi Pajak, Bisa Dapat 100% di Akhir 2026",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797125400.0,
-   "link": "https://www.cnbcindonesia.com/news/20261213064458-4-793656/ini-cara-ikut-penghapusan-sanksi-pajak-bisa-dapat-100-di-akhir-2026",
+   "title": "RANS Buka Suara soal Aliran Dana APBN Rp14,69 M Buat Jasa Influencer",
+   "publisher": "CNN Indonesia",
+   "ts": 1797207150.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261214070216-92-1438414/rans-buka-suara-soal-aliran-dana-apbn-rp1469-m-buat-jasa-influencer",
    "cat": "makro",
    "poin": [
-    "Wajib pajak dapat mengajukan permohonan penghapusan sanksi administrasi pajak hingga 100 persen melalui sistem Coretax Direktorat Jenderal Pajak.",
-    "Berdasarkan PMK 71/2026 dan KEP-239/PJ/2026, diskon sanksi diberikan 100 persen hingga 31 Desember 2026 sebelum bertahap turun.",
-    "Potongan sanksi akan berkurang menjadi 50 persen pada kuartal pertama 2027 dan menjadi 25 persen pada kuartal kedua 2027."
+    "Direktur Utama PT RANS Entertainment Indonesia Tbk Nagita Slavina mengklarifikasi penerimaan dana APBN senilai Rp14,69 miliar.",
+    "Laporan ICW mengungkap dana tersebut bersumber dari pengadaan jasa pemengaruh oleh dua kementerian dan anak usaha Telkom.",
+    "Nagita menyatakan kerja sama dengan kementerian dan BUMN tersebut telah melalui prosedur resmi sebelum suaminya menjabat di pemerintahan."
    ],
-   "penting": "Fasilitas insentif administrasi perpajakan ini memengaruhi kepatuhan pelaporan serta arus kas wajib pajak badan maupun ritel dalam menyelesaikan kewajibannya."
+   "penting": "Keterbukaan informasi mengenai kontrak kerja sama pemerintah dan kepatuhan pengadaan menjadi perhatian bagi tata kelola perusahaan publik."
   }
  ]
 }
