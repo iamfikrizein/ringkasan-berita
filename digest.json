@@ -1,6 +1,6 @@
 {
- "t": 1797318451.6097605,
- "model": "gemini-3.6-flash",
+ "t": 1797320652.564091,
+ "model": "gemini-3.8-flash",
  "items": [
   {
    "title": "Update Kasus Febrie Adriansyah: Ada Transaksi Rp40 M untuk Beli Saham",
@@ -9,10 +9,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261215131141-4-794339/update-kasus-febrie-adriansyah-ada-transaksi-rp40-m-untuk-beli-saham",
    "cat": "saham",
    "poin": [
-    "Mantan Jampidsus Febrie Adriansyah didakwa melakukan pemerasan sebesar Rp55 miliar serta pencucian uang hingga Rp346,7 miliar.",
-    "Transaksi dana masuk dan pembelian saham ini dijelaskan oleh saksi pegawai bank bernama Arinda Aprilia Saputri."
+    "Sidang kasus korupsi mantan Jampidsus Febrie Adriansyah mengungkap aliran dana Rp40 miliar ke rekening PT PPM.",
+    "Sebanyak 1.840 lembar saham senilai Rp28 miliar langsung dibeli sehari setelah transfer dana tersebut masuk.",
+    "Febrie didakwa memeras pengusaha Tan Kian sebesar Rp55 miliar dengan bantuan rekannya bernama Ferry Yanto Hongkiriwang."
    ],
-   "penting": "Berita ini memberikan gambaran bagi investor terkait modus tindak pidana pencucian uang yang memanfaatkan instrumen pasar modal."
+   "penting": "Kasus hukum ini menunjukkan sorotan penegak hukum terhadap transaksi saham yang terindikasi bersumber dari tindak pidana pencucian uang."
   },
   {
    "title": "IHSG Merah di Sesi I, Tapi Asing Borong 10 Saham Ini",
@@ -21,24 +22,24 @@
    "link": "https://www.cnbcindonesia.com/market/20261215130427-17-794336/ihsg-merah-di-sesi-i-tapi-asing-borong-10-saham-ini",
    "cat": "saham",
    "poin": [
-    "IHSG melemah 0,66% atau 34,34 poin ke posisi 5.136,16 pada penutupan perdagangan sesi pertama.",
-    "Nilai transaksi mencapai Rp4,93 triliun dengan 621 saham melemah dan investor asing membukukan net sell Rp44,88 miliar.",
-    "Investor asing tetap melakukan pembelian bersih terbesar pada saham BBCA senilai Rp64,80 miliar dan TLKM sebesar Rp34,94 miliar."
+    "IHSG sesi pertama melemah 0,66% atau turun 34,34 poin ke level 5.136,16 di tengah penurunan 621 saham.",
+    "Total transaksi perdagangan mencapai Rp4,93 triliun dengan volume perdagangan sebesar 159,32 juta lot.",
+    "Investor asing mencatatkan aksi jual bersih senilai Rp44,88 miliar di seluruh pasar pada akhir sesi pertama."
    ],
-   "penting": "Informasi ini menunjukkan arah pergerakan dana investor asing dan peta kekuatan saham kapitalisasi besar saat indeks pasar mengalami penurunan."
+   "penting": "Arah pergerakan IHSG dan arus dana asing memberikan gambaran dinamika likuiditas serta sentimen pemodal di bursa domestik."
   },
   {
-   "title": "Negara Kantongi Rp2,69 T, 33.972 WP Ikut Program Hapus Sanksi Pajak",
+   "title": "Ekonomi RI Tumbuh Kencang, Kenapa Setoran Pajak 2026 Tak Capai Target?",
    "publisher": "CNBC Indonesia",
-   "ts": 1797314720.0,
-   "link": "https://www.cnbcindonesia.com/news/20261215121849-4-794314/negara-kantongi-rp269-t-33972-wp-ikut-program-hapus-sanksi-pajak",
+   "ts": 1797319200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261215121407-4-794309/ekonomi-ri-tumbuh-kencang-kenapa-setoran-pajak-2026-tak-capai-target",
    "cat": "makro",
    "poin": [
-    "Pemerintah mengantongi penerimaan pajak Rp2,69 triliun dari program penghapusan sanksi administrasi hingga 15 Desember 2026.",
-    "Sebanyak 33.972 wajib pajak tercatat telah mengajukan permohonan untuk memanfaatkan insentif pengurangan sanksi tersebut.",
-    "Jumlah penerimaan meningkat sebesar Rp550 miliar dan pemohon bertambah 1.810 wajib pajak dalam tempo delapan hari."
+    "Penerimaan pajak nasional hingga November 2026 terkumpul Rp2.014,9 triliun atau naik 23,3% secara tahunan.",
+    "Realisasi tersebut baru mencapai 85,5% dari target APBN 2026 yang ditetapkan sebesar Rp2.357,7 triliun.",
+    "Pemerintah memperkirakan total setoran pajak hingga akhir tahun hanya mencapai angka outlook Rp2.310,8 triliun."
    ],
-   "penting": "Data penerimaan ini memberi pandangan mengenai efektivitas kebijakan insentif perpajakan serta kepatuhan para wajib pajak di Indonesia."
+   "penting": "Realisasi penerimaan pajak mempengaruhi keseimbangan anggaran belanja negara dan mencerminkan kondisi riil aktivitas ekonomi pelaku usaha."
   },
   {
    "title": "Prabowo Bawa 7 Kesepakatan Rp58 T dari AS - Bangkok WFH akibat Polusi",
@@ -47,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261215131434-8-794341/prabowo-bawa-7-kesepakatan-rp58-t-dari-as--bangkok-wfh-akibat-polusi",
    "cat": "global",
    "poin": [
-    "Indonesia berhasil menyepakati tujuh kerja sama bisnis strategis dengan pihak Amerika Serikat.",
-    "Nilai investasi dari kesepakatan diplomasi ekonomi tersebut mencapai 3,4 miliar dolar AS atau setara Rp58 triliun.",
-    "Kerja sama bilateral tersebut mencakup bidang energi, minyak dan gas, teknologi, serta industri pertahanan."
+    "Pemerintah Indonesia mengamankan tujuh kesepakatan bisnis strategis bernilai total 3,4 miliar dolar AS dari Amerika Serikat.",
+    "Nilai kerja sama ekonomi tersebut setara dengan Rp58 triliun menurut keterangan resmi pemerintah.",
+    "Kerja sama yang disepakati mencakup sektor energi, industri migas, teknologi, hingga kebutuhan sektor pertahanan."
    ],
-   "penting": "Berita ini menginformasikan potensi masuknya investasi asing ke sektor strategis domestik serta perkembangan isu lingkungan di kawasan regional."
+   "penting": "Kesepakatan investasi lintas negara berpotensi mempengaruhi perkembangan operasional korporasi pada sektor energi dan teknologi nasional."
   },
   {
    "title": "Harga Kripto 15 Desember 2026: Bitcoin Merosot, Zcash Anjlok 11,39%",
@@ -60,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8354327/harga-kripto-15-desember-2026-bitcoin-merosot-zcash-anjlok-1139",
    "cat": "kripto",
    "poin": [
-    "Mayoritas aset kripto utama mengalami penurunan harga pada perdagangan hari Selasa tanggal 15 Desember 2026.",
-    "Bitcoin merosot 3,79% ke posisi US$45.542, sementara Zcash mencatatkan penurunan terdalam sebesar 11,39%.",
-    "Total nilai kapitalisasi pasar kripto global tergerus 3,44% menjadi US$1,67 triliun atau sekitar Rp30.751 triliun."
+    "Pasar kripto tertekan dengan kapitalisasi pasar global yang terpangkas 3,44% menjadi US$ 1,67 triliun.",
+    "Harga bitcoin turun 3,79% dalam 24 jam terakhir ke posisi US$ 45.542 per keping.",
+    "Ethereum melemah 4,95% ke level US$ 1.388,53, sedangkan koin Zcash memimpin penurunan terdalam sebesar 11,39%."
    ],
-   "penting": "Perkembangan harga ini menggambarkan kondisi volatilitas serta tren pergerakan modal pada pasar aset kripto global saat ini."
+   "penting": "Fluktuasi harga aset kripto utama mencerminkan tingkat volatilitas dan pergeseran likuiditas pada instrumen investasi alternatif global."
   },
   {
    "title": "Danantara Kalahkan Temasek-GIC, 21 Bulan Langsung Buka Lapkeu",
@@ -73,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261215140021-17-794365/danantara-kalahkan-temasek-gic-21-bulan-langsung-buka-lapkeu",
    "cat": "komoditas",
    "poin": [
-    "Danantara mengumumkan penerbitan laporan keuangan pertamanya hanya dalam kurun waktu 21 bulan sejak dibentuk.",
-    "Lembaga ini mencatatkan pendapatan usaha Rp2.385,2 triliun dengan perolehan laba bersih sebesar Rp203,4 triliun.",
-    "Waktu penerbitan laporan tersebut tercatat lebih cepat dibandingkan rata-rata lembaga pengelola investasi dunia yang mencapai 17 tahun."
+    "BPI Danantara resmi merilis laporan keuangan konsolidasi pertamanya setelah 21 bulan dibentuk pemerintah.",
+    "Periode pembukuan April hingga Desember 2025 tersebut mencatatkan pendapatan usaha mencapai Rp2.385,2 triliun.",
+    "Danantara mengantongi perolehan EBITDA sebesar Rp552,5 triliun serta mencatatkan laba bersih senilai Rp203,4 triliun."
    ],
-   "penting": "Kinerja keuangan Danantara ini memberikan kejelasan data fundamental mengenai pengelolaan aset investasi sovereign wealth fund milik Indonesia."
+   "penting": "Kinerja keuangan Danantara memberikan informasi transparansi pengelolaan aset milik negara yang menjadi salah satu penggerak ekonomi domestik."
   },
   {
    "title": "Tambang Batu Bara Meledak, 50 Pekerja Masih Terjebak-Situasi Mencekam",
@@ -86,11 +87,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261215125942-4-794335/tambang-batu-bara-meledak-50-pekerja-masih-terjebak-situasi-mencekam",
    "cat": "komoditas",
    "poin": [
-    "Ledakan tambang batu bara bawah tanah di Benggala Barat India menyebabkan 50 pekerja terperangkap di dalam area operasional.",
-    "Insiden ini mengakibatkan satu pekerja tewas dan lima anggota tim evakuasi mengalami cedera saat menjalankan tugas penyelamatan.",
-    "Tambang berkapasitas 200.000 ton per tahun ini dikelola pihak swasta bersama anak perusahaan Coal India Ltd."
+    "Ledakan di tambang batu bara Chinakuri No. 3 India menyebabkan sedikitnya 50 orang pekerja terjebak.",
+    "Insiden maut tersebut mengakibatkan satu orang tewas dan melukai lima personel tim evakuasi di lapangan.",
+    "Asap pekat, gas berbahaya, dan rusaknya ventilasi menghambat evakuasi hingga kedalaman 1.190 meter tambang."
    ],
-   "penting": "Peristiwa ini menyoroti risiko operasional serta isu standar keselamatan kerja pada industri pertambangan komoditas batu bara global."
+   "penting": "Kecelakaan tambang skala besar dapat mempengaruhi rantai pasok batu bara global serta regulasi keselamatan industri pertambangan."
   }
  ]
 }
