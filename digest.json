@@ -1,32 +1,32 @@
 {
- "t": 1797395671.4930837,
- "model": "gemini-flash-latest",
+ "t": 1797396719.2434018,
+ "model": "gemini-3.7-flash",
  "items": [
   {
-   "title": "Masih Dikaji, BEI Bantah Berlakukan ARA dan ARB Simetris Mulai 2027",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797391410.0,
-   "link": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027",
+   "title": "Masih Dikaji, BEI Bantah ARB Simetris Berlaku Januari 2027",
+   "publisher": "CNN Indonesia",
+   "ts": 1797395527.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261216104240-92-1439449/masih-dikaji-bei-bantah-arb-simetris-berlaku-januari-2027",
    "cat": "saham",
    "poin": [
-    "BEI membantah kabar penerapan auto rejection atas dan bawah secara simetris mulai 2 Januari 2027.",
-    "Aturan batas pergerakan harga saham saat ini masih berlaku resmi hingga 31 Desember 2026.",
-    "BEI bersama OJK sedang mengkaji opsi skema simetris, asimetris 15 persen, maupun mempertahankan ketentuan yang berjalan."
+    "BEI membantah kabar bahwa batas auto rejection simetris akan mulai diberlakukan pada Januari 2027.",
+    "Direktur BEI Irvan Susandy menegaskan skema batasan harga tersebut masih dalam proses kajian bersama OJK.",
+    "Aturan batas perdagangan saat ini berlaku hingga 31 Desember 2026 dan keputusan baru diumumkan sebelum masa tersebut usai."
    ],
-   "penting": "Ketentuan batasan auto rejection menentukan batas volatilitas harga saham harian serta pengelolaan risiko bagi investor di bursa efek."
+   "penting": "Ketentuan batasan harga saham menentukan tingkat volatilitas serta risiko pergerakan harga harian bagi investor di bursa."
   },
   {
-   "title": "IHSG Rabu dibuka melemah 14,46 poin ke posisi 5.106",
-   "publisher": "Antara",
-   "ts": 1797386938.0,
-   "link": "https://www.antaranews.com/berita/5923139/ihsg-rabu-dibuka-melemah-1446-poin-ke-posisi-5106",
+   "title": "IHSG Dibuka Anjlok ke Level 5.000",
+   "publisher": "detikFinance",
+   "ts": 1797387312.0,
+   "link": "https://finance.detik.com/bursa-dan-valas/d-8800129/ihsg-dibuka-anjlok-ke-level-5-000",
    "cat": "saham",
    "poin": [
-    "Pelemahan indeks acuan tersebut juga diikuti oleh penurunan indeks kelompok 45 saham unggulan atau LQ45.",
-    "Indeks LQ45 tercatat terkoreksi sebesar 1,73 poin atau setara 0,32 persen ke posisi 534,56.",
-    "Penurunan IHSG dan LQ45 pada pembukaan perdagangan ini mencerminkan tren pergerakan pasar saham domestik."
+    "IHSG dibuka melemah 0,45 persen ke level 5.097,64 pada perdagangan Rabu pagi.",
+    "Nilai transaksi bursa tercatat sebesar Rp249,90 miliar dengan volume perdagangan mencapai 766,696 juta lembar.",
+    "Sebanyak 271 saham mengalami penurunan, 128 saham mencatat penguatan, dan 261 saham bergerak stagnan."
    ],
-   "penting": "Arah pembukaan IHSG dan LQ45 memberikan gambaran awal sentimen pasar yang mempengaruhi pergerakan harga saham harian."
+   "penting": "Penurunan indeks gabungan mencerminkan sentimen pasar serta memengaruhi pergerakan nilai portofolio saham secara keseluruhan."
   },
   {
    "title": "Rupiah Bangkit ke Rp18.397 per Dolar AS Pagi Ini",
@@ -35,24 +35,24 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216091426-78-1439412/rupiah-bangkit-ke-rp18397-per-dolar-as-pagi-ini",
    "cat": "makro",
    "poin": [
-    "Nilai tukar rupiah menguat 23 poin atau 0,12 persen ke level Rp18.397 per dolar AS pada Rabu pagi.",
-    "Penguatan rupiah sejalan dengan mata uang kawasan Asia seperti peso Filipina, ringgit Malaysia, dan yen Jepang.",
-    "Analis DOO Financial Futures memperkirakan rupiah bergerak konsolidatif di kisaran Rp18.350 hingga Rp18.500 per dolar AS."
+    "Nilai tukar rupiah menguat 23 poin atau 0,12 persen ke posisi Rp18.397 per dolar AS.",
+    "Kenaikan nilai mata uang domestik sejalan dengan pergerakan mata uang kawasan seperti yen Jepang dan ringgit Malaysia.",
+    "Pelaku pasar cenderung bersikap waspada menjelang rilis hasil Rapat Dewan Gubernur Bank Indonesia pada sore hari."
    ],
-   "penting": "Pergerakan rupiah dan kebijakan suku bunga Bank Indonesia mempengaruhi ekspektasi inflasi, arus modal asing, serta beban utang valas emiten."
+   "penting": "Fluktuasi kurs rupiah dan keputusan suku bunga Bank Indonesia memengaruhi beban biaya emiten serta arus modal asing."
   },
   {
-   "title": "Prabowo di AS: RI Butuh Investasi Asing US$618 Miliar untuk Hilirisasi",
+   "title": "RI-AS Resmi Tandatangani Perjanjian Perdagangan: Tarif ART Tetap 19%",
    "publisher": "CNBC Indonesia",
-   "ts": 1797391805.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216100033-4-794631/prabowo-di-as-ri-butuh-investasi-asing-us-618-miliar-untuk-hilirisasi",
+   "ts": 1797395700.0,
+   "link": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto menyatakan Indonesia membutuhkan investasi asing US$618 miliar untuk industrialisasi hilirisasi nasional.",
-    "Program hilirisasi selama 20 tahun ditargetkan dapat dipercepat menjadi 10 tahun seiring masuknya berbagai komitmen investasi.",
-    "Indonesia dan Amerika Serikat mengesahkan tujuh nota kesepahaman kerja sama strategis bernilai total US$3,4 miliar."
+    "Indonesia dan Amerika Serikat resmi menyepakati amendemen perjanjian perdagangan resiprokal dengan tarif impor tetap 19 persen.",
+    "Besaran tarif ini lebih rendah dibandingkan ketentuan awal pemerintah Amerika Serikat sebesar 32 persen pada April 2025.",
+    "Pengecualian tarif tetap diberikan pada komoditas unggulan Indonesia mencakup minyak kelapa sawit, karet alam, kopi, dan kakao."
    ],
-   "penting": "Komitmen investasi hilirisasi ini mengindikasikan arah aliran modal asing serta ekspansi proyek pada emiten terkait di sektor energi."
+   "penting": "Kepastian tarif ekspor ke pasar AS berdampak langsung terhadap kinerja pendapatan emiten produsen komoditas dan manufaktur."
   },
   {
    "title": "Harga Kripto 16 Desember 2026: Bitcoin Merosot, Ethereum Melesat 1%",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8355024/harga-kripto-16-desember-2026-bitcoin-merosot-ethereum-melesat-1",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin melemah 1,09 persen dalam 24 jam terakhir ke posisi US$44.847,78 atau sekitar Rp825,63 juta.",
-    "Sebaliknya, harga Ethereum tercatat menguat 1,01 persen ke level US$1.397 atau setara Rp25,71 juta.",
-    "Total kapitalisasi pasar kripto global terpangkas 1,22 persen menjadi US$1,64 triliun pada perdagangan Rabu pagi."
+    "Aset kripto berkapitalisasi pasar terbesar menunjukkan pergerakan harga yang bervariasi pada perdagangan Rabu pagi.",
+    "Harga Bitcoin terkoreksi 1,09 persen dalam 24 jam terakhir ke posisi US$44.847,78 per koin.",
+    "Ethereum bergerak berlawanan arah dengan mencatatkan penguatan sebesar 1,01 persen menuju level US$1.397."
    ],
-   "penting": "Data volatilitas harga kripto dan kapitalisasi pasar mencerminkan dinamika likuiditas serta profil risiko pasar aset digital global."
+   "penting": "Pergerakan harga aset kripto teratas memberikan gambaran likuiditas serta selera risiko investor di pasar aset digital."
   },
   {
    "title": "Harga Minyak Dunia Naik Tipis ke US$83,58 per Barel Rabu Pagi",
@@ -74,24 +74,24 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216102912-85-1439440/harga-minyak-dunia-naik-tipis-ke-us-8358-per-barel-rabu-pagi",
    "cat": "komoditas",
    "poin": [
-    "Minyak mentah West Texas Intermediate turut menguat 0,34 persen ke posisi US$76,34 per barel.",
-    "Penguatan harga didorong oleh penurunan tak terduga cadangan minyak mentah Amerika Serikat sebanyak 1,43 juta barel.",
-    "Kenaikan harga minyak masih tertahan proyeksi surplus pasokan serta penurunan aktivitas kilang pengolahan di China."
+    "Minyak jenis WTI turut naik 0,34 persen menuju posisi US$76,34 per barel pada periode yang sama.",
+    "Data API menunjukkan penurunan stok minyak mentah AS sebanyak 1,43 juta barel, berbanding terbalik dari perkiraan analis.",
+    "Penguatan harga komoditas energi ini tertahan oleh penurunan operasional kilang di China dan proyeksi surplus pasokan global."
    ],
-   "penting": "Fluktuasi harga minyak dunia memengaruhi komponen biaya operasional emiten transportasi serta kinerja pendapatan emiten sektor energi."
+   "penting": "Perubahan harga minyak mentah dunia memengaruhi biaya energi industri serta kinerja saham sektor komoditas migas."
   },
   {
-   "title": "Siap-Siap RI Bakal Dibanjiri Impor Bijih Nikel dari Filipina di 2027",
+   "title": "Prabowo di AS: RI Butuh Investasi Asing US$618 Miliar untuk Hilirisasi",
    "publisher": "CNBC Indonesia",
-   "ts": 1797390905.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216095045-4-794627/siap-siap-ri-bakal-dibanjiri-impor-bijih-nikel-dari-filipina-di-2027",
-   "cat": "komoditas",
+   "ts": 1797391805.0,
+   "link": "https://www.cnbcindonesia.com/news/20261216100033-4-794631/prabowo-di-as-ri-butuh-investasi-asing-us-618-miliar-untuk-hilirisasi",
+   "cat": "global",
    "poin": [
-    "FINI memproyeksikan impor bijih nikel Indonesia dari Filipina akan melebihi 25 juta ton pada 2027.",
-    "Lonjakan impor dipicu kenaikan kebutuhan bahan baku di tengah rencana pembatasan produksi RKAB sebesar 250 juta ton.",
-    "Kementerian ESDM membatasi persetujuan kuota produksi tambang domestik untuk mencegah terjadinya kelebihan pasokan di pasar."
+    "Presiden Prabowo Subianto menyatakan proyek industrialisasi hilirisasi nasional membutuhkan investasi asing sebesar US$618 miliar.",
+    "Target hilirisasi industri yang dicanangkan selama 20 tahun diperkirakan dapat dipersingkat menjadi 10 tahun.",
+    "Nilai perdagangan bilateral antara Indonesia dan Amerika Serikat tercatat mengalami kenaikan hingga menembus US$300 miliar."
    ],
-   "penting": "Kebijakan kuota RKAB dan pasokan impor nikel berdampak langsung terhadap ketersediaan bahan baku serta beban operasional emiten hilirisasi."
+   "penting": "Kemitraan investasi lintas negara memengaruhi prospek pendanaan proyek hilirisasi dan emiten yang terlibat dalam sektor energi."
   }
  ]
 }
