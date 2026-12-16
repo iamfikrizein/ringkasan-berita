@@ -1,97 +1,84 @@
 {
- "t": 1797396781.8217547,
- "model": "gemini-flash-latest",
+ "t": 1797450165.6502013,
+ "model": "gemini-3.7-flash",
  "items": [
   {
-   "title": "Daftar 9 Saham Terseret Kasus Manipulasi yang Diburu OJK",
+   "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
    "publisher": "CNBC Indonesia",
-   "ts": 1797396490.0,
-   "link": "https://www.cnbcindonesia.com/market/20261216114057-17-794680/daftar-9-saham-terseret-kasus-manipulasi-yang-diburu-ojk",
+   "ts": 1797427322.0,
+   "link": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
    "cat": "saham",
    "poin": [
-    "OJK menindak dugaan manipulasi perdagangan efek yang melibatkan setidaknya 9 saham serta sejumlah waran.",
-    "Regulator mewajibkan pemulihan keuntungan tidak sah senilai Rp1,16 miliar untuk transaksi saham LUCY, RONY, dan POLL.",
-    "Total pengembalian dana tercatat sedikitnya Rp30,00 miliar, disertai sanksi denda sebesar Rp1,5 triliun kepada DSSA."
+    "BEI meminta penjelasan resmi kepada manajemen PT Personel Alih Daya Tbk menyusul penurunan tajam harga saham perseroan.",
+    "Saham PADA merosot kumulatif 21,98 persen atau Rp20 ke level Rp71 per saham pada periode 7 hingga 14 Desember 2026.",
+    "Rata-rata transaksi harian saham PADA melonjak menjadi 7.851.517 saham dengan frekuensi perdagangan mencapai 673 kali."
    ],
-   "penting": "Penegakan hukum ini memengaruhi kepatuhan transaksi, likuiditas efek terkait, dan risiko perdagangan bagi pelaku pasar modal domestik."
+   "penting": "Klarifikasi manajemen dan pengendali memberikan kejelasan risiko serta kepastian komitmen pemegang saham mayoritas saat volatilitas harga meningkat tajam."
   },
   {
-   "title": "Masih Dikaji, BEI Bantah ARB Simetris Berlaku Januari 2027",
+   "title": "BI Perpanjang Diskon Kartu Kredit dan Biaya Transfer hingga Juni 2027",
    "publisher": "CNN Indonesia",
-   "ts": 1797395527.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261216104240-92-1439449/masih-dikaji-bei-bantah-arb-simetris-berlaku-januari-2027",
-   "cat": "saham",
-   "poin": [
-    "BEI menyangkal isu penerapan kembali batas auto rejection simetris mulai 2 Januari 2027 mendatang.",
-    "Kebijakan batas perdagangan saham masih dalam proses penelaahan bersama OJK hingga sebelum 31 Desember 2026.",
-    "Otoritas bursa mempertimbangkan sejumlah opsi, termasuk mempertahankan skema asimetris atau mengubah persentase batas harga."
-   ],
-   "penting": "Aturan batasan harga menentukan volatilitas harian saham, likuiditas transaksi bursa, dan strategi pengelolaan risiko portofolio investor."
-  },
-  {
-   "title": "Rupiah Bangkit ke Rp18.397 per Dolar AS Pagi Ini",
-   "publisher": "CNN Indonesia",
-   "ts": 1797387686.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261216091426-78-1439412/rupiah-bangkit-ke-rp18397-per-dolar-as-pagi-ini",
+   "ts": 1797424713.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261216192438-78-1439709/bi-perpanjang-diskon-kartu-kredit-dan-biaya-transfer-hingga-juni-2027",
    "cat": "makro",
    "poin": [
-    "Rupiah menguat 23 poin atau 0,12 persen ke level Rp18.397 per dolar AS pada Rabu (16/12) pagi.",
-    "Tren apresiasi mata uang Garuda sejalan dengan kenaikan beberapa mata uang Asia seperti yen dan peso.",
-    "Pasar bersikap defensif menantikan pengumuman hasil Rapat Dewan Gubernur Bank Indonesia pada sesi sore hari."
+    "Bank Indonesia memperpanjang pelonggaran ketentuan kartu kredit serta batasan tarif transfer Sistem Kliring Nasional Bank Indonesia hingga 30 Juni 2027.",
+    "Batas minimum pembayaran kartu kredit dipertahankan sebesar 5 persen dengan denda keterlambatan maksimal 1 persen atau paling banyak Rp100 ribu.",
+    "Tarif transfer SKNBI perbankan kepada nasabah dipatok maksimal Rp2.900, sedangkan tarif dari bank sentral ke bank sebesar Rp1."
    ],
-   "penting": "Fluktuasi kurs rupiah dan suku bunga acuan bank sentral memengaruhi arus dana asing serta biaya operasional emiten."
+   "penting": "Kebijakan ini memengaruhi struktur biaya transaksi digital masyarakat dan likuiditas perbankan penyedia layanan kartu kredit secara nasional."
   },
   {
-   "title": "RI-AS Resmi Tandatangani Perjanjian Perdagangan: Tarif ART Tetap 19%",
+   "title": "Ekonomi AS Katanya Tumbuh Pesat tapi Rakyat Makin Sengsara, Kok Bisa?",
    "publisher": "CNBC Indonesia",
-   "ts": 1797395700.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
+   "ts": 1797433200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261216072257-4-794572/ekonomi-as-katanya-tumbuh-pesat-tapi-rakyat-makin-sengsara-kok-bisa",
    "cat": "global",
    "poin": [
-    "Pemerintah Indonesia dan Amerika Serikat meresmikan amendemen perjanjian perdagangan resiprokal saat KTT G20 di Miami.",
-    "Kedua negara mempertahankan tarif perdagangan sebesar 19 persen, jauh di bawah penetapan awal sebesar 32 persen.",
-    "Produk unggulan nasional seperti kelapa sawit, karet, kakao, dan kopi tetap memperoleh pembebasan tarif tambahan."
+    "Perekonomian Amerika Serikat mencatat pertumbuhan produk domestik bruto dan laba korporasi, tetapi daya beli masyarakat pekerja justru terus tertekan.",
+    "Lonjakan harga energi akibat perang Amerika Serikat dengan Iran menyebabkan kenaikan upah riil pekerja tertinggal jauh di bawah inflasi.",
+    "Kekayaan bersih rumah tangga dan lembaga nirlaba merosot lebih dari US$ 1 triliun pada kuartal ketiga akibat kejatuhan pasar saham."
    ],
-   "penting": "Kepastian bea masuk perdagangan bilateral ini berdampak langsung pada beban ekspor emiten komoditas dan manufaktur ke Amerika Serikat."
+   "penting": "Ketimpangan ekonomi makro dan pelemahan konsumsi di Amerika Serikat berpotensi memengaruhi arah kebijakan suku bunga The Fed dan pasar modal global."
   },
   {
-   "title": "Harga Kripto 16 Desember 2026: Bitcoin Merosot, Ethereum Melesat 1%",
+   "title": "Bisnis Kripto Donald Trump Ambruk, Kekayaan Susut Rp 73 Triliun",
    "publisher": "Liputan6",
-   "ts": 1797390353.0,
-   "link": "https://www.liputan6.com/bisnis/read/8355024/harga-kripto-16-desember-2026-bitcoin-merosot-ethereum-melesat-1",
+   "ts": 1797430229.0,
+   "link": "https://www.liputan6.com/bisnis/read/8355518/bisnis-kripto-donald-trump-ambruk-kekayaan-susut-rp-73-triliun",
    "cat": "kripto",
    "poin": [
-    "Pergerakan harga aset kripto teratas bervariasi dengan total kapitalisasi pasar menyusut 1,22 persen menjadi US$1,64 triliun.",
-    "Nilai Bitcoin turun 1,09 persen dalam 24 jam terakhir ke posisi US$44.847,78 atau setara Rp825,63 juta.",
-    "Harga Ethereum menguat 1,01 persen menjadi US$1.397 atau sekitar Rp25,71 juta pada perdagangan yang sama."
+    "Nilai aset kripto keluarga Donald Trump menyusut 88 persen dari US$ 4,5 miliar menjadi US$ 540 juta per 8 Desember 2026.",
+    "Penurunan kekayaan hingga US$ 4 miliar atau Rp73,63 triliun tersebut dipicu kemerosotan token WLFI, Trump Media, dan American Bitcoin.",
+    "Harga token WLFI anjlok dari sekitar US$ 0,14 pada awal tahun menjadi di bawah US$ 0,01 pada Desember 2026."
    ],
-   "penting": "Pergerakan harga aset kripto memberikan gambaran mengenai tingkat likuiditas dan pergeseran selera risiko pemodal di pasar alternatif."
+   "penting": "Volatilitas ekstrem aset digital figur publik menggambarkan profil risiko tinggi pada instrumen kripto dan ekosistem bisnis penopangnya."
   },
   {
-   "title": "Harga Minyak Dunia Naik Tipis ke US$83,58 per Barel Rabu Pagi",
-   "publisher": "CNN Indonesia",
-   "ts": 1797392551.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261216102912-85-1439440/harga-minyak-dunia-naik-tipis-ke-us-8358-per-barel-rabu-pagi",
+   "title": "Potret 80 Kg Emas di Skandal Penyelundupan AS yang Seret UBS Gold",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797415500.0,
+   "link": "https://www.cnbcindonesia.com/news/20261216152822-7-794812/potret-80-kg-emas-di-skandal-penyelundupan-as-yang-seret-ubs-gold",
    "cat": "komoditas",
    "poin": [
-    "Harga minyak mentah dunia bergerak naik tipis pada perdagangan Rabu (16/12) pagi waktu bursa.",
-    "Minyak Brent menguat 0,49 persen ke US$83,58 per barel, sementara WTI naik 0,34 persen menjadi US$76,34 per barel.",
-    "Persediaan minyak mentah Amerika Serikat secara mengejutkan berkurang 1,43 juta barel menurut data laporan API."
+    "PT Untung Bersama Sejahtera atau UBS Gold terseret dugaan kasus penyelundupan emas dan penghindaran bea masuk di New York, Amerika Serikat.",
+    "Kejaksaan Amerika Serikat mengungkap penyelundupan 80 kilogram emas di bagasi pesawat dan pemalsuan dokumen 15.000 unit perhiasan melalui Hong Kong.",
+    "Pengiriman perhiasan asal Indonesia diduga dialihkan melalui Yordania dan Hong Kong demi menghindari ketentuan tarif bea masuk Amerika Serikat."
    ],
-   "penting": "Perubahan harga komoditas energi memengaruhi margin industri pengolahan, beban subsidi bahan bakar, dan pergerakan saham sektor migas."
+   "penting": "Tuntutan hukum internasional ini menyoroti risiko kepatuhan perdagangan global dan dapat berdampak pada reputasi industri manufaktur logam mulia nasional."
   },
   {
-   "title": "Prabowo di AS: RI Butuh Investasi Asing US$618 Miliar untuk Hilirisasi",
+   "title": "BI Siapkan Paket Tukar Uang Natur 2026/2027 Hingga Rp7,5 Juta!",
    "publisher": "CNBC Indonesia",
-   "ts": 1797391805.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216100033-4-794631/prabowo-di-as-ri-butuh-investasi-asing-us-618-miliar-untuk-hilirisasi",
-   "cat": "global",
+   "ts": 1797424200.0,
+   "link": "https://www.cnbcindonesia.com/market/20261216163728-17-794850/bi-siapkan-paket-tukar-uang-natur-2026-2027-hingga-rp75-juta",
+   "cat": "makro",
    "poin": [
-    "Presiden Prabowo Subianto menyatakan kebutuhan investasi asing langsung sebesar US$618 miliar untuk mendukung agenda hilirisasi industri.",
-    "Program hilirisasi diproyeksikan berjalan selama 20 tahun, tetapi diyakini dapat dipercepat menjadi 10 tahun mulai 2027.",
-    "Tujuh nota kesepahaman senilai US$3,4 miliar disepakati antara pelaku usaha Indonesia dan Amerika Serikat."
+    "Bank Indonesia menaikkan alokasi penyediaan uang tunai sebesar 11,6 persen untuk memenuhi kebutuhan masyarakat selama periode libur Nataru 2026/2027.",
+    "Batas penukaran uang baru per paket dinaikkan 50 persen dari Rp5 juta menjadi Rp7,5 juta melalui program SERUNAI.",
+    "BI memperbanyak titik penukaran uang sebesar 33 persen menjadi 380 lokasi di kantor perwakilan dan jaringan bank nasional."
    ],
-   "penting": "Realisasi komitmen investasi internasional berdampak pada prospek proyek industri jangka panjang dan ekspansi bisnis emiten yang berpartisipasi."
+   "penting": "Peningkatan pasokan uang kartal mencerminkan perkiraan perputaran uang dan aktivitas konsumsi domestik menjelang momentum liburan akhir tahun."
   }
  ]
 }
