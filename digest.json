@@ -1,7 +1,20 @@
 {
- "t": 1797450165.6502013,
- "model": "gemini-3.7-flash",
+ "t": 1797451029.3840003,
+ "model": "gemini-3.6-flash",
  "items": [
+  {
+   "title": "BEI Siapkan Indeks Saham Hijau, Bidik Dana Asuransi-Pensiun",
+   "publisher": "CNN Indonesia",
+   "ts": 1797427899.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261216113545-92-1439468/bei-siapkan-indeks-saham-hijau-bidik-dana-asuransi-pensiun",
+   "cat": "saham",
+   "poin": [
+    "Bursa Efek Indonesia mengembangkan penetapan IDX Green Equity Designation menjadi indeks saham berbasis kegiatan ekonomi hijau.",
+    "Kebijakan ini merujuk pada Taksonomi Keuangan Berkelanjutan Indonesia serta prinsip Green Equity dari World Federation of Exchanges.",
+    "BEI bersama OJK membidik dana pensiun dan perusahaan asuransi untuk menjadikan indeks tersebut sebagai panduan acuan investasi."
+   ],
+   "penting": "Inisiatif ini memberikan acuan baku bagi pasar modal dalam memetakan emiten yang memenuhi kriteria keberlanjutan lingkungan."
+  },
   {
    "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
    "publisher": "CNBC Indonesia",
@@ -9,11 +22,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
    "cat": "saham",
    "poin": [
-    "BEI meminta penjelasan resmi kepada manajemen PT Personel Alih Daya Tbk menyusul penurunan tajam harga saham perseroan.",
-    "Saham PADA merosot kumulatif 21,98 persen atau Rp20 ke level Rp71 per saham pada periode 7 hingga 14 Desember 2026.",
-    "Rata-rata transaksi harian saham PADA melonjak menjadi 7.851.517 saham dengan frekuensi perdagangan mencapai 673 kali."
+    "BEI meminta penjelasan manajemen PT Personel Alih Daya Tbk atas penurunan harga saham perseroan sebesar 21,98 persen.",
+    "Harga saham PADA tergerus Rp20 menjadi Rp71 per lembar pada periode perdagangan 7 hingga 14 Desember 2026.",
+    "Manajemen PADA mengonfirmasi PT Sinergi Inti Andalan Prima Tbk selaku pemegang 53,58 persen saham tetap mempertahankan pengendaliannya."
    ],
-   "penting": "Klarifikasi manajemen dan pengendali memberikan kejelasan risiko serta kepastian komitmen pemegang saham mayoritas saat volatilitas harga meningkat tajam."
+   "penting": "Permintaan penjelasan otoritas bursa memberikan kejelasan informasi bagi investor mengenai dinamika transaksi dan komitmen pengendali emiten."
   },
   {
    "title": "BI Perpanjang Diskon Kartu Kredit dan Biaya Transfer hingga Juni 2027",
@@ -22,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216192438-78-1439709/bi-perpanjang-diskon-kartu-kredit-dan-biaya-transfer-hingga-juni-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memperpanjang pelonggaran ketentuan kartu kredit serta batasan tarif transfer Sistem Kliring Nasional Bank Indonesia hingga 30 Juni 2027.",
-    "Batas minimum pembayaran kartu kredit dipertahankan sebesar 5 persen dengan denda keterlambatan maksimal 1 persen atau paling banyak Rp100 ribu.",
-    "Tarif transfer SKNBI perbankan kepada nasabah dipatok maksimal Rp2.900, sedangkan tarif dari bank sentral ke bank sebesar Rp1."
+    "Bank Indonesia memperpanjang masa berlaku kebijakan tarif SKNBI dan kelonggaran kartu kredit hingga 30 Juni 2027.",
+    "Batas pembayaran minimum kartu kredit bertahan sebesar 5 persen dengan denda keterlambatan paling banyak Rp100 ribu.",
+    "Tarif transaksi SKNBI dari perbankan kepada nasabah ditetapkan maksimal Rp2.900 dengan biaya dari BI sebesar Rp1."
    ],
-   "penting": "Kebijakan ini memengaruhi struktur biaya transaksi digital masyarakat dan likuiditas perbankan penyedia layanan kartu kredit secara nasional."
+   "penting": "Keputusan bank sentral mempengaruhi besaran biaya transaksi keuangan digital serta ketentuan pembayaran fasilitas kredit masyarakat."
   },
   {
    "title": "Ekonomi AS Katanya Tumbuh Pesat tapi Rakyat Makin Sengsara, Kok Bisa?",
@@ -35,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261216072257-4-794572/ekonomi-as-katanya-tumbuh-pesat-tapi-rakyat-makin-sengsara-kok-bisa",
    "cat": "global",
    "poin": [
-    "Perekonomian Amerika Serikat mencatat pertumbuhan produk domestik bruto dan laba korporasi, tetapi daya beli masyarakat pekerja justru terus tertekan.",
-    "Lonjakan harga energi akibat perang Amerika Serikat dengan Iran menyebabkan kenaikan upah riil pekerja tertinggal jauh di bawah inflasi.",
-    "Kekayaan bersih rumah tangga dan lembaga nirlaba merosot lebih dari US$ 1 triliun pada kuartal ketiga akibat kejatuhan pasar saham."
+    "Pertumbuhan ekonomi Amerika Serikat terganjal oleh penurunan daya beli masyarakat akibat inflasi energi yang dipicu perang Iran.",
+    "Kekayaan bersih rumah tangga dan lembaga nirlaba di AS menyusut melebihi 1 triliun dolar AS pada kuartal ketiga.",
+    "Indeks S&P 500 diperkirakan hanya tumbuh sekitar 3 persen sepanjang 2026 akibat gejolak perdagangan saham teknologi."
    ],
-   "penting": "Ketimpangan ekonomi makro dan pelemahan konsumsi di Amerika Serikat berpotensi memengaruhi arah kebijakan suku bunga The Fed dan pasar modal global."
+   "penting": "Kondisi ekonomi makro AS dan pelemahan daya beli konsumen dapat mempengaruhi pergerakan pasar keuangan global."
   },
   {
    "title": "Bisnis Kripto Donald Trump Ambruk, Kekayaan Susut Rp 73 Triliun",
@@ -48,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8355518/bisnis-kripto-donald-trump-ambruk-kekayaan-susut-rp-73-triliun",
    "cat": "kripto",
    "poin": [
-    "Nilai aset kripto keluarga Donald Trump menyusut 88 persen dari US$ 4,5 miliar menjadi US$ 540 juta per 8 Desember 2026.",
-    "Penurunan kekayaan hingga US$ 4 miliar atau Rp73,63 triliun tersebut dipicu kemerosotan token WLFI, Trump Media, dan American Bitcoin.",
-    "Harga token WLFI anjlok dari sekitar US$ 0,14 pada awal tahun menjadi di bawah US$ 0,01 pada Desember 2026."
+    "Aset kripto dan bisnis milik keluarga Donald Trump mengalami penurunan nilai drastis sepanjang tahun 2026.",
+    "Nilai tiga aset utama keluarga Trump tergerus 88 persen dari 4,5 miliar dolar AS menjadi 540 juta dolar AS.",
+    "Harga token WLFI merosot dari 0,14 dolar AS menjadi di bawah 0,01 dolar AS pada 8 Desember 2026."
    ],
-   "penting": "Volatilitas ekstrem aset digital figur publik menggambarkan profil risiko tinggi pada instrumen kripto dan ekosistem bisnis penopangnya."
+   "penting": "Perkembangan nilai aset digital emiten dan tokoh publik memberikan gambaran mengenai tingkat risiko investasi di industri kripto."
   },
   {
    "title": "Potret 80 Kg Emas di Skandal Penyelundupan AS yang Seret UBS Gold",
@@ -61,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261216152822-7-794812/potret-80-kg-emas-di-skandal-penyelundupan-as-yang-seret-ubs-gold",
    "cat": "komoditas",
    "poin": [
-    "PT Untung Bersama Sejahtera atau UBS Gold terseret dugaan kasus penyelundupan emas dan penghindaran bea masuk di New York, Amerika Serikat.",
-    "Kejaksaan Amerika Serikat mengungkap penyelundupan 80 kilogram emas di bagasi pesawat dan pemalsuan dokumen 15.000 unit perhiasan melalui Hong Kong.",
-    "Pengiriman perhiasan asal Indonesia diduga dialihkan melalui Yordania dan Hong Kong demi menghindari ketentuan tarif bea masuk Amerika Serikat."
+    "PT Untung Bersama Sejahtera atau UBS Gold terseret kasus dugaan konspirasi penghindaran bea masuk impor emas ke Amerika Serikat.",
+    "Kejaksaan AS menuduh pelaku memalsukan asal pembuatan 15.000 perhiasan emas serta membawa 80 kilogram emas melalui bagasi pesawat.",
+    "Pengalihan rute pengiriman dilakukan melalui Yordania dan Hong Kong untuk menghindari aturan tarif impor resmi negara tersebut."
    ],
-   "penting": "Tuntutan hukum internasional ini menyoroti risiko kepatuhan perdagangan global dan dapat berdampak pada reputasi industri manufaktur logam mulia nasional."
+   "penting": "Kasus hukum internasional ini menjadi catatan penting terkait kepatuhan regulasi ekspor dan tata kelola operasional emiten perhiasan."
   },
   {
    "title": "BI Siapkan Paket Tukar Uang Natur 2026/2027 Hingga Rp7,5 Juta!",
@@ -74,11 +87,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261216163728-17-794850/bi-siapkan-paket-tukar-uang-natur-2026-2027-hingga-rp75-juta",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia menaikkan alokasi penyediaan uang tunai sebesar 11,6 persen untuk memenuhi kebutuhan masyarakat selama periode libur Nataru 2026/2027.",
-    "Batas penukaran uang baru per paket dinaikkan 50 persen dari Rp5 juta menjadi Rp7,5 juta melalui program SERUNAI.",
-    "BI memperbanyak titik penukaran uang sebesar 33 persen menjadi 380 lokasi di kantor perwakilan dan jaringan bank nasional."
+    "Bank Indonesia menaikkan alokasi penyediaan uang tunai sebesar 11,6 persen untuk kebutuhan Natal 2026 dan Tahun Baru 2027.",
+    "Batas maksimal penukaran uang baru ditingkatkan 50 persen dari Rp5 juta menjadi Rp7,5 juta per paket.",
+    "BI memperluas jaringan layanan penukaran sebesar 33 persen menjadi 380 titik di seluruh wilayah Indonesia."
    ],
-   "penting": "Peningkatan pasokan uang kartal mencerminkan perkiraan perputaran uang dan aktivitas konsumsi domestik menjelang momentum liburan akhir tahun."
+   "penting": "Peningkatan pasokan uang kartal mencerminkan antisipasi bank sentral terhadap kenaikan aktivitas ekonomi dan transaksi masyarakat akhir tahun."
   }
  ]
 }
