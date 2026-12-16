@@ -1,7 +1,20 @@
 {
- "t": 1797396719.2434018,
- "model": "gemini-3.7-flash",
+ "t": 1797396781.8217547,
+ "model": "gemini-flash-latest",
  "items": [
+  {
+   "title": "Daftar 9 Saham Terseret Kasus Manipulasi yang Diburu OJK",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797396490.0,
+   "link": "https://www.cnbcindonesia.com/market/20261216114057-17-794680/daftar-9-saham-terseret-kasus-manipulasi-yang-diburu-ojk",
+   "cat": "saham",
+   "poin": [
+    "OJK menindak dugaan manipulasi perdagangan efek yang melibatkan setidaknya 9 saham serta sejumlah waran.",
+    "Regulator mewajibkan pemulihan keuntungan tidak sah senilai Rp1,16 miliar untuk transaksi saham LUCY, RONY, dan POLL.",
+    "Total pengembalian dana tercatat sedikitnya Rp30,00 miliar, disertai sanksi denda sebesar Rp1,5 triliun kepada DSSA."
+   ],
+   "penting": "Penegakan hukum ini memengaruhi kepatuhan transaksi, likuiditas efek terkait, dan risiko perdagangan bagi pelaku pasar modal domestik."
+  },
   {
    "title": "Masih Dikaji, BEI Bantah ARB Simetris Berlaku Januari 2027",
    "publisher": "CNN Indonesia",
@@ -9,24 +22,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216104240-92-1439449/masih-dikaji-bei-bantah-arb-simetris-berlaku-januari-2027",
    "cat": "saham",
    "poin": [
-    "BEI membantah kabar bahwa batas auto rejection simetris akan mulai diberlakukan pada Januari 2027.",
-    "Direktur BEI Irvan Susandy menegaskan skema batasan harga tersebut masih dalam proses kajian bersama OJK.",
-    "Aturan batas perdagangan saat ini berlaku hingga 31 Desember 2026 dan keputusan baru diumumkan sebelum masa tersebut usai."
+    "BEI menyangkal isu penerapan kembali batas auto rejection simetris mulai 2 Januari 2027 mendatang.",
+    "Kebijakan batas perdagangan saham masih dalam proses penelaahan bersama OJK hingga sebelum 31 Desember 2026.",
+    "Otoritas bursa mempertimbangkan sejumlah opsi, termasuk mempertahankan skema asimetris atau mengubah persentase batas harga."
    ],
-   "penting": "Ketentuan batasan harga saham menentukan tingkat volatilitas serta risiko pergerakan harga harian bagi investor di bursa."
-  },
-  {
-   "title": "IHSG Dibuka Anjlok ke Level 5.000",
-   "publisher": "detikFinance",
-   "ts": 1797387312.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8800129/ihsg-dibuka-anjlok-ke-level-5-000",
-   "cat": "saham",
-   "poin": [
-    "IHSG dibuka melemah 0,45 persen ke level 5.097,64 pada perdagangan Rabu pagi.",
-    "Nilai transaksi bursa tercatat sebesar Rp249,90 miliar dengan volume perdagangan mencapai 766,696 juta lembar.",
-    "Sebanyak 271 saham mengalami penurunan, 128 saham mencatat penguatan, dan 261 saham bergerak stagnan."
-   ],
-   "penting": "Penurunan indeks gabungan mencerminkan sentimen pasar serta memengaruhi pergerakan nilai portofolio saham secara keseluruhan."
+   "penting": "Aturan batasan harga menentukan volatilitas harian saham, likuiditas transaksi bursa, dan strategi pengelolaan risiko portofolio investor."
   },
   {
    "title": "Rupiah Bangkit ke Rp18.397 per Dolar AS Pagi Ini",
@@ -35,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216091426-78-1439412/rupiah-bangkit-ke-rp18397-per-dolar-as-pagi-ini",
    "cat": "makro",
    "poin": [
-    "Nilai tukar rupiah menguat 23 poin atau 0,12 persen ke posisi Rp18.397 per dolar AS.",
-    "Kenaikan nilai mata uang domestik sejalan dengan pergerakan mata uang kawasan seperti yen Jepang dan ringgit Malaysia.",
-    "Pelaku pasar cenderung bersikap waspada menjelang rilis hasil Rapat Dewan Gubernur Bank Indonesia pada sore hari."
+    "Rupiah menguat 23 poin atau 0,12 persen ke level Rp18.397 per dolar AS pada Rabu (16/12) pagi.",
+    "Tren apresiasi mata uang Garuda sejalan dengan kenaikan beberapa mata uang Asia seperti yen dan peso.",
+    "Pasar bersikap defensif menantikan pengumuman hasil Rapat Dewan Gubernur Bank Indonesia pada sesi sore hari."
    ],
-   "penting": "Fluktuasi kurs rupiah dan keputusan suku bunga Bank Indonesia memengaruhi beban biaya emiten serta arus modal asing."
+   "penting": "Fluktuasi kurs rupiah dan suku bunga acuan bank sentral memengaruhi arus dana asing serta biaya operasional emiten."
   },
   {
    "title": "RI-AS Resmi Tandatangani Perjanjian Perdagangan: Tarif ART Tetap 19%",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
    "cat": "global",
    "poin": [
-    "Indonesia dan Amerika Serikat resmi menyepakati amendemen perjanjian perdagangan resiprokal dengan tarif impor tetap 19 persen.",
-    "Besaran tarif ini lebih rendah dibandingkan ketentuan awal pemerintah Amerika Serikat sebesar 32 persen pada April 2025.",
-    "Pengecualian tarif tetap diberikan pada komoditas unggulan Indonesia mencakup minyak kelapa sawit, karet alam, kopi, dan kakao."
+    "Pemerintah Indonesia dan Amerika Serikat meresmikan amendemen perjanjian perdagangan resiprokal saat KTT G20 di Miami.",
+    "Kedua negara mempertahankan tarif perdagangan sebesar 19 persen, jauh di bawah penetapan awal sebesar 32 persen.",
+    "Produk unggulan nasional seperti kelapa sawit, karet, kakao, dan kopi tetap memperoleh pembebasan tarif tambahan."
    ],
-   "penting": "Kepastian tarif ekspor ke pasar AS berdampak langsung terhadap kinerja pendapatan emiten produsen komoditas dan manufaktur."
+   "penting": "Kepastian bea masuk perdagangan bilateral ini berdampak langsung pada beban ekspor emiten komoditas dan manufaktur ke Amerika Serikat."
   },
   {
    "title": "Harga Kripto 16 Desember 2026: Bitcoin Merosot, Ethereum Melesat 1%",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8355024/harga-kripto-16-desember-2026-bitcoin-merosot-ethereum-melesat-1",
    "cat": "kripto",
    "poin": [
-    "Aset kripto berkapitalisasi pasar terbesar menunjukkan pergerakan harga yang bervariasi pada perdagangan Rabu pagi.",
-    "Harga Bitcoin terkoreksi 1,09 persen dalam 24 jam terakhir ke posisi US$44.847,78 per koin.",
-    "Ethereum bergerak berlawanan arah dengan mencatatkan penguatan sebesar 1,01 persen menuju level US$1.397."
+    "Pergerakan harga aset kripto teratas bervariasi dengan total kapitalisasi pasar menyusut 1,22 persen menjadi US$1,64 triliun.",
+    "Nilai Bitcoin turun 1,09 persen dalam 24 jam terakhir ke posisi US$44.847,78 atau setara Rp825,63 juta.",
+    "Harga Ethereum menguat 1,01 persen menjadi US$1.397 atau sekitar Rp25,71 juta pada perdagangan yang sama."
    ],
-   "penting": "Pergerakan harga aset kripto teratas memberikan gambaran likuiditas serta selera risiko investor di pasar aset digital."
+   "penting": "Pergerakan harga aset kripto memberikan gambaran mengenai tingkat likuiditas dan pergeseran selera risiko pemodal di pasar alternatif."
   },
   {
    "title": "Harga Minyak Dunia Naik Tipis ke US$83,58 per Barel Rabu Pagi",
@@ -74,11 +74,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261216102912-85-1439440/harga-minyak-dunia-naik-tipis-ke-us-8358-per-barel-rabu-pagi",
    "cat": "komoditas",
    "poin": [
-    "Minyak jenis WTI turut naik 0,34 persen menuju posisi US$76,34 per barel pada periode yang sama.",
-    "Data API menunjukkan penurunan stok minyak mentah AS sebanyak 1,43 juta barel, berbanding terbalik dari perkiraan analis.",
-    "Penguatan harga komoditas energi ini tertahan oleh penurunan operasional kilang di China dan proyeksi surplus pasokan global."
+    "Harga minyak mentah dunia bergerak naik tipis pada perdagangan Rabu (16/12) pagi waktu bursa.",
+    "Minyak Brent menguat 0,49 persen ke US$83,58 per barel, sementara WTI naik 0,34 persen menjadi US$76,34 per barel.",
+    "Persediaan minyak mentah Amerika Serikat secara mengejutkan berkurang 1,43 juta barel menurut data laporan API."
    ],
-   "penting": "Perubahan harga minyak mentah dunia memengaruhi biaya energi industri serta kinerja saham sektor komoditas migas."
+   "penting": "Perubahan harga komoditas energi memengaruhi margin industri pengolahan, beban subsidi bahan bakar, dan pergerakan saham sektor migas."
   },
   {
    "title": "Prabowo di AS: RI Butuh Investasi Asing US$618 Miliar untuk Hilirisasi",
@@ -87,11 +87,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261216100033-4-794631/prabowo-di-as-ri-butuh-investasi-asing-us-618-miliar-untuk-hilirisasi",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto menyatakan proyek industrialisasi hilirisasi nasional membutuhkan investasi asing sebesar US$618 miliar.",
-    "Target hilirisasi industri yang dicanangkan selama 20 tahun diperkirakan dapat dipersingkat menjadi 10 tahun.",
-    "Nilai perdagangan bilateral antara Indonesia dan Amerika Serikat tercatat mengalami kenaikan hingga menembus US$300 miliar."
+    "Presiden Prabowo Subianto menyatakan kebutuhan investasi asing langsung sebesar US$618 miliar untuk mendukung agenda hilirisasi industri.",
+    "Program hilirisasi diproyeksikan berjalan selama 20 tahun, tetapi diyakini dapat dipercepat menjadi 10 tahun mulai 2027.",
+    "Tujuh nota kesepahaman senilai US$3,4 miliar disepakati antara pelaku usaha Indonesia dan Amerika Serikat."
    ],
-   "penting": "Kemitraan investasi lintas negara memengaruhi prospek pendanaan proyek hilirisasi dan emiten yang terlibat dalam sektor energi."
+   "penting": "Realisasi komitmen investasi internasional berdampak pada prospek proyek industri jangka panjang dan ekspansi bisnis emiten yang berpartisipasi."
   }
  ]
 }
