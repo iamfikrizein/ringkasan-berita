@@ -1,6 +1,6 @@
 {
- "t": 1797525560.8440723,
- "model": "gemini-3.5-flash-lite",
+ "t": 1797526796.7256784,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "IHSG Ditutup Loyo ke Level 5.061 Kamis Sore",
@@ -9,11 +9,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261217161816-92-1440095/ihsg-ditutup-loyo-ke-level-5061-kamis-sore",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup melemah 14,72 poin atau 0,29 persen ke level 5.061 pada perdagangan Kamis sore.",
-    "Total transaksi di pasar mencapai Rp8,48 triliun dengan volume perdagangan sebanyak 20,75 miliar saham.",
-    "Sebanyak 283 saham mencatatkan penguatan, 369 saham terkoreksi, dan 185 saham berada dalam posisi stagnan."
+    "IHSG terkoreksi 14,72 poin atau 0,29 persen ke level 5.061 pada penutupan perdagangan Kamis sore.",
+    "Transaksi bursa mencapai nilai Rp8,48 triliun dengan volume 20,75 miliar saham yang melibatkan penurunan 369 saham.",
+    "Penurunan dipicu pelemahan tujuh indeks sektoral, dengan beban terdalam berasal dari sektor keuangan sebesar 0,79 persen."
    ],
-   "penting": "Pergerakan IHSG dan bursa regional menjadi indikator utama sentimen pasar yang dipantau pelaku investasi harian."
+   "penting": "Pergerakan IHSG dan sektor keuangan memberikan gambaran likuiditas serta sentimen pasar modal domestik harian bagi para pelaku pasar."
   },
   {
    "title": "Bos BEI: Ada Potensi Dana Asing US$5,5 M Kembali ke Pasar Modal RI",
@@ -22,63 +22,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261217154922-17-795141/bos-bei-ada-potensi-dana-asing-us-55-m-kembali-ke-pasar-modal-ri",
    "cat": "saham",
    "poin": [
-    "Direktur Utama PT Bursa Efek Indonesia Jeffrey Hendrik menyatakan ada potensi aliran dana asing senilai US$5,5 miliar masuk kembali ke pasar modal Indonesia.",
-    "Potensi tersebut bergantung pada apresiasi investor global dan pengakuan dari penyedia indeks global terhadap reformasi pasar modal.",
-    "BEI menyiapkan program pendampingan bagi perusahaan tercatat untuk meningkatkan kualitas keterbukaan informasi dan hubungan investor."
+    "Direktur Utama BEI Jeffrey Hendrik menyebut adanya potensi aliran modal asing kembali masuk hingga US$5,5 miliar ke Indonesia.",
+    "Kembalinya dana tersebut bergantung pada respons positif penyedia indeks global terhadap reformasi pasar modal domestik yang berjalan.",
+    "BEI meminta emiten bersiap mengantisipasi arus modal dengan meningkatkan standar pelaporan serta fungsi hubungan investor."
    ],
-   "penting": "Potensi arus masuk dana asing berdampak pada likuiditas dan penyesuaian strategi portofolio emiten di pasar domestik."
-  },
-  {
-   "title": "Kaleidoskop 2026 di Sarinah, Diskusi Ekonomi dan Hiburan Ajak Gen Z Menatap 2027",
-   "publisher": "detikFinance",
-   "ts": 1797522144.0,
-   "link": "https://finance.detik.com/foto-bisnis/d-8803009/kaleidoskop-2026-di-sarinah-diskusi-ekonomi-dan-hiburan-ajak-gen-z-menatap-2027",
-   "cat": "makro",
-   "poin": [
-    "Acara Kaleidoskop 2026 di Sarinah membahas dinamika ekonomi, sosial, dan prospek Indonesia menjelang tahun 2027.",
-    "Kegiatan ini dihadiri oleh kalangan generasi muda atau Gen Z yang menyimak pemaparan isu-isu strategis nasional.",
-    "Rangkaian acara juga dimeriahkan dengan hiburan musik oleh band Morad dan penampilan komedi dari Virza Logika."
-   ],
-   "penting": "Refleksi ekonomi makro membantu pelaku pasar memahami arah kebijakan serta tantangan bisnis pada periode mendatang."
-  },
-  {
-   "title": "Oleh-oleh Prabowo dari AS: 7 Kerja Sama Ekonomi Rp 62,5 T",
-   "publisher": "detikFinance",
-   "ts": 1797509705.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8802778/oleh-oleh-prabowo-dari-as-7-kerja-sama-ekonomi-rp-62-5-t",
-   "cat": "global",
-   "poin": [
-    "Kerjasama bisnis tersebut mencakup sektor energi, pengembangan sumber daya manusia, keamanan siber, dan industri pertahanan.",
-    "Pemerintah Indonesia dan AS juga meneken amendemen Perjanjian Perdagangan Resiprokal yang melibatkan koordinasi tarif ekspor.",
-    "Kesepakatan ini melibatkan sejumlah entitas seperti Pertamina, Danantara, Baker Hughes, dan HighPeak Energy."
-   ],
-   "penting": "Kerja sama bilateral dan perubahan kebijakan perdagangan internasional mempengaruhi kinerja sektor industri tertentu di pasar keuangan."
-  },
-  {
-   "title": "Show Token Ekspansi ke Solana, Siapkan 15 Juta Token untuk Strategi Multichain",
-   "publisher": "Republika",
-   "ts": 1797520664.0,
-   "link": "https://ekonomi.republika.co.id/berita/tq73tk456/show-token-ekspansi-ke-solana-siapkan-15-juta-token-untuk-strategi-multichain",
-   "cat": "kripto",
-   "poin": [
-    "SHOW Token memperluas jaringan ekosistemnya ke blockchain Solana melalui strategi multichain tanpa meninggalkan jaringan Ethereum.",
-    "Ekspansi ini bertujuan memperluas akses pengguna, menekan biaya transaksi, dan meningkatkan likuiditas aset.",
-    "Perusahaan melakukan mekanisme burn-and-mint internal untuk 15 juta SHOW Token guna menjaga total pasokan tetap stabil."
-   ],
-   "penting": "Perkembangan teknologi blockchain dan adopsi jaringan multichain mempengaruhi efisiensi operasional aset digital di industri Web3."
-  },
-  {
-   "title": "Pertamina Bakal Pasok 397 Ribu Barel Minyak dari Aljazair Akhir 2026",
-   "publisher": "CNN Indonesia",
-   "ts": 1797511309.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
-   "cat": "komoditas",
-   "poin": [
-    "PT Pertamina Internasional EP melalui Pertamina Algeria EP mengirimkan 397.179 barel minyak mentah jenis Saharan Blend dari Aljazair ke Indonesia.",
-    "Minyak tersebut diproduksi dari Blok 405a dan diangkut menggunakan kapal Pertamina Halmahera dari Port Arzew.",
-    "Langkah ini bertujuan memperbesar porsi produksi migas internasional sekaligus memenuhi kebutuhan energi dalam negeri."
-   ],
-   "penting": "Pasokan minyak dari aset luar negeri berperan dalam pemenuhan cadangan energi nasional dan neraca perdagangan domestik."
+   "penting": "Arus modal asing dan kesiapan emiten mempengaruhi likuiditas pasar saham serta bobot indeks acuan saham Indonesia secara global."
   },
   {
    "title": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
@@ -87,11 +35,63 @@
    "link": "https://www.cnbcindonesia.com/news/20261217204420-4-795204/simak-ini-jadwal-operasional-bank-indonesia-jelang-natal-akhir-2026",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus sistem pembayaran menjelang perayaan Natal dan akhir tahun 2026.",
-    "Jam operasional layanan BI-RTGS, BI-SSSS, BI-ETP, dan SKNBI diperpanjang antara 1 hingga 6 jam pada tanggal tertentu.",
-    "Sistem pembayaran tersebut tidak beroperasi pada tanggal 24, 25 Desember 2026 dan 1 Januari 2027."
+    "Bank Indonesia menerapkan jadwal operasional khusus sistem pembayaran dan layanan kas menjelang libur Natal dan akhir tahun 2026.",
+    "Jam layanan BI-RTGS, BI-SSSS, BI-ETP, dan SKNBI diperpanjang satu hingga enam jam pada tanggal tertentu akhir Desember.",
+    "Seluruh sistem transaksi tersebut ditiadakan pada 24 dan 25 Desember 2026 serta tanggal 1 Januari 2027."
    ],
-   "penting": "Perubahan jam operasional sistem perbankan pusat mempengaruhi jadwal penyelesaian transaksi keuangan dan likuiditas perbankan."
+   "penting": "Jadwal operasional Bank Indonesia menentukan batas waktu penyelesaian transaksi perbankan dan transfer dana investor menjelang pergantian tahun."
+  },
+  {
+   "title": "Trump Terjunkan Pasukan Kepung Negara Ini, Tuntut Presiden Lengser",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797519600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261217174028-4-795182/trump-terjunkan-pasukan-kepung-negara-ini-tuntut-presiden-lengser",
+   "cat": "global",
+   "poin": [
+    "Pemerintah Amerika Serikat berencana mengirim ratusan tentara tambahan ke pangkalan Teluk Guantanamo di Kuba untuk latihan militer.",
+    "Pengerahan pasukan memperkuat 3.000 personel yang sudah ada di tengah desakan Donald Trump agar kepemimpinan Kuba segera diganti.",
+    "Langkah militer ini mengikuti operasi penangkapan Presiden Venezuela Nicolas Maduro pada Januari lalu dan memicu kecaman internasional."
+   ],
+   "penting": "Eskalasi geopolitik global dapat mempengaruhi dinamika pasar keuangan internasional dan sentimen investor terhadap aset-aset berisiko."
+  },
+  {
+   "title": "Show Token Ekspansi ke Solana, Siapkan 15 Juta Token untuk Strategi Multichain",
+   "publisher": "Republika",
+   "ts": 1797520664.0,
+   "link": "https://ekonomi.republika.co.id/berita/tq73tk456/show-token-ekspansi-ke-solana-siapkan-15-juta-token-untuk-strategi-multichain",
+   "cat": "kripto",
+   "poin": [
+    "SHOW Token memperluas ekosistem hiburan digitalnya ke jaringan blockchain Solana mulai 15 Desember 2026 lewat strategi multichain.",
+    "Perusahaan tetap mempertahankan jaringan Ethereum untuk menjaga fleksibilitas sambil menekan biaya serta mempercepat proses transaksi pengguna.",
+    "Mekanisme internal burn-and-mint diterapkan terhadap 15 juta token demi menjaga kestabilan jumlah total pasokan yang beredar."
+   ],
+   "penting": "Perkembangan teknologi multichain dan efisiensi transaksi menjadi indikator teknis dalam operasional ekosistem aset kripto."
+  },
+  {
+   "title": "Pertamina Bakal Pasok 397 Ribu Barel Minyak dari Aljazair Akhir 2026",
+   "publisher": "CNN Indonesia",
+   "ts": 1797511309.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
+   "cat": "komoditas",
+   "poin": [
+    "PT Pertamina Internasional EP melalui anak usahanya mengirimkan 397.179 barel minyak mentah dari Aljazair ke Indonesia.",
+    "Pasokan jenis Saharan Blend produksi Blok 405a tersebut diangkut kapal Pertamina Halmahera dan dijadwalkan tiba pertengahan Januari 2027.",
+    "Pengiriman di penghujung 2026 ini menambah total pasokan migas perseroan dari Aljazair menjadi lebih dari 1,28 juta barel."
+   ],
+   "penting": "Realisasi pasokan minyak mentah dari aset luar negeri berdampak langsung pada rantai pasok dan ketahanan energi nasional."
+  },
+  {
+   "title": "DJP Raup Rp53,9 T dari Pemeriksaan Pajak 2026, Terbesar dari Tambang",
+   "publisher": "CNN Indonesia",
+   "ts": 1797514281.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261217200406-532-1440200/djp-raup-rp539-t-dari-pemeriksaan-pajak-2026-terbesar-dari-tambang",
+   "cat": "makro",
+   "poin": [
+    "Direktorat Jenderal Pajak menghimpun penerimaan Rp53,9 triliun dari hasil pemeriksaan pajak hingga 11 Desember 2026.",
+    "Angka tersebut meningkat 11,95 persen secara tahunan, didorong penerimaan wajib pajak besar yang mencapai Rp26,25 triliun.",
+    "Sektor pertambangan mendominasi setoran sebesar 39,7 persen, disusul industri pengolahan 23,5 persen dan perdagangan 14 persen."
+   ],
+   "penting": "Intensitas pemeriksaan pajak pada sektor tambang dan manufaktur mempengaruhi kepatuhan serta beban keuangan emiten terkait."
   }
  ]
 }
