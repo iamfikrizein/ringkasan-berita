@@ -1,5 +1,5 @@
 {
- "t": 1797523577.1676657,
+ "t": 1797525560.8440723,
  "model": "gemini-3.5-flash-lite",
  "items": [
   {
@@ -9,11 +9,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261217161816-92-1440095/ihsg-ditutup-loyo-ke-level-5061-kamis-sore",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup melemah di level 5.061 pada perdagangan Kamis sore.",
-    "Investor melakukan transaksi sebesar Rp8,48 triliun dengan volume 20,75 miliar saham.",
-    "Tujuh dari 11 indeks sektoral melemah, dipimpin sektor keuangan minus 0,79 persen."
+    "Indeks Harga Saham Gabungan ditutup melemah 14,72 poin atau 0,29 persen ke level 5.061 pada perdagangan Kamis sore.",
+    "Total transaksi di pasar mencapai Rp8,48 triliun dengan volume perdagangan sebanyak 20,75 miliar saham.",
+    "Sebanyak 283 saham mencatatkan penguatan, 369 saham terkoreksi, dan 185 saham berada dalam posisi stagnan."
    ],
-   "penting": "Pergerakan IHSG dan mayoritas bursa saham regional menjadi acuan sentimen pasar bagi investor ritel dalam mengambil keputusan alokasi aset."
+   "penting": "Pergerakan IHSG dan bursa regional menjadi indikator utama sentimen pasar yang dipantau pelaku investasi harian."
   },
   {
    "title": "Bos BEI: Ada Potensi Dana Asing US$5,5 M Kembali ke Pasar Modal RI",
@@ -22,37 +22,37 @@
    "link": "https://www.cnbcindonesia.com/market/20261217154922-17-795141/bos-bei-ada-potensi-dana-asing-us-55-m-kembali-ke-pasar-modal-ri",
    "cat": "saham",
    "poin": [
-    "Direktur Utama BEI Jeffrey Hendrik menyatakan ada potensi aliran dana asing hingga US$5,5 miliar ke pasar modal.",
-    "Potensi tersebut bergantung pada apresiasi investor global dan penyedia indeks terhadap reformasi pasar modal.",
-    "BEI merancang program pendampingan untuk meningkatkan kualitas keterbukaan informasi dan laporan keuangan emiten."
+    "Direktur Utama PT Bursa Efek Indonesia Jeffrey Hendrik menyatakan ada potensi aliran dana asing senilai US$5,5 miliar masuk kembali ke pasar modal Indonesia.",
+    "Potensi tersebut bergantung pada apresiasi investor global dan pengakuan dari penyedia indeks global terhadap reformasi pasar modal.",
+    "BEI menyiapkan program pendampingan bagi perusahaan tercatat untuk meningkatkan kualitas keterbukaan informasi dan hubungan investor."
    ],
-   "penting": "Potensi aliran masuk dana asing berkaitan erat dengan likuiditas pasar dan valuasi emiten di bursa domestik."
+   "penting": "Potensi arus masuk dana asing berdampak pada likuiditas dan penyesuaian strategi portofolio emiten di pasar domestik."
   },
   {
-   "title": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797517500.0,
-   "link": "https://www.cnbcindonesia.com/news/20261217204420-4-795204/simak-ini-jadwal-operasional-bank-indonesia-jelang-natal-akhir-2026",
+   "title": "Kaleidoskop 2026 di Sarinah, Diskusi Ekonomi dan Hiburan Ajak Gen Z Menatap 2027",
+   "publisher": "detikFinance",
+   "ts": 1797522144.0,
+   "link": "https://finance.detik.com/foto-bisnis/d-8803009/kaleidoskop-2026-di-sarinah-diskusi-ekonomi-dan-hiburan-ajak-gen-z-menatap-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus menjelang Natal hingga akhir tahun 2026.",
-    "Layanan BI-RTGS, BI-SSSS, dan BI-ETP mengalami perpanjangan jam operasional pada tanggal tertentu.",
-    "Sistem pembayaran tersebut tidak beroperasi pada 24 dan 25 Desember 2026 serta 1 Januari 2027."
+    "Acara Kaleidoskop 2026 di Sarinah membahas dinamika ekonomi, sosial, dan prospek Indonesia menjelang tahun 2027.",
+    "Kegiatan ini dihadiri oleh kalangan generasi muda atau Gen Z yang menyimak pemaparan isu-isu strategis nasional.",
+    "Rangkaian acara juga dimeriahkan dengan hiburan musik oleh band Morad dan penampilan komedi dari Virza Logika."
    ],
-   "penting": "Perubahan jadwal operasional perbankan mempengaruhi waktu penyelesaian transaksi keuangan dan likuiditas harian pelaku pasar."
+   "penting": "Refleksi ekonomi makro membantu pelaku pasar memahami arah kebijakan serta tantangan bisnis pada periode mendatang."
   },
   {
-   "title": "Trump Terjunkan Pasukan Kepung Negara Ini, Tuntut Presiden Lengser",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797519600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261217174028-4-795182/trump-terjunkan-pasukan-kepung-negara-ini-tuntut-presiden-lengser",
+   "title": "Oleh-oleh Prabowo dari AS: 7 Kerja Sama Ekonomi Rp 62,5 T",
+   "publisher": "detikFinance",
+   "ts": 1797509705.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8802778/oleh-oleh-prabowo-dari-as-7-kerja-sama-ekonomi-rp-62-5-t",
    "cat": "global",
    "poin": [
-    "Pengerahan pasukan ini dilakukan di tengah tekanan pemerintahan Presiden Donald Trump terhadap kepemimpinan Kuba.",
-    "Washington dilaporkan memberikan ultimatum kepada sejumlah pejabat tinggi Kuba agar meninggalkan negara tersebut.",
-    "Ketegangan geopolitik ini memperparah krisis ekonomi dan kemanusiaan akibat sanksi serta blokade energi."
+    "Kerjasama bisnis tersebut mencakup sektor energi, pengembangan sumber daya manusia, keamanan siber, dan industri pertahanan.",
+    "Pemerintah Indonesia dan AS juga meneken amendemen Perjanjian Perdagangan Resiprokal yang melibatkan koordinasi tarif ekspor.",
+    "Kesepakatan ini melibatkan sejumlah entitas seperti Pertamina, Danantara, Baker Hughes, dan HighPeak Energy."
    ],
-   "penting": "Dinamika geopolitik global dapat mempengaruhi stabilitas pasar keuangan internasional dan harga komoditas energi."
+   "penting": "Kerja sama bilateral dan perubahan kebijakan perdagangan internasional mempengaruhi kinerja sektor industri tertentu di pasar keuangan."
   },
   {
    "title": "Show Token Ekspansi ke Solana, Siapkan 15 Juta Token untuk Strategi Multichain",
@@ -61,10 +61,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tq73tk456/show-token-ekspansi-ke-solana-siapkan-15-juta-token-untuk-strategi-multichain",
    "cat": "kripto",
    "poin": [
-    "Jaringan Ethereum tetap dipertahankan bersamaan dengan integrasi ekosistem baru di Solana.",
-    "Solana Foundation menyiapkan peta jalan keamanan pascakuantum untuk perlindungan aset hingga akhir 2027."
+    "SHOW Token memperluas jaringan ekosistemnya ke blockchain Solana melalui strategi multichain tanpa meninggalkan jaringan Ethereum.",
+    "Ekspansi ini bertujuan memperluas akses pengguna, menekan biaya transaksi, dan meningkatkan likuiditas aset.",
+    "Perusahaan melakukan mekanisme burn-and-mint internal untuk 15 juta SHOW Token guna menjaga total pasokan tetap stabil."
    ],
-   "penting": "Perkembangan adopsi multichain dan teknologi blockchain mencerminkan tren teknikal dalam industri aset digital."
+   "penting": "Perkembangan teknologi blockchain dan adopsi jaringan multichain mempengaruhi efisiensi operasional aset digital di industri Web3."
   },
   {
    "title": "Pertamina Bakal Pasok 397 Ribu Barel Minyak dari Aljazair Akhir 2026",
@@ -73,24 +74,24 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
    "cat": "komoditas",
    "poin": [
-    "Pertamina Algeria EP mengirimkan 397.179 barel minyak mentah dari Aljazair ke Indonesia pada akhir 2026.",
-    "Minyak jenis Saharan Blend tersebut diangkut menggunakan kapal Pertamina Halmahera dari Port Arzew.",
-    "Pengapalan ini menambah total pengiriman minyak mentah menjadi lebih dari 1,28 juta barel sepanjang 2026."
+    "PT Pertamina Internasional EP melalui Pertamina Algeria EP mengirimkan 397.179 barel minyak mentah jenis Saharan Blend dari Aljazair ke Indonesia.",
+    "Minyak tersebut diproduksi dari Blok 405a dan diangkut menggunakan kapal Pertamina Halmahera dari Port Arzew.",
+    "Langkah ini bertujuan memperbesar porsi produksi migas internasional sekaligus memenuhi kebutuhan energi dalam negeri."
    ],
-   "penting": "Pasokan minyak dari aset internasional berkontribusi langsung terhadap pemenuhan kebutuhan energi dan ketahanan pasokan domestik."
+   "penting": "Pasokan minyak dari aset luar negeri berperan dalam pemenuhan cadangan energi nasional dan neraca perdagangan domestik."
   },
   {
-   "title": "DJP Raup Rp53,9 T dari Pemeriksaan Pajak 2026, Terbesar dari Tambang",
-   "publisher": "CNN Indonesia",
-   "ts": 1797514281.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261217200406-532-1440200/djp-raup-rp539-t-dari-pemeriksaan-pajak-2026-terbesar-dari-tambang",
+   "title": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797517500.0,
+   "link": "https://www.cnbcindonesia.com/news/20261217204420-4-795204/simak-ini-jadwal-operasional-bank-indonesia-jelang-natal-akhir-2026",
    "cat": "makro",
    "poin": [
-    "Direktorat Jenderal Pajak mencatat penerimaan dari pemeriksaan pajak mencapai Rp53,9 triliun hingga 11 Desember 2026.",
-    "Sektor pertambangan menjadi penyumbang terbesar dengan kontribusi sebesar 39,7 persen.",
-    "DJP telah menuntaskan 64.178 pemeriksaan pajak sepanjang tahun 2026."
+    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus sistem pembayaran menjelang perayaan Natal dan akhir tahun 2026.",
+    "Jam operasional layanan BI-RTGS, BI-SSSS, BI-ETP, dan SKNBI diperpanjang antara 1 hingga 6 jam pada tanggal tertentu.",
+    "Sistem pembayaran tersebut tidak beroperasi pada tanggal 24, 25 Desember 2026 dan 1 Januari 2027."
    ],
-   "penting": "Data realisasi penerimaan pajak dari audit sektoral memberikan gambaran mengenai kepatuhan dan kinerja keuangan berbagai industri."
+   "penting": "Perubahan jam operasional sistem perbankan pusat mempengaruhi jadwal penyelesaian transaksi keuangan dan likuiditas perbankan."
   }
  ]
 }
