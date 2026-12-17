@@ -1,97 +1,96 @@
 {
- "t": 1797451753.0792239,
- "model": "gemini-3.6-flash",
+ "t": 1797523577.1676657,
+ "model": "gemini-3.5-flash-lite",
  "items": [
   {
-   "title": "BEI Siapkan Indeks Saham Hijau, Bidik Dana Asuransi-Pensiun",
+   "title": "IHSG Ditutup Loyo ke Level 5.061 Kamis Sore",
    "publisher": "CNN Indonesia",
-   "ts": 1797427899.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261216113545-92-1439468/bei-siapkan-indeks-saham-hijau-bidik-dana-asuransi-pensiun",
+   "ts": 1797499412.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261217161816-92-1440095/ihsg-ditutup-loyo-ke-level-5061-kamis-sore",
    "cat": "saham",
    "poin": [
-    "Bursa Efek Indonesia mengembangkan IDX Green Equity Designation menjadi indeks saham berbasis keberlanjutan.",
-    "Acuan ini mengacu Taksonomi Keuangan Berkelanjutan Indonesia dan berlaku efektif sejak 31 Juli 2026.",
-    "BEI dan OJK mendorong penggunaan indeks tersebut sebagai acuan dana pensiun serta asuransi."
+    "Indeks Harga Saham Gabungan ditutup melemah di level 5.061 pada perdagangan Kamis sore.",
+    "Investor melakukan transaksi sebesar Rp8,48 triliun dengan volume 20,75 miliar saham.",
+    "Tujuh dari 11 indeks sektoral melemah, dipimpin sektor keuangan minus 0,79 persen."
    ],
-   "penting": "Inisiatif ini memfasilitasi masuknya alokasi dana institusi pada emiten yang menerapkan prinsip ekonomi hijau."
+   "penting": "Pergerakan IHSG dan mayoritas bursa saham regional menjadi acuan sentimen pasar bagi investor ritel dalam mengambil keputusan alokasi aset."
   },
   {
-   "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
+   "title": "Bos BEI: Ada Potensi Dana Asing US$5,5 M Kembali ke Pasar Modal RI",
    "publisher": "CNBC Indonesia",
-   "ts": 1797427322.0,
-   "link": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
+   "ts": 1797497839.0,
+   "link": "https://www.cnbcindonesia.com/market/20261217154922-17-795141/bos-bei-ada-potensi-dana-asing-us-55-m-kembali-ke-pasar-modal-ri",
    "cat": "saham",
    "poin": [
-    "BEI meminta penjelasan manajemen PT Personel Alih Daya Tbk atas penurunan tajam harga saham perseroan.",
-    "Saham PADA merosot 21,98 persen ke level Rp71 dengan rata-rata volume transaksi meningkat.",
-    "Pemegang saham pengendali PT Sinergi Inti Andalan Prima Tbk menegaskan tetap mempertahankan kepemilikan sahamnya."
+    "Direktur Utama BEI Jeffrey Hendrik menyatakan ada potensi aliran dana asing hingga US$5,5 miliar ke pasar modal.",
+    "Potensi tersebut bergantung pada apresiasi investor global dan penyedia indeks terhadap reformasi pasar modal.",
+    "BEI merancang program pendampingan untuk meningkatkan kualitas keterbukaan informasi dan laporan keuangan emiten."
    ],
-   "penting": "Pergerakan harga dan kepastian struktur pengendalian menjadi informasi krusial untuk penentuan risiko investasi saham terkait."
+   "penting": "Potensi aliran masuk dana asing berkaitan erat dengan likuiditas pasar dan valuasi emiten di bursa domestik."
   },
   {
-   "title": "BI Perpanjang Diskon Kartu Kredit dan Biaya Transfer hingga Juni 2027",
-   "publisher": "CNN Indonesia",
-   "ts": 1797424713.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261216192438-78-1439709/bi-perpanjang-diskon-kartu-kredit-dan-biaya-transfer-hingga-juni-2027",
+   "title": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797517500.0,
+   "link": "https://www.cnbcindonesia.com/news/20261217204420-4-795204/simak-ini-jadwal-operasional-bank-indonesia-jelang-natal-akhir-2026",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memperpanjang batas minimum pembayaran kartu kredit dan tarif SKNBI hingga 30 Juni 2027.",
-    "Pembayaran minimum kartu kredit dipertahankan 5 persen dan biaya transfer maksimal ditetapkan Rp2.900.",
-    "Gubernur BI Destry Damayanti menyatakan langkah ini diambil untuk mendukung penguatan efisiensi ekonomi digital."
+    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus menjelang Natal hingga akhir tahun 2026.",
+    "Layanan BI-RTGS, BI-SSSS, dan BI-ETP mengalami perpanjangan jam operasional pada tanggal tertentu.",
+    "Sistem pembayaran tersebut tidak beroperasi pada 24 dan 25 Desember 2026 serta 1 Januari 2027."
    ],
-   "penting": "Perpanjangan tarif ini memengaruhi beban transaksi nasabah serta margin pendapatan komisi perbankan di sektor pembayaran."
+   "penting": "Perubahan jadwal operasional perbankan mempengaruhi waktu penyelesaian transaksi keuangan dan likuiditas harian pelaku pasar."
   },
   {
-   "title": "Ekonomi AS Katanya Tumbuh Pesat tapi Rakyat Makin Sengsara, Kok Bisa?",
+   "title": "Trump Terjunkan Pasukan Kepung Negara Ini, Tuntut Presiden Lengser",
    "publisher": "CNBC Indonesia",
-   "ts": 1797433200.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216072257-4-794572/ekonomi-as-katanya-tumbuh-pesat-tapi-rakyat-makin-sengsara-kok-bisa",
+   "ts": 1797519600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261217174028-4-795182/trump-terjunkan-pasukan-kepung-negara-ini-tuntut-presiden-lengser",
    "cat": "global",
    "poin": [
-    "Pertumbuhan ekonomi Amerika Serikat belum dirasakan merata oleh para pekerja serta pelaku usaha kecil.",
-    "Laju kenaikan upah tergerus inflasi akibat lonjakan harga energi dari konflik AS dengan Iran.",
-    "Indeks S&P 500 diperkirakan hanya tumbuh 3 persen sementara rumah tangga kehilangan kekayaan 1 triliun dolar."
+    "Pengerahan pasukan ini dilakukan di tengah tekanan pemerintahan Presiden Donald Trump terhadap kepemimpinan Kuba.",
+    "Washington dilaporkan memberikan ultimatum kepada sejumlah pejabat tinggi Kuba agar meninggalkan negara tersebut.",
+    "Ketegangan geopolitik ini memperparah krisis ekonomi dan kemanusiaan akibat sanksi serta blokade energi."
    ],
-   "penting": "Kondisi daya beli konsumen Amerika Serikat memengaruhi arah kebijakan suku bunga The Fed dan kinerja pasar global."
+   "penting": "Dinamika geopolitik global dapat mempengaruhi stabilitas pasar keuangan internasional dan harga komoditas energi."
   },
   {
-   "title": "Bisnis Kripto Donald Trump Ambruk, Kekayaan Susut Rp 73 Triliun",
-   "publisher": "Liputan6",
-   "ts": 1797430229.0,
-   "link": "https://www.liputan6.com/bisnis/read/8355518/bisnis-kripto-donald-trump-ambruk-kekayaan-susut-rp-73-triliun",
+   "title": "Show Token Ekspansi ke Solana, Siapkan 15 Juta Token untuk Strategi Multichain",
+   "publisher": "Republika",
+   "ts": 1797520664.0,
+   "link": "https://ekonomi.republika.co.id/berita/tq73tk456/show-token-ekspansi-ke-solana-siapkan-15-juta-token-untuk-strategi-multichain",
    "cat": "kripto",
    "poin": [
-    "Nilai aset kripto dan perusahaan yang terhubung dengan keluarga Donald Trump mengalami penurunan signifikan.",
-    "Kekayaan bersih di atas kertas menyusut 88 persen dari 4,5 miliar menjadi 540 juta dolar.",
-    "Harga token WLFI anjlok di bawah 0,01 dolar dan saham American Bitcoin merosot tajam."
+    "Jaringan Ethereum tetap dipertahankan bersamaan dengan integrasi ekosistem baru di Solana.",
+    "Solana Foundation menyiapkan peta jalan keamanan pascakuantum untuk perlindungan aset hingga akhir 2027."
    ],
-   "penting": "Kinerja aset kripto bertema politik menjadi gambaran tinggi rentannya volatilitas investasi pada aset digital jenis tersebut."
+   "penting": "Perkembangan adopsi multichain dan teknologi blockchain mencerminkan tren teknikal dalam industri aset digital."
   },
   {
-   "title": "Potret 80 Kg Emas di Skandal Penyelundupan AS yang Seret UBS Gold",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797415500.0,
-   "link": "https://www.cnbcindonesia.com/news/20261216152822-7-794812/potret-80-kg-emas-di-skandal-penyelundupan-as-yang-seret-ubs-gold",
+   "title": "Pertamina Bakal Pasok 397 Ribu Barel Minyak dari Aljazair Akhir 2026",
+   "publisher": "CNN Indonesia",
+   "ts": 1797511309.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
    "cat": "komoditas",
    "poin": [
-    "Kejaksaan Amerika Serikat mendakwa PT Untung Bersama Sejahtera atas dugaan konspirasi penghindaran bea masuk emas.",
-    "Penyelidikan menyita 80 kilogram emas serta 15.000 perhiasan yang disalurkan melalui negara pihak ketiga.",
-    "Terdakwa Alishaev Brothers dan UBS Gold diduga memalsukan dokumen asal barang demi menghindari tarif impor."
+    "Pertamina Algeria EP mengirimkan 397.179 barel minyak mentah dari Aljazair ke Indonesia pada akhir 2026.",
+    "Minyak jenis Saharan Blend tersebut diangkut menggunakan kapal Pertamina Halmahera dari Port Arzew.",
+    "Pengapalan ini menambah total pengiriman minyak mentah menjadi lebih dari 1,28 juta barel sepanjang 2026."
    ],
-   "penting": "Kasus hukum manufaktur emas lokal ini menyoroti risiko kepatuhan perdagangan internasional bagi emiten dan pelaku industri terkait."
+   "penting": "Pasokan minyak dari aset internasional berkontribusi langsung terhadap pemenuhan kebutuhan energi dan ketahanan pasokan domestik."
   },
   {
-   "title": "BI Siapkan Paket Tukar Uang Natur 2026/2027 Hingga Rp7,5 Juta!",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797424200.0,
-   "link": "https://www.cnbcindonesia.com/market/20261216163728-17-794850/bi-siapkan-paket-tukar-uang-natur-2026-2027-hingga-rp75-juta",
+   "title": "DJP Raup Rp53,9 T dari Pemeriksaan Pajak 2026, Terbesar dari Tambang",
+   "publisher": "CNN Indonesia",
+   "ts": 1797514281.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261217200406-532-1440200/djp-raup-rp539-t-dari-pemeriksaan-pajak-2026-terbesar-dari-tambang",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia meningkatkan pasokan uang kartal untuk memenuhi kebutuhan masyarakat selama periode Natal dan Tahun Baru.",
-    "BI menaikkan alokasi uang tunai sebesar 11,6 persen serta membatasi paket penukaran maksimal Rp7,5 juta.",
-    "Deputi Gubernur BI Ricky Perdana Gozali menyebut kebijakan ini merespons peningkatan aktivitas ekonomi akhir tahun."
+    "Direktorat Jenderal Pajak mencatat penerimaan dari pemeriksaan pajak mencapai Rp53,9 triliun hingga 11 Desember 2026.",
+    "Sektor pertambangan menjadi penyumbang terbesar dengan kontribusi sebesar 39,7 persen.",
+    "DJP telah menuntaskan 64.178 pemeriksaan pajak sepanjang tahun 2026."
    ],
-   "penting": "Peningkatan alokasi uang kartal mencerminkan proyeksi kecukupan likuiditas dan aktivitas konsumsi masyarakat pada akhir tahun."
+   "penting": "Data realisasi penerimaan pajak dari audit sektoral memberikan gambaran mengenai kepatuhan dan kinerja keuangan berbagai industri."
   }
  ]
 }
