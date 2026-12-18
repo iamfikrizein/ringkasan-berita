@@ -1,6 +1,6 @@
 {
- "t": 1797610820.19594,
- "model": "gemini-3.6-flash",
+ "t": 1797611472.5082643,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Kasus Saham DSSA! Supra Sekuritas, Sales Hingga Direksi Disanksi OJK",
@@ -9,63 +9,37 @@
    "link": "https://www.cnbcindonesia.com/market/20261218204710-17-795556/kasus-saham-dssa-supra-sekuritas-sales-hingga-direksi-disanksi-ojk",
    "cat": "saham",
    "poin": [
-    "OJK menjatuhkan sanksi administratif dan tindakan tertentu kepada PT Supra Sekuritas Indonesia terkait pelanggaran transaksi saham DSSA.",
-    "Perusahaan dibekukan dari kegiatan usaha Perantara Pedagang Efek selama 2 tahun akibat kelemahan pengendalian internal.",
-    "Direktur Utama Rudy dicabut izin WPEE dan WMI serta dilarang beraktivitas di pasar modal selama 10 tahun."
+    "PT Supra Sekuritas Indonesia dibekukan izin perantara pedagang efek selama 2 tahun akibat pelanggaran pengendalian internal.",
+    "Mantan Presiden Direktur Supra Sekuritas bernama Rudy dicabut izin praktiknya serta dilarang berkegiatan di pasar modal selama 10 tahun.",
+    "Tenaga pemasar bernama Maria Retnowulan turut dijatuhi pencabutan izin WPPE dan larangan beraktivitas di pasar modal selama 5 tahun."
    ],
-   "penting": "Penegakan hukum OJK mempengaruhi kepatuhan operasional sekuritas dan keamanan transaksi investor di pasar modal."
+   "penting": "Ketegasan regulator terhadap kepatuhan sekuritas memengaruhi tata kelola transaksi efek dan perlindungan nasabah di pasar modal Indonesia."
   },
   {
-   "title": "Jelang 2027, Pakar Minta Publik Lebih Cermat Baca Data Ekonomi",
-   "publisher": "detikFinance",
-   "ts": 1797603431.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804481/jelang-2027-pakar-minta-publik-lebih-cermat-baca-data-ekonomi",
+   "title": "BEI dorong perusahaan matangkan findamental persiapan sebelum IPO",
+   "publisher": "Antara",
+   "ts": 1797603443.0,
+   "link": "https://www.antaranews.com/berita/5928086/bei-dorong-perusahaan-matangkan-findamental-persiapan-sebelum-ipo",
+   "cat": "saham",
+   "poin": [
+    "Bursa Efek Indonesia mendorong kesiapan fundamental dan tata kelola calon emiten sebelum melakukan penawaran umum perdana saham.",
+    "Tercatat delapan perusahaan telah melantai di BEI sepanjang 2026 dengan perolehan dana mencapai Rp2,52 triliun.",
+    "Saat ini terdapat tujuh calon emiten baru yang masuk dalam antrean pencatatan saham di bursa efek."
+   ],
+   "penting": "Kualitas fundamental calon emiten menjadi tolak ukur kelayakan investasi saham perdana yang akan diperdagangkan di pasar modal."
+  },
+  {
+   "title": "Jelang Tutup Tahun, DJP Pede Kejar Kekurangan Setoran Pajak Rp209 T",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797594345.0,
+   "link": "https://www.cnbcindonesia.com/news/20261218180339-4-795503/jelang-tutup-tahun-djp-pede-kejar-kekurangan-setoran-pajak-rp209-t",
    "cat": "makro",
    "poin": [
-    "Ekonomi Indonesia tumbuh 5,47% secara tahunan pada triwulan III 2026 di tengah tingginya proporsi pekerja informal.",
-    "BPS mencatat penambahan 1,9 juta pekerja periode Februari 2025 hingga Februari 2026 dominan diserap sektor informal.",
-    "Ekonom Josua Pardede mengimbau publik membedakan data resmi, target APBN 2027 sebesar 6%, proyeksi, dan opini."
+    "Direktorat Jenderal Pajak tetap mengejar kekurangan setoran penerimaan pajak tahun 2026 sebesar Rp209,22 triliun.",
+    "Realisasi penerimaan pajak per 15 Desember 2026 terkumpul Rp2.148,48 triliun dari target APBN sebesar Rp2.357,7 triliun.",
+    "Penerimaan tersebut meningkat 22,67% secara tahunan yang didominasi penerimaan PPh nonmigas mencapai Rp1.078 triliun."
    ],
-   "penting": "Pemahaman kondisi makroekonomi dan kualitas tenaga kerja membantu investor menilai daya beli masyarakat serta arah pasar."
-  },
-  {
-   "title": "Parlemen Uni Eropa Restui Kerja Sama dengan RI, 90% Produk Bebas Tarif",
-   "publisher": "detikFinance",
-   "ts": 1797607601.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804533/parlemen-uni-eropa-restui-kerja-sama-dengan-ri-90-produk-bebas-tarif",
-   "cat": "global",
-   "poin": [
-    "Parlemen Uni Eropa menyetujui perjanjian IEU-CEPA dan IEU-IPA melalui pemungutan suara pada 16 Desember 2026.",
-    "Perdagangan Indonesia dengan Uni Eropa ditargetkan naik sekitar 30% menjadi US$ 25,39 miliar pada 2027.",
-    "Menko Perekonomian Airlangga Hartarto menyatakan implementasi kesepakatan tersebut ditargetkan mulai berlaku 1 Januari 2027."
-   ],
-   "penting": "Perjanjian ini memengaruhi prospek kinerja ekspor serta potensi pendapatan emiten berbasis komoditas dan manufaktur."
-  },
-  {
-   "title": "Prospek Pasar Kripto Akhir 2026 Dibayangi Komputasi Kuantum",
-   "publisher": "Republika",
-   "ts": 1797591600.0,
-   "link": "https://ekonomi.republika.co.id/berita/tq8bmo416/prospek-pasar-kripto-akhir-2026-dibayangi-komputasi-kuantum",
-   "cat": "kripto",
-   "poin": [
-    "Pergerakan aset kripto dipengaruhi sentimen komputasi kuantum, suku bunga Amerika Serikat, dan arus keluar ETF Bitcoin.",
-    "Direktur Operasional Bittime Ryan Lymn menyatakan belum ada bukti serangan kuantum yang berhasil menembus sistem Bitcoin.",
-    "Transaksi harian Ethereum mencatatkan peningkatan rata-rata 54 persen pada periode Januari hingga Oktober 2026."
-   ],
-   "penting": "Perkembangan teknologi dan kebijakan moneter AS menjadi acuan risiko volatilitas investasi aset digital."
-  },
-  {
-   "title": "Antam Signature, Inovasi Baru Belanja Emas di Jakarta",
-   "publisher": "detikFinance",
-   "ts": 1797600649.0,
-   "link": "https://finance.detik.com/foto-bisnis/d-8804254/antam-signature-inovasi-baru-belanja-emas-di-jakarta",
-   "cat": "komoditas",
-   "poin": [
-    "PT Aneka Tambang Tbk menghadirkan Butik Emas Antam Signature di Gedung Antam, Jakarta.",
-    "Outlet baru ini mengusung konsep layanan terpadu yang memadukan keunggulan produk, konsultasi, dan teknologi.",
-    "Inovasi ini dirancang untuk memberikan kemudahan dan kenyamanan proses transaksi kepemilikan emas bagi masyarakat."
-   ],
-   "penting": "Strategi ekspansi layanan ritel ini dapat mempengaruhi penjualan produk logam mulia dan kinerja operasional perusahaan."
+   "penting": "Realisasi penerimaan pajak menjadi indikator kesehatan fiskal negara yang memengaruhi stabilitas makroekonomi dan sentimen investasi domestik."
   },
   {
    "title": "Deal Prabowo-Trump, Tarif Dagang RI ke AS Turun Jadi 18%",
@@ -74,11 +48,50 @@
    "link": "https://www.cnbcindonesia.com/news/20261218215537-4-795558/deal-prabowo-trump-tarif-dagang-ri-ke-as-turun-jadi-18",
    "cat": "global",
    "poin": [
-    "Negosiasi Presiden Prabowo dan Donald Trump menyepakati batas atas tarif dagang Indonesia ke Amerika Serikat menjadi 18%.",
-    "Kesepakatan ini mempertahankan fasilitas tarif 0% bagi komoditas unggulan seperti kelapa sawit, karet, kopi, dan kakao.",
-    "Ekspor Indonesia ke AS pada 2025 tetap tumbuh 16,66% menjadi US$30,95 miliar di tengah pemberlakuan tarif."
+    "Pemerintah Indonesia menyepakati penurunan batas atas tarif dagang resiprokal ke pasar Amerika Serikat menjadi sebesar 18%.",
+    "Penetapan tarif batas atas 18% ini merupakan hasil perundingan bilateral langsung Presiden Prabowo Subianto dan Donald Trump.",
+    "Komoditas unggulan seperti kelapa sawit, karet, kopi, dan kakao tetap memperoleh fasilitas pengecualian tarif sebesar 0%."
    ],
-   "penting": "Kepastian tarif ekspor ini menjaga daya saing komoditas serta profitabilitas emiten manufaktur yang berorientasi pasar Amerika Serikat."
+   "penting": "Besaran tarif ekspor ke Amerika Serikat berpengaruh langsung terhadap daya saing emiten sektor komoditas dan industri manufaktur."
+  },
+  {
+   "title": "Prospek Pasar Kripto Akhir 2026 Dibayangi Komputasi Kuantum",
+   "publisher": "Republika",
+   "ts": 1797591600.0,
+   "link": "https://ekonomi.republika.co.id/berita/tq8bmo416/prospek-pasar-kripto-akhir-2026-dibayangi-komputasi-kuantum",
+   "cat": "kripto",
+   "poin": [
+    "Pasar Bitcoin mengalami tekanan hingga diperdagangkan di kisaran 45.300 dolar AS menjelang penutupan tahun 2026.",
+    "Kekhawatiran terhadap komputasi kuantum menekan pasar kripto meskipun belum terdapat bukti serangan nyata pada sistem blockchain.",
+    "Di tengah tekanan sentimen, rata-rata transaksi harian Ethereum periode Januari hingga Oktober 2026 tercatat tumbuh 54%."
+   ],
+   "penting": "Isu keamanan kriptografi serta arah suku bunga global menjadi faktor yang memengaruhi volatilitas harga aset kripto bagi investor."
+  },
+  {
+   "title": "Kejagung Tetapkan Arif Kurniawan Jadi Tersangka Korupsi Nikel Sultra",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797597120.0,
+   "link": "https://www.cnbcindonesia.com/news/20261218191155-4-795525/kejagung-tetapkan-arif-kurniawan-jadi-tersangka-korupsi-nikel-sultra",
+   "cat": "komoditas",
+   "poin": [
+    "Kejaksaan Agung menetapkan dua individu dan satu korporasi sebagai tersangka kasus korupsi pertambangan nikel di Sulawesi Tenggara.",
+    "Tersangka perorangan mencakup Liu Edi Amas serta Arif Kurniawan yang terafiliasi dengan PT BSJ dan PT KAA.",
+    "Penyidik menyita uang tunai Rp55.824.713.000, berbagai mata uang asing, dua unit mobil, serta 37,8 kilogram emas batangan."
+   ],
+   "penting": "Langkah hukum terhadap tata kelola tambang nikel memberikan kejelasan regulasi bagi operasional industri komoditas minerba di Indonesia."
+  },
+  {
+   "title": "AS Gempur Kapal di Karibia, Korban Tewas Tembus 253 Orang",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797603600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261218181949-4-795512/as-gempur-kapal-di-karibia-korban-tewas-tembus-253-orang",
+   "cat": "global",
+   "poin": [
+    "Militer Amerika Serikat melancarkan serangan terhadap kapal terduga pengangkut narkoba di Laut Karibia hingga menewaskan tiga orang.",
+    "Serangkaian operasi militer pemerintahan Donald Trump sejak September 2025 telah menewaskan sedikitnya 253 orang.",
+    "Komando Selatan AS mengonfirmasi telah melancarkan sekitar 76 serangan mematikan terhadap kapal di Karibia dan Samudra Pasifik."
+   ],
+   "penting": "Meningkatnya eskalasi aksi militer maritim menjadi bagian dari risiko geopolitik yang dipantau oleh para pelaku pasar keuangan global."
   }
  ]
 }
