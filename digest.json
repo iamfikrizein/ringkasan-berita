@@ -1,6 +1,6 @@
 {
- "t": 1797609705.5379798,
- "model": "gemini-flash-latest",
+ "t": 1797610820.19594,
+ "model": "gemini-3.6-flash",
  "items": [
   {
    "title": "Kasus Saham DSSA! Supra Sekuritas, Sales Hingga Direksi Disanksi OJK",
@@ -9,24 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261218204710-17-795556/kasus-saham-dssa-supra-sekuritas-sales-hingga-direksi-disanksi-ojk",
    "cat": "saham",
    "poin": [
-    "OJK menjatuhkan sanksi administratif kepada PT Supra Sekuritas Indonesia serta sejumlah pihak atas pelanggaran transaksi saham DSSA periode 2024–2026.",
-    "OJK membekukan kegiatan operasional Supra Sekuritas sebagai Perantara Pedagang Efek selama dua tahun akibat kelemahan pengendalian internal perusahaan.",
-    "Izin kerja Presiden Direktur Rudy dicabut serta dilarang beraktivitas maupun menjadi nasabah di pasar modal selama sepuluh tahun."
+    "OJK menjatuhkan sanksi administratif dan tindakan tertentu kepada PT Supra Sekuritas Indonesia terkait pelanggaran transaksi saham DSSA.",
+    "Perusahaan dibekukan dari kegiatan usaha Perantara Pedagang Efek selama 2 tahun akibat kelemahan pengendalian internal.",
+    "Direktur Utama Rudy dicabut izin WPEE dan WMI serta dilarang beraktivitas di pasar modal selama 10 tahun."
    ],
-   "penting": "Penegakan sanksi ini memengaruhi operasional sekuritas serta kepatuhan tata kelola transaksi efek bagi perlindungan investor di pasar modal."
-  },
-  {
-   "title": "BEI dorong perusahaan matangkan findamental persiapan sebelum IPO",
-   "publisher": "Antara",
-   "ts": 1797603443.0,
-   "link": "https://www.antaranews.com/berita/5928086/bei-dorong-perusahaan-matangkan-findamental-persiapan-sebelum-ipo",
-   "cat": "saham",
-   "poin": [
-    "Sepanjang 2026, sebanyak delapan emiten melantai di bursa dengan total penghimpunan dana mencapai Rp2,52 triliun.",
-    "Saat ini masih terdapat tujuh calon perusahaan tercatat yang berada dalam antrean pencatatan saham di bursa efek.",
-    "Perusahaan diminta mengevaluasi lima aspek strategis agar pemanfaatan dana pasar modal dapat mendukung keberlanjutan ekspansi usaha."
-   ],
-   "penting": "Kesiapan fundamental emiten baru memengaruhi kualitas saham yang tercatat serta risiko investasi bagi pelaku pasar modal di bursa."
+   "penting": "Penegakan hukum OJK mempengaruhi kepatuhan operasional sekuritas dan keamanan transaksi investor di pasar modal."
   },
   {
    "title": "Jelang 2027, Pakar Minta Publik Lebih Cermat Baca Data Ekonomi",
@@ -35,11 +22,11 @@
    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804481/jelang-2027-pakar-minta-publik-lebih-cermat-baca-data-ekonomi",
    "cat": "makro",
    "poin": [
-    "Ekonomi Indonesia tumbuh 5,47 persen secara tahunan pada triwulan III 2026 di tengah tantangan pemerataan kualitas ketenagakerjaan.",
-    "Ekonom Permata Bank Josua Pardede mengimbau masyarakat memilah data rilis resmi, target, proyeksi, dan opini dalam membaca ekonomi.",
-    "INDEF juga menyoroti pentingnya disiplin keuangan rumah tangga guna menjaga ketahanan tabungan menghadapi ketidakpastian kondisi global 2027."
+    "Ekonomi Indonesia tumbuh 5,47% secara tahunan pada triwulan III 2026 di tengah tingginya proporsi pekerja informal.",
+    "BPS mencatat penambahan 1,9 juta pekerja periode Februari 2025 hingga Februari 2026 dominan diserap sektor informal.",
+    "Ekonom Josua Pardede mengimbau publik membedakan data resmi, target APBN 2027 sebesar 6%, proyeksi, dan opini."
    ],
-   "penting": "Pemahaman struktur tenaga kerja dan pemilahan data ekonomi membantu investor menilai daya beli serta kondisi makro secara objektif."
+   "penting": "Pemahaman kondisi makroekonomi dan kualitas tenaga kerja membantu investor menilai daya beli masyarakat serta arah pasar."
   },
   {
    "title": "Parlemen Uni Eropa Restui Kerja Sama dengan RI, 90% Produk Bebas Tarif",
@@ -48,11 +35,11 @@
    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804533/parlemen-uni-eropa-restui-kerja-sama-dengan-ri-90-produk-bebas-tarif",
    "cat": "global",
    "poin": [
-    "Parlemen Uni Eropa menyetujui perjanjian kerja sama dagang IEU-CEPA dan perlindungan investasi IEU-IPA dengan Indonesia.",
-    "Sebanyak 90,4 persen tarif produk ekspor Indonesia ke Uni Eropa akan dibebaskan dari bea masuk sejak hari pertama.",
-    "Kesepakatan yang ditargetkan berlaku mulai 1 Januari 2027 ini diharapkan menaikkan nilai perdagangan bilateral menjadi US$25,39 miliar."
+    "Parlemen Uni Eropa menyetujui perjanjian IEU-CEPA dan IEU-IPA melalui pemungutan suara pada 16 Desember 2026.",
+    "Perdagangan Indonesia dengan Uni Eropa ditargetkan naik sekitar 30% menjadi US$ 25,39 miliar pada 2027.",
+    "Menko Perekonomian Airlangga Hartarto menyatakan implementasi kesepakatan tersebut ditargetkan mulai berlaku 1 Januari 2027."
    ],
-   "penting": "Perjanjian ini menentukan ketentuan tarif dan arus perdagangan ekspor bagi sektor komoditas serta manufaktur Indonesia di pasar Eropa."
+   "penting": "Perjanjian ini memengaruhi prospek kinerja ekspor serta potensi pendapatan emiten berbasis komoditas dan manufaktur."
   },
   {
    "title": "Prospek Pasar Kripto Akhir 2026 Dibayangi Komputasi Kuantum",
@@ -61,11 +48,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tq8bmo416/prospek-pasar-kripto-akhir-2026-dibayangi-komputasi-kuantum",
    "cat": "kripto",
    "poin": [
-    "Bitcoin diperdagangkan pada level 45.300 dolar AS dengan pelemahan delapan persen dalam sepekan menjelang akhir tahun 2026.",
-    "Pergerakan pasar kripto dipengaruhi dinamika suku bunga Amerika Serikat, arus keluar ETF Bitcoin spot, dan sentimen aset berisiko.",
-    "Kekhawatiran jangka panjang muncul terkait perkembangan komputasi kuantum terhadap sistem kriptografi jaringan blockchain meski belum ada serangan terbukti."
+    "Pergerakan aset kripto dipengaruhi sentimen komputasi kuantum, suku bunga Amerika Serikat, dan arus keluar ETF Bitcoin.",
+    "Direktur Operasional Bittime Ryan Lymn menyatakan belum ada bukti serangan kuantum yang berhasil menembus sistem Bitcoin.",
+    "Transaksi harian Ethereum mencatatkan peningkatan rata-rata 54 persen pada periode Januari hingga Oktober 2026."
    ],
-   "penting": "Isu keamanan teknologi dan arah kebijakan moneter global menjadi faktor yang memengaruhi volatilitas serta likuiditas aset kripto."
+   "penting": "Perkembangan teknologi dan kebijakan moneter AS menjadi acuan risiko volatilitas investasi aset digital."
   },
   {
    "title": "Antam Signature, Inovasi Baru Belanja Emas di Jakarta",
@@ -74,11 +61,11 @@
    "link": "https://finance.detik.com/foto-bisnis/d-8804254/antam-signature-inovasi-baru-belanja-emas-di-jakarta",
    "cat": "komoditas",
    "poin": [
-    "PT Aneka Tambang Tbk menghadirkan Butik Emas Antam Signature yang berlokasi di Gedung ANTAM, Jakarta.",
-    "Butik baru ini menerapkan konsep layanan terpadu yang memadukan keunggulan produk emas fisik, fasilitas konsultasi, dan dukungan teknologi.",
-    "Direktur Utama Untung Budiharto menyatakan inisiatif ini ditujukan untuk mempermudah proses transaksi serta meningkatkan mutu pelayanan pelanggan."
+    "PT Aneka Tambang Tbk menghadirkan Butik Emas Antam Signature di Gedung Antam, Jakarta.",
+    "Outlet baru ini mengusung konsep layanan terpadu yang memadukan keunggulan produk, konsultasi, dan teknologi.",
+    "Inovasi ini dirancang untuk memberikan kemudahan dan kenyamanan proses transaksi kepemilikan emas bagi masyarakat."
    ],
-   "penting": "Pengembangan saluran penjualan fisik ini memengaruhi aksesibilitas pembelian emas serta strategi distribusi ritel logam mulia perseroan."
+   "penting": "Strategi ekspansi layanan ritel ini dapat mempengaruhi penjualan produk logam mulia dan kinerja operasional perusahaan."
   },
   {
    "title": "Deal Prabowo-Trump, Tarif Dagang RI ke AS Turun Jadi 18%",
@@ -87,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261218215537-4-795558/deal-prabowo-trump-tarif-dagang-ri-ke-as-turun-jadi-18",
    "cat": "global",
    "poin": [
-    "Pemerintah Indonesia dan Amerika Serikat menyepakati penurunan batas atas tarif dagang resiprokal menjadi 18 persen.",
-    "Kesepakatan batas atas tarif tersebut dicapai melalui negosiasi langsung antara Presiden Prabowo Subianto dan Presiden AS Donald Trump.",
-    "Protokol ini mempertahankan fasilitas tarif nol persen bagi komoditas ekspor unggulan seperti kelapa sawit, karet, kopi, dan kakao."
+    "Negosiasi Presiden Prabowo dan Donald Trump menyepakati batas atas tarif dagang Indonesia ke Amerika Serikat menjadi 18%.",
+    "Kesepakatan ini mempertahankan fasilitas tarif 0% bagi komoditas unggulan seperti kelapa sawit, karet, kopi, dan kakao.",
+    "Ekspor Indonesia ke AS pada 2025 tetap tumbuh 16,66% menjadi US$30,95 miliar di tengah pemberlakuan tarif."
    ],
-   "penting": "Perubahan batas tarif perdagangan dengan Amerika Serikat memengaruhi margin ekspor serta kinerja emiten sektor komoditas dan padat karya."
+   "penting": "Kepastian tarif ekspor ini menjaga daya saing komoditas serta profitabilitas emiten manufaktur yang berorientasi pasar Amerika Serikat."
   }
  ]
 }
