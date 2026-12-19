@@ -1,6 +1,6 @@
 {
- "t": 1797694542.692079,
- "model": "gemini-3.5-flash-lite",
+ "t": 1797694744.4451396,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Daftar 10 Saham Top Gainers Sepekan, Ada FILM hingga IMPC",
@@ -9,11 +9,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8357186/daftar-10-saham-top-gainers-sepekan-ada-film-hingga-impc",
    "cat": "saham",
    "poin": [
-    "IHSG periode 14-18 Desember 2026 melemah 0,06% ke posisi 5.191,49.",
-    "Saham FILM mencatat kenaikan tertinggi sebesar 64% menjadi Rp 328 per saham.",
-    "Penurunan IHSG dipicu oleh koreksi menyeluruh di seluruh sektor saham bursa."
+    "IHSG sepekan melemah tipis 0,06% ke level 5.191,49 di tengah penurunan seluruh sektor saham.",
+    "Investor asing mencatatkan aksi jual bersih sebesar Rp 1,35 triliun, sementara kapitalisasi pasar menyusut menjadi Rp 8.643 triliun.",
+    "Rata-rata nilai transaksi harian bursa tercatat meningkat 15,49% hingga mencapai Rp 8,46 triliun."
    ],
-   "penting": "Pergerakan top gainers di tengah pelemahan IHSG menunjukkan adanya saham tertentu yang tetap diminati pelaku pasar."
+   "penting": "Data pergerakan indeks dan saham mingguan memberi gambaran likuiditas serta arah rotasi modal di bursa saham domestik."
   },
   {
    "title": "Bursa RI Sepi Transaksi-IPO di 2026, Begini Gambaran Pasar Modal 2027",
@@ -22,11 +22,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261219131028-17-795620/bursa-ri-sepi-transaksi-ipo-di-2026-begini-gambaran-pasar-modal-2027",
    "cat": "saham",
    "poin": [
-    "Aktivitas pasar modal Indonesia menghadapi penurunan tajam sepanjang tahun 2026.",
-    "Jumlah IPO turun menjadi 9 emiten sementara 20 emiten mengalami delisting.",
-    "Rata-rata nilai transaksi harian Desember merosot hingga Rp7,67 triliun."
+    "Aktivitas IPO BEI 2026 turun drastis dengan hanya sembilan emiten baru, berbanding terbalik dengan 20 emiten yang delisting.",
+    "OJK menunda, membatalkan, hingga menolak 32 pendaftaran emisi senilai Rp40,75 triliun karena pengetatan seleksi dan dinamika pasar.",
+    "Rata-rata nilai transaksi harian Desember merosot tajam menjadi Rp7,67 triliun seiring koreksi IHSG lebih dari 40%."
    ],
-   "penting": "Penurunan likuiditas dan aktivitas transaksi berdampak langsung pada kinerja industri sekuritas dan emiten di bursa."
+   "penting": "Informasi ini mencerminkan kondisi likuiditas pasar modal, risiko delisting, serta selektivitas regulator terhadap calon emiten baru."
   },
   {
    "title": "Mencekam! Ekonomi Kuba Ambruk 12% Dihajar AS, Turis dan Tambang Kolaps",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261219203400-4-795669/mencekam-ekonomi-kuba-ambruk-12-dihajar-as-turis-tambang-kolaps",
    "cat": "makro",
    "poin": [
-    "PDB Kuba tahun 2026 diproyeksikan menyusut tajam hingga 12% akibat tekanan AS.",
-    "Inflasi tahunan Kuba diperkirakan menembus lebih dari 34% di tengah krisis.",
-    "Sektor pariwisata, pertambangan nikel, kobalt, dan produksi gula mengalami kolaps."
+    "Ekonomi Kuba diproyeksikan menyusut tajam hingga 12% pada 2026 dengan tingkat inflasi tahunan menembus lebih dari 34%.",
+    "Penurunan drastis dipicu eskalasi sanksi serta pemutusan pasokan minyak dari Venezuela oleh pemerintah Amerika Serikat.",
+    "Sektor pariwisata lumpuh dengan 73% hotel tutup setelah ditinggalkan tujuh jaringan hotel internasional."
    ],
-   "penting": "Sanksi geopolitik dapat melumpuhkan sektor-sektor utama dan mengganggu stabilitas ekonomi suatu negara secara signifikan."
+   "penting": "Krisis ekonomi dan gangguan komoditas tambang ini menjadi acuan untuk memantau dinamika pasokan nikel serta kobalt global."
   },
   {
    "title": "Mengerikan! AS Jual Senjata Rp111 T ke Israel dan Tak Izin Kongres",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261219203226-4-795668/mengerikan-as-jual-senjata-rp111-t-ke-israel-dan-tak-izin-kongres",
    "cat": "global",
    "poin": [
-    "Gedung Putih menyetujui penjualan senjata senilai US$ 6 miliar kepada Israel.",
-    "Persetujuan tersebut dilakukan tanpa melalui jalur persetujuan Kongres AS.",
-    "Senator Jeanne Shaheen mengecam kebijakan pengiriman bom ofensif tersebut."
+    "Gedung Putih menyetujui penjualan senjata senilai US$ 6 miliar atau Rp 111 triliun kepada Israel tanpa persetujuan Kongres.",
+    "Pemerintahan Donald Trump memakai wewenangnya meloloskan 13 transaksi senjata ke empat negara dengan nilai total US$ 7,75 miliar.",
+    "Senator Partai Demokrat Jeanne Shaheen mengecam langkah tersebut karena dinilai mengabaikan pengawasan Kongres dan memicu eskalasi."
    ],
-   "penting": "Kebijakan fiskal militer tanpa persetujuan legislatif memicu perdebatan politik domestik di AS terkait konflik global."
+   "penting": "Kebijakan geopolitik dan pasokan militer AS di Timur Tengah berpotensi memengaruhi sentimen risiko pasar serta volatilitas harga minyak."
   },
   {
    "title": "Ancaman Siber Meningkat, Industri Kripto Diminta Perkuat Sistem Keamanan",
@@ -61,11 +61,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tqa6w2370/ancaman-siber-meningkat-industri-kripto-diminta-perkuat-sistem-keamanan",
    "cat": "kripto",
    "poin": [
-    "Nilai aset kripto yang dicuri mencapai 8,84 miliar dolar AS pada Januari-November 2026.",
-    "Pencurian tersebut terjadi dalam 344 insiden serangan siber di seluruh platform.",
-    "INDODAX mencatat peningkatan ancaman keamanan digital sebagai cyber pandemic."
+    "Nilai aset kripto yang dicuri mencapai 8,84 miliar dolar AS sepanjang Januari hingga November 2026.",
+    "Kerugian siber tersebut melonjak sekitar 225 persen dibandingkan tahun 2025 dari total 344 insiden peretasan.",
+    "Satu insiden platform global pada Oktober 2026 menyumbang kehilangan terbesar senilai 6,3 miliar dolar AS."
    ],
-   "penting": "Peningkatan insiden siber menuntut penguatan sistem keamanan fundamental dalam pengelolaan aset keuangan digital."
+   "penting": "Tingginya angka kejahatan siber mempertegas risiko keamanan infrastruktur digital yang perlu diantisipasi investor aset kripto dan sektor finansial."
   },
   {
    "title": "Potret Negara Kaya Minyak Dihantam Krisis Energi: Sekolah-Kantor Tutup",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261219204738-7-795672/potret-negara-kaya-minyak-dihantam-krisis-energi-sekolah-kantor-tutup",
    "cat": "komoditas",
    "poin": [
-    "Pemerintah Iran menutup institusi publik dan sekolah akibat krisis pasokan gas.",
-    "Kebijakan ini bertujuan menekan konsumsi energi hingga 20% dan mencegah influenza.",
-    "Krisis pasokan dipicu kerusakan empat fasilitas pengolahan gas selama perang."
+    "Pemerintah Iran menutup sekolah serta institusi publik di berbagai wilayah guna memangkas konsumsi energi hingga 20%.",
+    "Penutupan fasilitas berlangsung hingga 21 Desember 2026 akibat krisis pasokan gas domestik yang semakin memburuk.",
+    "Perusahaan Gas Nasional Iran menyebut krisis dipicu oleh kerusakan empat fasilitas pengolahan akibat perang dan sanksi Amerika Serikat."
    ],
-   "penting": "Kerusakan infrastruktur akibat konflik geopolitik berisiko mengganggu pasokan energi domestik dan aktivitas publik."
+   "penting": "Krisis energi di negara produsen minyak utama dapat memengaruhi stabilitas produksi dan dinamika harga komoditas energi global."
   },
   {
    "title": "Ekonom: Swasta Harus Jadi Penggerak Pertumbuhan Ekonomi RI 2027",
@@ -87,11 +87,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261219200731-532-1440951/ekonom-swasta-harus-jadi-penggerak-pertumbuhan-ekonomi-ri-2027",
    "cat": "makro",
    "poin": [
-    "Pertumbuhan ekonomi Indonesia pada 2027 diperkirakan berpotensi mengalami stagnasi.",
-    "Normalisasi belanja pemerintah menjadi penyebab utama perlambatan ekonomi tersebut.",
-    "Sektor swasta dituntut menjadi penggerak utama untuk mencapai target pertumbuhan 6%."
+    "Target pertumbuhan 6 persen hanya dapat dicapai apabila sektor swasta diberdayakan menjadi motor utama penggerak perekonomian.",
+    "Dewan Ekonomi Nasional menyebut ruang fiskal kian terbatas akibat subsidi BBM, ditambah tekanan nilai tukar dan suku bunga AS.",
+    "Pengamat ekonomi mengingatkan indikator makro harus diimbangi perbaikan daya beli masyarakat serta penanganan masalah pengangguran."
    ],
-   "penting": "Perubahan sumber pertumbuhan dari belanja pemerintah ke investasi swasta menentukan arah stabilitas ekonomi makro."
+   "penting": "Proyeksi makroekonomi dan arah kebijakan fiskal-moneter menjadi pertimbangan investor dalam membaca prospek konsumsi serta investasi domestik."
   }
  ]
 }
