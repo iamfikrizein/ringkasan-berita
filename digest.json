@@ -1,97 +1,84 @@
 {
- "t": 1797694744.4451396,
+ "t": 1797780460.5478182,
  "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "Daftar 10 Saham Top Gainers Sepekan, Ada FILM hingga IMPC",
+   "title": "BEI Beri Sanksi Peringatan Tertulis ke Ajaib Sekuritas Asia",
    "publisher": "Liputan6",
-   "ts": 1797688768.0,
-   "link": "https://www.liputan6.com/bisnis/read/8357186/daftar-10-saham-top-gainers-sepekan-ada-film-hingga-impc",
+   "ts": 1797763435.0,
+   "link": "https://www.liputan6.com/bisnis/read/8357417/bei-beri-sanksi-peringatan-tertulis-ke-ajaib-sekuritas-asia",
    "cat": "saham",
    "poin": [
-    "IHSG sepekan melemah tipis 0,06% ke level 5.191,49 di tengah penurunan seluruh sektor saham.",
-    "Investor asing mencatatkan aksi jual bersih sebesar Rp 1,35 triliun, sementara kapitalisasi pasar menyusut menjadi Rp 8.643 triliun.",
-    "Rata-rata nilai transaksi harian bursa tercatat meningkat 15,49% hingga mencapai Rp 8,46 triliun."
+    "Bursa Efek Indonesia menjatuhkan sanksi peringatan tertulis kepada PT Ajaib Sekuritas Asia.",
+    "Sanksi diberikan akibat temuan ketidakpatuhan pengendalian internal terkait pelaksanaan transaksi efek nasabah.",
+    "Manajemen Ajaib menyatakan menghormati evaluasi BEI serta berkomitmen memperkuat tata kelola internal."
    ],
-   "penting": "Data pergerakan indeks dan saham mingguan memberi gambaran likuiditas serta arah rotasi modal di bursa saham domestik."
+   "penting": "Tindakan pengawasan bursa terhadap sekuritas memengaruhi tata kelola transaksi dan kepatuhan perantara pedagang efek bagi nasabah."
   },
   {
-   "title": "Bursa RI Sepi Transaksi-IPO di 2026, Begini Gambaran Pasar Modal 2027",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797664800.0,
-   "link": "https://www.cnbcindonesia.com/market/20261219131028-17-795620/bursa-ri-sepi-transaksi-ipo-di-2026-begini-gambaran-pasar-modal-2027",
+   "title": "IHSG dan Kapitalisasi Pasar BEI Turun Sepekan Terakhir, Nilai Transaksi Harian Naik",
+   "publisher": "Republika",
+   "ts": 1797760800.0,
+   "link": "https://ekonomi.republika.co.id/berita/tqc3ss416/ihsg-dan-kapitalisasi-pasar-bei-turun-sepekan-terakhir-nilai-transaksi-harian-naik",
    "cat": "saham",
    "poin": [
-    "Aktivitas IPO BEI 2026 turun drastis dengan hanya sembilan emiten baru, berbanding terbalik dengan 20 emiten yang delisting.",
-    "OJK menunda, membatalkan, hingga menolak 32 pendaftaran emisi senilai Rp40,75 triliun karena pengetatan seleksi dan dinamika pasar.",
-    "Rata-rata nilai transaksi harian Desember merosot tajam menjadi Rp7,67 triliun seiring koreksi IHSG lebih dari 40%."
+    "IHSG sepekan turun 0,06 persen ke 5.191,499 dan kapitalisasi pasar turun ke Rp8.643 triliun.",
+    "Investor asing mencatatkan nilai jual bersih harian Rp315,17 miliar dan kumulatif Rp105,966 triliun.",
+    "Pada pekan tersebut, PT Andalan Artha Primanusa Tbk resmi tercatat di Papan Pengembangan BEI."
    ],
-   "penting": "Informasi ini mencerminkan kondisi likuiditas pasar modal, risiko delisting, serta selektivitas regulator terhadap calon emiten baru."
+   "penting": "Data pergerakan indeks, likuiditas transaksi, dan aksi jual asing memberikan gambaran arus modal di pasar saham domestik."
   },
   {
-   "title": "Mencekam! Ekonomi Kuba Ambruk 12% Dihajar AS, Turis dan Tambang Kolaps",
+   "title": "Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027",
    "publisher": "CNBC Indonesia",
-   "ts": 1797690600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261219203400-4-795669/mencekam-ekonomi-kuba-ambruk-12-dihajar-as-turis-tambang-kolaps",
+   "ts": 1797759012.0,
+   "link": "https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027",
    "cat": "makro",
    "poin": [
-    "Ekonomi Kuba diproyeksikan menyusut tajam hingga 12% pada 2026 dengan tingkat inflasi tahunan menembus lebih dari 34%.",
-    "Penurunan drastis dipicu eskalasi sanksi serta pemutusan pasokan minyak dari Venezuela oleh pemerintah Amerika Serikat.",
-    "Sektor pariwisata lumpuh dengan 73% hotel tutup setelah ditinggalkan tujuh jaringan hotel internasional."
+    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus jelang Natal 2026 dan Tahun Baru 2027.",
+    "Jam operasional sistem BI-RTGS, BI-SSSS, dan BI-ETP diperpanjang 1 hingga 6 jam pada tanggal tertentu.",
+    "Layanan pembayaran BI tidak beroperasi pada 24-25 Desember 2026 serta 1 Januari 2027."
    ],
-   "penting": "Krisis ekonomi dan gangguan komoditas tambang ini menjadi acuan untuk memantau dinamika pasokan nikel serta kobalt global."
+   "penting": "Penyesuaian jadwal sistem pembayaran dan kas bank sentral memengaruhi waktu penyelesaian transaksi perbankan akhir tahun investor."
   },
   {
-   "title": "Mengerikan! AS Jual Senjata Rp111 T ke Israel dan Tak Izin Kongres",
+   "title": "11 Tahun Hilang, Penyakit Mematikan Ini Kembali Muncul di China",
    "publisher": "CNBC Indonesia",
-   "ts": 1797692400.0,
-   "link": "https://www.cnbcindonesia.com/news/20261219203226-4-795668/mengerikan-as-jual-senjata-rp111-t-ke-israel-dan-tak-izin-kongres",
+   "ts": 1797769801.0,
+   "link": "https://www.cnbcindonesia.com/news/20261220162200-4-795762/11-tahun-hilang-penyakit-mematikan-ini-kembali-muncul-di-china",
    "cat": "global",
    "poin": [
-    "Gedung Putih menyetujui penjualan senjata senilai US$ 6 miliar atau Rp 111 triliun kepada Israel tanpa persetujuan Kongres.",
-    "Pemerintahan Donald Trump memakai wewenangnya meloloskan 13 transaksi senjata ke empat negara dengan nilai total US$ 7,75 miliar.",
-    "Senator Partai Demokrat Jeanne Shaheen mengecam langkah tersebut karena dinilai mengabaikan pengawasan Kongres dan memicu eskalasi."
+    "China mengonfirmasi tiga kasus Middle East Respiratory Syndrome di Urumqi, wilayah barat laut Xinjiang.",
+    "Satu pasien perempuan berusia 79 tahun meninggal dunia akibat komplikasi penyakit penyerta.",
+    "Temuan penularan ini menjadi laporan kasus MERS pertama di China sejak tahun 2015."
    ],
-   "penting": "Kebijakan geopolitik dan pasokan militer AS di Timur Tengah berpotensi memengaruhi sentimen risiko pasar serta volatilitas harga minyak."
+   "penting": "Kemunculan kembali kasus penyakit menular menjadi informasi pemantauan risiko kesehatan publik global bagi pelaku pasar."
   },
   {
-   "title": "Ancaman Siber Meningkat, Industri Kripto Diminta Perkuat Sistem Keamanan",
-   "publisher": "Republika",
-   "ts": 1797664610.0,
-   "link": "https://ekonomi.republika.co.id/berita/tqa6w2370/ancaman-siber-meningkat-industri-kripto-diminta-perkuat-sistem-keamanan",
-   "cat": "kripto",
-   "poin": [
-    "Nilai aset kripto yang dicuri mencapai 8,84 miliar dolar AS sepanjang Januari hingga November 2026.",
-    "Kerugian siber tersebut melonjak sekitar 225 persen dibandingkan tahun 2025 dari total 344 insiden peretasan.",
-    "Satu insiden platform global pada Oktober 2026 menyumbang kehilangan terbesar senilai 6,3 miliar dolar AS."
-   ],
-   "penting": "Tingginya angka kejahatan siber mempertegas risiko keamanan infrastruktur digital yang perlu diantisipasi investor aset kripto dan sektor finansial."
-  },
-  {
-   "title": "Potret Negara Kaya Minyak Dihantam Krisis Energi: Sekolah-Kantor Tutup",
+   "title": "Dalang Investasi Emas Bodong Rp24 M Ditangkap usai Kabur 10 Tahun",
    "publisher": "CNBC Indonesia",
-   "ts": 1797693000.0,
-   "link": "https://www.cnbcindonesia.com/news/20261219204738-7-795672/potret-negara-kaya-minyak-dihantam-krisis-energi-sekolah-kantor-tutup",
+   "ts": 1797764415.0,
+   "link": "https://www.cnbcindonesia.com/market/20261220144715-17-795753/dalang-investasi-emas-bodong-rp24-m-ditangkap-usai-kabur-10-tahun",
    "cat": "komoditas",
    "poin": [
-    "Pemerintah Iran menutup sekolah serta institusi publik di berbagai wilayah guna memangkas konsumsi energi hingga 20%.",
-    "Penutupan fasilitas berlangsung hingga 21 Desember 2026 akibat krisis pasokan gas domestik yang semakin memburuk.",
-    "Perusahaan Gas Nasional Iran menyebut krisis dipicu oleh kerusakan empat fasilitas pengolahan akibat perang dan sanksi Amerika Serikat."
+    "Pelaku penipuan investasi emas bernama Lee Song Teck dinyatakan bersalah atas enam dakwaan cheating.",
+    "Total dana korban yang berhasil dihimpun oleh pelaku mencapai lebih dari US$1,5 juta.",
+    "Pelaku mengoperasikan skema beli kembali emas melalui perusahaannya tanpa ketersediaan persediaan yang memadai."
    ],
-   "penting": "Krisis energi di negara produsen minyak utama dapat memengaruhi stabilitas produksi dan dinamika harga komoditas energi global."
+   "penting": "Kasus penipuan investasi dengan jaminan aset fiktif menegaskan risiko tata kelola dan legalitas dalam penempatan dana."
   },
   {
-   "title": "Ekonom: Swasta Harus Jadi Penggerak Pertumbuhan Ekonomi RI 2027",
-   "publisher": "CNN Indonesia",
-   "ts": 1797687333.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261219200731-532-1440951/ekonom-swasta-harus-jadi-penggerak-pertumbuhan-ekonomi-ri-2027",
-   "cat": "makro",
+   "title": "China Borong Tembaga dari Rusia",
+   "publisher": "Liputan6",
+   "ts": 1797778927.0,
+   "link": "https://www.liputan6.com/bisnis/read/8357519/china-borong-tembaga-dari-rusia",
+   "cat": "global",
    "poin": [
-    "Target pertumbuhan 6 persen hanya dapat dicapai apabila sektor swasta diberdayakan menjadi motor utama penggerak perekonomian.",
-    "Dewan Ekonomi Nasional menyebut ruang fiskal kian terbatas akibat subsidi BBM, ditambah tekanan nilai tukar dan suku bunga AS.",
-    "Pengamat ekonomi mengingatkan indikator makro harus diimbangi perbaikan daya beli masyarakat serta penanganan masalah pengangguran."
+    "Impor konsentrat tembaga China dari Rusia meningkat 75,6 persen sepanjang tahun 2026.",
+    "Volume pembelian dari Rusia mencapai 1,4 juta metrik ton hingga November karena harga kompetitif.",
+    "Total impor tembaga global China justru turun 4,4 persen menjadi 26,39 juta ton."
    ],
-   "penting": "Proyeksi makroekonomi dan arah kebijakan fiskal-moneter menjadi pertimbangan investor dalam membaca prospek konsumsi serta investasi domestik."
+   "penting": "Dinamika pasokan dan biaya pemrosesan komoditas industri memengaruhi peta perdagangan logam global serta sektor terkait."
   }
  ]
 }
