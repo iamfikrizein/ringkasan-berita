@@ -1,6 +1,6 @@
 {
- "t": 1797780460.5478182,
- "model": "gemini-flash-latest",
+ "t": 1797781442.4323273,
+ "model": "gemini-3.7-flash",
  "items": [
   {
    "title": "BEI Beri Sanksi Peringatan Tertulis ke Ajaib Sekuritas Asia",
@@ -9,11 +9,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8357417/bei-beri-sanksi-peringatan-tertulis-ke-ajaib-sekuritas-asia",
    "cat": "saham",
    "poin": [
-    "Bursa Efek Indonesia menjatuhkan sanksi peringatan tertulis kepada PT Ajaib Sekuritas Asia.",
-    "Sanksi diberikan akibat temuan ketidakpatuhan pengendalian internal terkait pelaksanaan transaksi efek nasabah.",
-    "Manajemen Ajaib menyatakan menghormati evaluasi BEI serta berkomitmen memperkuat tata kelola internal."
+    "Manajemen Ajaib menyatakan komitmen memperkuat tata kelola internal, sementara seluruh layanan operasional dan transaksi nasabah tetap berjalan normal.",
+    "BEI mencatat rata-rata nilai transaksi harian saham sepekan sebelumnya menyusut 38,01 persen menjadi Rp7,33 triliun.",
+    "Direktur BEI Irvan Susandy menjelaskan penurunan likuiditas pasar dipengaruhi ketidakpastian politik global, kenaikan suku bunga, dan libur akhir tahun."
    ],
-   "penting": "Tindakan pengawasan bursa terhadap sekuritas memengaruhi tata kelola transaksi dan kepatuhan perantara pedagang efek bagi nasabah."
+   "penting": "Tingkat kepatuhan sekuritas dan kondisi likuiditas pasar modal menjadi pertimbangan penting bagi kelancaran aktivitas transaksi investor ritel."
   },
   {
    "title": "IHSG dan Kapitalisasi Pasar BEI Turun Sepekan Terakhir, Nilai Transaksi Harian Naik",
@@ -22,11 +22,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tqc3ss416/ihsg-dan-kapitalisasi-pasar-bei-turun-sepekan-terakhir-nilai-transaksi-harian-naik",
    "cat": "saham",
    "poin": [
-    "IHSG sepekan turun 0,06 persen ke 5.191,499 dan kapitalisasi pasar turun ke Rp8.643 triliun.",
-    "Investor asing mencatatkan nilai jual bersih harian Rp315,17 miliar dan kumulatif Rp105,966 triliun.",
-    "Pada pekan tersebut, PT Andalan Artha Primanusa Tbk resmi tercatat di Papan Pengembangan BEI."
+    "IHSG melemah tipis 0,06 persen ke level 5.191,499 dan kapitalisasi pasar bursa turun menjadi Rp8.643 triliun sepekan lalu.",
+    "Rata-rata nilai transaksi harian saham pada 14-18 Desember 2026 justru meningkat 15,49 persen menjadi Rp8,462 triliun.",
+    "Investor asing mencatatkan aksi jual bersih senilai Rp315,17 miliar pada akhir pekan, memperbesar total pelepasan saham tahunan."
    ],
-   "penting": "Data pergerakan indeks, likuiditas transaksi, dan aksi jual asing memberikan gambaran arus modal di pasar saham domestik."
+   "penting": "Dinamika pergerakan indeks, nilai transaksi harian, dan arus keluar modal asing menggambarkan tren likuiditas pasar saham domestik terkini."
   },
   {
    "title": "Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memberlakukan penyesuaian jadwal operasional khusus jelang Natal 2026 dan Tahun Baru 2027.",
-    "Jam operasional sistem BI-RTGS, BI-SSSS, dan BI-ETP diperpanjang 1 hingga 6 jam pada tanggal tertentu.",
-    "Layanan pembayaran BI tidak beroperasi pada 24-25 Desember 2026 serta 1 Januari 2027."
+    "Bank Indonesia menetapkan penyesuaian jadwal kegiatan operasional sistem pembayaran dan layanan kas menjelang libur akhir tahun 2026.",
+    "Layanan BI-RTGS, BI-SSSS, BI-ETP, serta SKNBI diperpanjang jam operasionalnya antara satu hingga enam jam pada tanggal tertentu.",
+    "Seluruh kegiatan layanan kas perbankan ditiadakan mulai 29 hingga 31 Desember 2026 demi kelancaran tutup tahun anggaran."
    ],
-   "penting": "Penyesuaian jadwal sistem pembayaran dan kas bank sentral memengaruhi waktu penyelesaian transaksi perbankan akhir tahun investor."
+   "penting": "Perubahan jam operasional transfer dan kliring bank sentral berdampak langsung pada jadwal penyelesaian transaksi serta penarikan dana investor."
   },
   {
    "title": "11 Tahun Hilang, Penyakit Mematikan Ini Kembali Muncul di China",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261220162200-4-795762/11-tahun-hilang-penyakit-mematikan-ini-kembali-muncul-di-china",
    "cat": "global",
    "poin": [
-    "China mengonfirmasi tiga kasus Middle East Respiratory Syndrome di Urumqi, wilayah barat laut Xinjiang.",
-    "Satu pasien perempuan berusia 79 tahun meninggal dunia akibat komplikasi penyakit penyerta.",
-    "Temuan penularan ini menjadi laporan kasus MERS pertama di China sejak tahun 2015."
+    "Tiongkok mengonfirmasi tiga kasus infeksi Middle East Respiratory Syndrome di wilayah Xinjiang setelah sempat nihil sejak 2015.",
+    "Seorang pasien perempuan berusia 79 tahun dengan riwayat penyakit penyerta dilaporkan meninggal dunia akibat mengalami komplikasi serius.",
+    "Pihak berwenang menyatakan belum mengetahui sumber pasti penularan virus, apakah berasal dari kasus impor atau transmisi lokal."
    ],
-   "penting": "Kemunculan kembali kasus penyakit menular menjadi informasi pemantauan risiko kesehatan publik global bagi pelaku pasar."
+   "penting": "Potensi penyebaran penyakit menular dapat menjadi sentimen pengurang selera risiko pasar finansial dan mengganggu stabilitas rantai pasok global."
   },
   {
    "title": "Dalang Investasi Emas Bodong Rp24 M Ditangkap usai Kabur 10 Tahun",
@@ -61,24 +61,24 @@
    "link": "https://www.cnbcindonesia.com/market/20261220144715-17-795753/dalang-investasi-emas-bodong-rp24-m-ditangkap-usai-kabur-10-tahun",
    "cat": "komoditas",
    "poin": [
-    "Pelaku penipuan investasi emas bernama Lee Song Teck dinyatakan bersalah atas enam dakwaan cheating.",
-    "Total dana korban yang berhasil dihimpun oleh pelaku mencapai lebih dari US$1,5 juta.",
-    "Pelaku mengoperasikan skema beli kembali emas melalui perusahaannya tanpa ketersediaan persediaan yang memadai."
+    "Pengadilan Singapura menyatakan Lee Song Teck bersalah atas penipuan investasi emas senilai lebih dari 1,5 juta dolar AS.",
+    "Pelaku mengoperasikan skema beli kembali emas melalui The Gold Guarantee sejak 2012 sebelum kabur ke luar negeri sepuluh tahun.",
+    "Lee tetap menjual produk investasi bergaransi emas kepada nasabah meski mengetahui perusahaannya kekurangan persediaan fisik yang memadai."
    ],
-   "penting": "Kasus penipuan investasi dengan jaminan aset fiktif menegaskan risiko tata kelola dan legalitas dalam penempatan dana."
+   "penting": "Kasus penipuan ini mengingatkan investor agar selalu memeriksa keabsahan jaminan aset dan mewaspadai tawaran imbal hasil tetap tidak realistis."
   },
   {
-   "title": "China Borong Tembaga dari Rusia",
-   "publisher": "Liputan6",
-   "ts": 1797778927.0,
-   "link": "https://www.liputan6.com/bisnis/read/8357519/china-borong-tembaga-dari-rusia",
-   "cat": "global",
+   "title": "Mencekam, Keluarga Penambang Cemas Menanti Kabar Usai Ledakan di India",
+   "publisher": "detikFinance",
+   "ts": 1797780614.0,
+   "link": "https://finance.detik.com/foto-bisnis/d-8806246/mencekam-keluarga-penambang-cemas-menanti-kabar-usai-ledakan-di-india",
+   "cat": "komoditas",
    "poin": [
-    "Impor konsentrat tembaga China dari Rusia meningkat 75,6 persen sepanjang tahun 2026.",
-    "Volume pembelian dari Rusia mencapai 1,4 juta metrik ton hingga November karena harga kompetitif.",
-    "Total impor tembaga global China justru turun 4,4 persen menjadi 26,39 juta ton."
+    "Ledakan terjadi di Tambang Batu Bara Chinakuri No. 3 dekat Asansol, kawasan Benggala Barat, India, pada Sabtu (19/12/2026).",
+    "Tim penyelamat bersama personel National Disaster Response Force dikerahkan ke lokasi untuk mengevakuasi pekerja yang terjebak di dalam tambang.",
+    "Petugas penyelamat menggunakan perlengkapan khusus hingga peralatan selam untuk menjangkau area reruntuhan tambang yang terdampak ledakan."
    ],
-   "penting": "Dinamika pasokan dan biaya pemrosesan komoditas industri memengaruhi peta perdagangan logam global serta sektor terkait."
+   "penting": "Insiden kecelakaan tambang menjadi sorotan pasar komoditas energi karena berpotensi mengganggu pasokan batu bara serta pengetatan regulasi keselamatan kerja."
   }
  ]
 }
