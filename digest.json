@@ -1,7 +1,20 @@
 {
- "t": 1797882770.7533705,
+ "t": 1797883137.2503812,
  "model": "gemini-3.5-flash-lite",
  "items": [
+  {
+   "title": "Saham Perusahaan Semen Milik HKI Bakal Diakuisisi",
+   "publisher": "detikFinance",
+   "ts": 1797870008.0,
+   "link": "https://finance.detik.com/energi/d-8808360/saham-perusahaan-semen-milik-hki-bakal-diakuisisi",
+   "cat": "saham",
+   "poin": [
+    "PT Catur Inti Energi dan PT Hutama Karya Infrastruktur menandatangani perjanjian jual beli saham bersyarat di Jakarta pada Senin, 21 Desember 2026.",
+    "CIE berencana mengakuisisi saham PT Semen Indogreen Sentosa milik HKI untuk memperluas portofolio bisnis beton siap pakai dan pracetak.",
+    "Langkah korporasi ini bertujuan memperkuat fokus bisnis inti BUMN serta meningkatkan peran swasta nasional dalam pembangunan infrastruktur."
+   ],
+   "penting": "Aksi korporasi ini mengubah struktur kepemilikan dan portofolio aset perusahaan terkait dalam sektor material konstruksi dan infrastruktur."
+  },
   {
    "title": "IHSG Menguat 5.191 Sore Ini, 151 Saham Hijau",
    "publisher": "CNN Indonesia",
@@ -10,23 +23,10 @@
    "cat": "saham",
    "poin": [
     "Indeks Harga Saham Gabungan ditutup di level 5.191 pada perdagangan Senin sore.",
-    "Nilai transaksi mencapai Rp5,7 triliun dengan volume 12,8 miliar saham dan 764.093 frekuensi.",
-    "Sebanyak 151 saham menguat, 197 terkoreksi, dan 110 stagnan dengan enam sektor menguat."
+    "IHSG menguat tipis 0,33 poin atau 0,01 persen dibandingkan perdagangan sebelumnya.",
+    "Nilai transaksi investor tercatat sebesar Rp5,7 triliun dengan volume 12,8 miliar saham dan frekuensi 764.093 kali."
    ],
-   "penting": "Pergerakan indeks saham domestik dan global menjadi data acuan bagi investor dalam memantau tren pasar modal harian."
-  },
-  {
-   "title": "Asuransi Rama segera IPO bidik Rp175,5 miliar untuk ekspansi bisnis",
-   "publisher": "Antara",
-   "ts": 1797845175.0,
-   "link": "https://www.antaranews.com/berita/5930927/asuransi-rama-segera-ipo-bidik-rp1755-miliar-untuk-ekspansi-bisnis",
-   "cat": "saham",
-   "poin": [
-    "PT Asuransi Rama Satria Wibawa Tbk berencana melakukan penawaran umum perdana saham untuk meraih Rp175,50 miliar.",
-    "Perusahaan menawarkan 750 juta lembar saham dengan kisaran harga Rp187 hingga Rp234 per saham.",
-    "Dana hasil IPO dialokasikan untuk modal kerja, penambahan Dana Jaminan Perseroan, serta pengembangan sistem teknologi informasi."
-   ],
-   "penting": "Aksi penawaran umum perdana saham menambah alternatif pilihan instrumen investasi bagi pelaku pasar di Bursa Efek Indonesia."
+   "penting": "Pergerakan IHSG dan data volume transaksi mencerminkan tingkat likuiditas serta arah pergerakan pasar saham secara harian."
   },
   {
    "title": "Setoran Pajak Digital Tembus Rp61,8 T Jelang Akhir 2026, Naik 2,9%",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261221165238-4-796078/setoran-pajak-digital-tembus-rp618-t-jelang-akhir-2026-naik-29",
    "cat": "makro",
    "poin": [
-    "Angka tersebut naik 2,9% dibandingkan realisasi per 31 Oktober 2026 sebesar Rp60,1 triliun.",
-    "Penerimaan berasal dari PMSE, aset kripto, fintech, serta Sistem Informasi Pengadaan Pemerintah.",
-    "Direktur Jenderal Pajak Bimo Wijayanto menyatakan capaian ini menunjukkan peran ekonomi digital terhadap penerimaan negara."
+    "Angka tersebut mencatatkan kenaikan 2,9% dari realisasi per 31 Oktober 2026 yang sebesar Rp60,1 triliun.",
+    "Penerimaan berasal dari setoran PMSE, aset kripto, fintech, serta Sistem Informasi Pengadaan Pemerintah.",
+    "PPN PMSE menjadi kontributor terbesar dengan nilai setoran mencapai Rp47,46 triliun hingga periode tersebut."
    ],
-   "penting": "Data penerimaan pajak digital mencerminkan tingkat kepatuhan dan aktivitas transaksi pada sektor ekonomi berbasis elektronik."
+   "penting": "Perkembangan realisasi penerimaan pajak digital memberikan gambaran mengenai kontribusi sektor ekonomi modern terhadap Anggaran Pendapatan dan Belanja Negara."
   },
   {
    "title": "Perang Baru China-AS-Inggris, Kali Ini Berebut \"Nuklir Mini\"",
@@ -48,24 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261221170059-4-796092/perang-baru-china-as-inggris-kali-ini-berebut-nuklir-mini",
    "cat": "global",
    "poin": [
-    "Pemerintah berbagai negara meningkatkan pengembangan reaktor modular kecil untuk memenuhi lonjakan kebutuhan listrik pusat data.",
-    "Badan Energi Internasional mencatat 76 reaktor nuklir sedang dibangun di seluruh dunia dengan kapasitas hampir 80 gigawatt.",
-    "Pemerintah Inggris mengalokasikan dana publik 2,5 miliar poundsterling untuk proyek SMR di Wylfa oleh Rolls-Royce SMR."
+    "Badan Energi Internasional mencatat ada 76 reaktor nuklir sedang dibangun di seluruh dunia dengan kapasitas hampir 80 gigawatt.",
+    "Proyek PLTN skala besar kerap menghadapi kendala keterlambatan pembangunan serta pembengkakan biaya.",
+    "Reaktor modular kecil diminati karena memiliki ukuran lebih kecil dan dapat dirakit di pabrik untuk memangkas biaya investasi."
    ],
-   "penting": "Perkembangan teknologi reaktor modular kecil berkaitan langsung dengan pembiayaan infrastruktur energi bersih global."
-  },
-  {
-   "title": "OJK Terbitkan Aturan Baru Pelaporan Kripto, Dilarang Manipulasi Data!",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797848612.0,
-   "link": "https://www.cnbcindonesia.com/market/20261221171235-17-796117/ojk-terbitkan-aturan-baru-pelaporan-kripto-dilarang-manipulasi-data",
-   "cat": "kripto",
-   "poin": [
-    "Otoritas Jasa Keuangan menerbitkan Peraturan OJK Nomor 24 Tahun 2026 tentang Integritas Pelaporan Keuangan IAKD.",
-    "Aturan ini mewajibkan penyelenggara menerapkan pelaporan keuangan berintegritas dan pengendalian internal yang memadai.",
-    "Ketentuan ini berlaku bagi Penyelenggara ITSK, Lembaga Jasa Keuangan Aset Kripto, dan Aset Keuangan Digital lainnya."
-   ],
-   "penting": "Penerbitan aturan baru tata kelola pelaporan menjadi pedoman kepatuhan bagi pelaku usaha di sektor aset digital dan keuangan."
+   "penting": "Perkembangan teknologi dan pendanaan reaktor nuklir mini menjadi referensi tren penyediaan energi alternatif bagi infrastruktur digital global."
   },
   {
    "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa?",
@@ -74,23 +61,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
    "cat": "komoditas",
    "poin": [
-    "Federasi Serikat Pekerja Industri Merdeka melakukan aksi mogok kerja di PT CNGR dalam kawasan PT Indonesia Morowali Industrial Park.",
-    "Head Of Media Relation IMIP Dedy Kurniawan menyatakan situasi di lapangan sedang melalui proses dialog antara manajemen dan serikat pekerja.",
-    "Aksi tersebut sempat diwarnai upaya penggunaan alat berat untuk memblokir jalan masuk perusahaan sebelum akhirnya dilobi."
+    "PT Indonesia Morowali Industrial Park mengonfirmasi aksi mogok kerja oleh Federasi Serikat Pekerja Industri Merdeka di PT CNGR.",
+    "Manajemen CNGR dan perwakilan serikat pekerja tengah melakukan proses dialog untuk menyelesaikan permasalahan di lapangan.",
+    "Aksi mogok kerja tersebut dipastikan hanya terjadi di lingkungan PT CNGR dan tidak berdampak pada aktivitas industri lain di kawasan IMIP."
    ],
-   "penting": "Informasi mengenai dinamika ketenagakerjaan di kawasan industri menjadi salah satu faktor operasional yang diamati pelaku pasar."
+   "penting": "Informasi mengenai gangguan operasional dan proses penyelesaian hubungan industrial di kawasan pengolahan nikel relevan untuk memantau stabilitas produksi."
   },
   {
-   "title": "Jelang Tutup Tahun, DJP Raup Rp4,15 T dari Pengampunan Sanksi Pajak",
-   "publisher": "CNBC Indonesia",
-   "ts": 1797854411.0,
-   "link": "https://www.cnbcindonesia.com/news/20261221163851-4-796069/jelang-tutup-tahun-djp-raup-rp415-t-dari-pengampunan-sanksi-pajak",
+   "title": "Wanti-wanti Serangan Siber, OJK Minta Bank Siaga 24 Jam!",
+   "publisher": "detikFinance",
+   "ts": 1797863944.0,
+   "link": "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam",
    "cat": "makro",
    "poin": [
-    "Jumlah wajib pajak yang mengajukan permohonan program tersebut mencapai 48.912 wajib pajak.",
-    "Penerimaan tersebut meningkat 43,17% dibandingkan realisasi per 17 Desember 2026 sebesar Rp3,15 triliun."
+    "Otoritas Jasa Keuangan meminta perbankan meningkatkan keamanan siber untuk melindungi layanan, dana, serta data nasabah.",
+    "Perbankan diwajibkan memantau keamanan sistem selama 24 jam sehari dan memperkuat kemampuan deteksi dini ancaman siber.",
+    "OJK mencatat potensi ancaman siber semakin dinamis seiring pemanfaatan teknologi digital termasuk kecerdasan artifisial."
    ],
-   "penting": "Realisasi pemanfaatan program pengurangan sanksi administrasi menunjukkan tingkat partisipasi wajib pajak dalam penyelesaian kewajiban perpajakan."
+   "penting": "Instruksi pengamanan siber dari regulator mempengaruhi kesiapan operasional perbankan dalam menghadapi risiko teknologi selama periode transaksi tinggi."
   }
  ]
 }
