@@ -1,83 +1,97 @@
 {
- "t": 1797782070.234623,
- "model": "gemini-3.5-flash-lite",
+ "t": 1797881410.3056214,
+ "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "BEI Beri Sanksi Peringatan Tertulis ke Ajaib Sekuritas Asia",
-   "publisher": "Liputan6",
-   "ts": 1797763435.0,
-   "link": "https://www.liputan6.com/bisnis/read/8357417/bei-beri-sanksi-peringatan-tertulis-ke-ajaib-sekuritas-asia",
+   "title": "IHSG Menguat 5.191 Sore Ini, 151 Saham Hijau",
+   "publisher": "CNN Indonesia",
+   "ts": 1797846272.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261221161644-92-1441489/ihsg-menguat-5191-sore-ini-151-saham-hijau",
    "cat": "saham",
    "poin": [
-    "Aktivitas perdagangan saham di BEI mengalami perlambatan menjelang penutupan tahun 2026.",
-    "Rata-rata nilai transaksi harian merosot hingga 38,01% menjadi Rp 7,33 triliun pada pekan 7-11 Desember 2026.",
-    "Direktur BEI Irvan Susandy menyatakan penurunan dipengaruhi faktor global, kenaikan suku bunga, dan libur Natal serta Tahun Baru."
+    "Indeks Harga Saham Gabungan ditutup menguat tipis 0,01 persen atau 0,33 poin ke level 5.191 pada perdagangan Senin (21/12).",
+    "Total nilai transaksi saham mencapai Rp5,7 triliun dengan volume 12,8 miliar saham serta frekuensi 764.093 kali.",
+    "Sebanyak 151 saham tercatat menguat, 197 saham mengalami penurunan, dan 110 saham bertahan di posisi stagnan."
    ],
-   "penting": "Sanksi terhadap sekuritas dan penurunan likuiditas transaksi di bursa menjadi indikator penting dalam memantau stabilitas operasional serta dinamika pasar modal."
+   "penting": "Pergerakan IHSG dan sektor penggerak memberikan gambaran mengenai arah arus modal serta dinamika transaksi harian ritel maupun asing."
   },
   {
-   "title": "IHSG dan Kapitalisasi Pasar BEI Turun Sepekan Terakhir, Nilai Transaksi Harian Naik",
-   "publisher": "Republika",
-   "ts": 1797760800.0,
-   "link": "https://ekonomi.republika.co.id/berita/tqc3ss416/ihsg-dan-kapitalisasi-pasar-bei-turun-sepekan-terakhir-nilai-transaksi-harian-naik",
+   "title": "Asuransi Rama segera IPO bidik Rp175,5 miliar untuk ekspansi bisnis",
+   "publisher": "Antara",
+   "ts": 1797845175.0,
+   "link": "https://www.antaranews.com/berita/5930927/asuransi-rama-segera-ipo-bidik-rp1755-miliar-untuk-ekspansi-bisnis",
    "cat": "saham",
    "poin": [
-    "IHSG dan kapitalisasi pasar BEI mengalami penurunan selama periode perdagangan 14-18 Desember 2026.",
-    "IHSG ditutup melemah 0,06% di level 5.191,499 dan kapitalisasi pasar turun 1,55% menjadi Rp8.643 triliun.",
-    "Rata-rata nilai transaksi harian justru meningkat 15,49% menjadi Rp8,462 triliun."
+    "PT Asuransi Rama Satria Wibawa Tbk mengincar dana Rp175,50 miliar melalui penawaran umum perdana saham.",
+    "Perusahaan melepas 750 juta saham atau 25 persen modal dengan rentang harga Rp187 hingga Rp234 per lembar.",
+    "Penggunaan dana dialokasikan untuk modal kerja sebesar 68,05 persen, dana jaminan 18 persen, dan sistem teknologi 13,95 persen."
    ],
-   "penting": "Pergerakan indeks, kapitalisasi pasar, dan aliran dana asing memberikan gambaran aktual mengenai sentimen serta likuiditas di pasar saham domestik."
+   "penting": "Rencana IPO RAIN menambah opsi investasi saham sektor asuransi serta memberikan gambaran pengalokasian modal ekspansi perusahaan."
   },
   {
-   "title": "Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027",
+   "title": "Setoran Pajak Digital Tembus Rp61,8 T Jelang Akhir 2026, Naik 2,9%",
    "publisher": "CNBC Indonesia",
-   "ts": 1797759012.0,
-   "link": "https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027",
+   "ts": 1797858600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261221165238-4-796078/setoran-pajak-digital-tembus-rp618-t-jelang-akhir-2026-naik-29",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia memberlakukan jadwal operasional khusus menjelang perayaan Natal 2026 dan Tahun Baru 2027.",
-    "Seluruh layanan kas juga memiliki batas akhir penyesuaian sebelum libur akhir tahun dan beroperasi kembali pada 4 Januari 2027."
+    "Penerimaan pajak sektor ekonomi digital Indonesia mencapai Rp61,84 triliun hingga 30 November 2026.",
+    "Angka penerimaan pajak tersebut mengalami kenaikan sebesar 2,9 persen dibandingkan posisi per 31 Oktober 2026.",
+    "Kontribusi terbesar berasal dari PPN PMSE sebesar Rp47,46 triliun dan Pajak SIPP senilai Rp6,51 triliun."
    ],
-   "penting": "Penyesuaian jadwal operasional bank sentral memengaruhi waktu penyelesaian transaksi keuangan dan likuiditas perbankan selama periode libur akhir tahun."
+   "penting": "Data penerimaan pajak digital mencerminkan pertumbuhan volume transaksi serta kepatuhan perpajakan pada ekosistem industri digital nasional."
   },
   {
-   "title": "11 Tahun Hilang, Penyakit Mematikan Ini Kembali Muncul di China",
+   "title": "Perang Baru China-AS-Inggris, Kali Ini Berebut \"Nuklir Mini\"",
    "publisher": "CNBC Indonesia",
-   "ts": 1797769801.0,
-   "link": "https://www.cnbcindonesia.com/news/20261220162200-4-795762/11-tahun-hilang-penyakit-mematikan-ini-kembali-muncul-di-china",
+   "ts": 1797864000.0,
+   "link": "https://www.cnbcindonesia.com/news/20261221170059-4-796092/perang-baru-china-as-inggris-kali-ini-berebut-nuklir-mini",
    "cat": "global",
    "poin": [
-    "China mengonfirmasi tiga kasus infeksi MERS di wilayah Xinjiang yang menjadi kemunculan pertama sejak 2015.",
-    "Satu pasien berusia 79 tahun meninggal dunia akibat komplikasi serius dan penyakit penyerta.",
-    "Dua pasien lainnya telah pulih secara klinis dan menunjukkan perkembangan kondisi yang membaik."
+    "Pemerintah Inggris mengalokasikan dana publik sebesar 2,5 miliar poundsterling untuk membangun tiga unit reaktor nuklir kecil.",
+    "Penunjukan Rolls-Royce SMR dilakukan untuk menggarap proyek di Wylfa dengan keputusan investasi final pada 2029.",
+    "Pembangunan reaktor modular kecil diminati karena biaya pembiayaan lebih terjangkau dibandingkan proyek pembangkit listrik tenaga nuklir konvensional."
    ],
-   "penting": "Kemunculan kembali penyakit menular di wilayah ekonomi besar dapat menjadi salah satu faktor risiko eksternal yang diamati oleh pelaku pasar."
+   "penting": "Perkembangan teknologi SMR memberikan informasi mengenai tren pendanaan infrastruktur energi global untuk memenuhi kebutuhan pusat data."
   },
   {
-   "title": "Dalang Investasi Emas Bodong Rp24 M Ditangkap usai Kabur 10 Tahun",
+   "title": "OJK Terbitkan Aturan Baru Pelaporan Kripto, Dilarang Manipulasi Data!",
    "publisher": "CNBC Indonesia",
-   "ts": 1797764415.0,
-   "link": "https://www.cnbcindonesia.com/market/20261220144715-17-795753/dalang-investasi-emas-bodong-rp24-m-ditangkap-usai-kabur-10-tahun",
+   "ts": 1797848612.0,
+   "link": "https://www.cnbcindonesia.com/market/20261221171235-17-796117/ojk-terbitkan-aturan-baru-pelaporan-kripto-dilarang-manipulasi-data",
+   "cat": "kripto",
+   "poin": [
+    "Aturan ini mewajibkan penyelenggara aset kripto dan inovasi teknologi finansial memiliki sistem pengendalian internal pelaporan keuangan.",
+    "Direksi, Dewan Komisaris, serta pemegang saham dilarang keras melakukan manipulasi data maupun intervensi dalam laporan keuangan.",
+    "Penyelenggara yang telah mengantongi izin OJK hingga November 2026 mencakup enam ITSK dan 34 penyelenggara aset keuangan digital."
+   ],
+   "penting": "Regulasi terbaru ini menetapkan standar transparansi laporan keuangan yang mempengaruhi tata kelola dan tingkat risiko industri kripto."
+  },
+  {
+   "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa?",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797860405.0,
+   "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
    "cat": "komoditas",
    "poin": [
-    "Pelaku penipuan investasi emas bodong bernama Lee Song Teck ditangkap setelah buron selama 10 tahun.",
-    "Lee mendirikan The Gold Guarantee pada 2011 dan menjanjikan keuntungan dari pembelian kembali emas batangan.",
-    "Pelaku dinyatakan bersalah atas enam dakwaan penipuan dan saat ini bebas dengan jaminan S$1 juta."
+    "Pekerja PT CNGR menggelar aksi mogok kerja di kawasan industri PT Indonesia Morowali Industrial Park pada Jumat (18/12).",
+    "Serikat pekerja sempat berusaha memblokir jalan masuk dengan menggunakan dua alat berat loader dan satu kendaraan forklift.",
+    "Manajemen PT CNGR dan perwakilan serikat pekerja saat ini sedang melangsungkan proses dialog untuk mengakhiri perselisihan."
    ],
-   "penting": "Kasus penipuan investasi ilegal bernilai besar menekankan pentingnya verifikasi legalitas entitas dan keabsahan aset pendukung bagi para investor."
+   "penting": "Peristiwa dinamika ketenagakerjaan di industri pengolahan nikel ini menjadi perhatian terkait stabilitas operasional kawasan industri smelter."
   },
   {
-   "title": "China Borong Tembaga dari Rusia",
-   "publisher": "Liputan6",
-   "ts": 1797778927.0,
-   "link": "https://www.liputan6.com/bisnis/read/8357519/china-borong-tembaga-dari-rusia",
-   "cat": "global",
+   "title": "Jelang Tutup Tahun, DJP Raup Rp4,15 T dari Pengampunan Sanksi Pajak",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797854411.0,
+   "link": "https://www.cnbcindonesia.com/news/20261221163851-4-796069/jelang-tutup-tahun-djp-raup-rp415-t-dari-pengampunan-sanksi-pajak",
+   "cat": "makro",
    "poin": [
-    "China mencatat kenaikan impor konsentrat tembaga dari Rusia sebesar 75,6% sepanjang 2026.",
-    "China membeli 1,4 juta metrik ton tembaga dari Rusia hingga November 2026 karena harga yang lebih murah.",
-    "Total impor konsentrat tembaga China secara keseluruhan justru turun 4,4% menjadi 26,39 juta ton."
+    "Direktorat Jenderal Pajak mencatat penerimaan program penghapusan sanksi administrasi sebesar Rp4,51 triliun per 21 Desember 2026.",
+    "Total permohonan yang diajukan oleh wajib pajak mencapai 48.912 permohonan hingga periode 21 Desember 2026.",
+    "Nilai realisasi tersebut mengalami lonjakan sebesar 43,17 persen dibandingkan posisi per 17 Desember 2026 sebesar Rp3,15 triliun."
    ],
-   "penting": "Perubahan pola pasokan komoditas global dan aksi akumulasi aset oleh bank sentral mencerminkan dinamika suplai serta permintaan di pasar komoditas dunia."
+   "penting": "Informasi realisasi insentif perpajakan ini memberi gambaran respon masyarakat terhadap kebijakan pengampunan sanksi denda pajak negara."
   }
  ]
 }
