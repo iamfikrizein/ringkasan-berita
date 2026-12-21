@@ -1,6 +1,6 @@
 {
- "t": 1797881410.3056214,
- "model": "gemini-3.6-flash",
+ "t": 1797882770.7533705,
+ "model": "gemini-3.5-flash-lite",
  "items": [
   {
    "title": "IHSG Menguat 5.191 Sore Ini, 151 Saham Hijau",
@@ -9,11 +9,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261221161644-92-1441489/ihsg-menguat-5191-sore-ini-151-saham-hijau",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup menguat tipis 0,01 persen atau 0,33 poin ke level 5.191 pada perdagangan Senin (21/12).",
-    "Total nilai transaksi saham mencapai Rp5,7 triliun dengan volume 12,8 miliar saham serta frekuensi 764.093 kali.",
-    "Sebanyak 151 saham tercatat menguat, 197 saham mengalami penurunan, dan 110 saham bertahan di posisi stagnan."
+    "Indeks Harga Saham Gabungan ditutup di level 5.191 pada perdagangan Senin sore.",
+    "Nilai transaksi mencapai Rp5,7 triliun dengan volume 12,8 miliar saham dan 764.093 frekuensi.",
+    "Sebanyak 151 saham menguat, 197 terkoreksi, dan 110 stagnan dengan enam sektor menguat."
    ],
-   "penting": "Pergerakan IHSG dan sektor penggerak memberikan gambaran mengenai arah arus modal serta dinamika transaksi harian ritel maupun asing."
+   "penting": "Pergerakan indeks saham domestik dan global menjadi data acuan bagi investor dalam memantau tren pasar modal harian."
   },
   {
    "title": "Asuransi Rama segera IPO bidik Rp175,5 miliar untuk ekspansi bisnis",
@@ -22,11 +22,11 @@
    "link": "https://www.antaranews.com/berita/5930927/asuransi-rama-segera-ipo-bidik-rp1755-miliar-untuk-ekspansi-bisnis",
    "cat": "saham",
    "poin": [
-    "PT Asuransi Rama Satria Wibawa Tbk mengincar dana Rp175,50 miliar melalui penawaran umum perdana saham.",
-    "Perusahaan melepas 750 juta saham atau 25 persen modal dengan rentang harga Rp187 hingga Rp234 per lembar.",
-    "Penggunaan dana dialokasikan untuk modal kerja sebesar 68,05 persen, dana jaminan 18 persen, dan sistem teknologi 13,95 persen."
+    "PT Asuransi Rama Satria Wibawa Tbk berencana melakukan penawaran umum perdana saham untuk meraih Rp175,50 miliar.",
+    "Perusahaan menawarkan 750 juta lembar saham dengan kisaran harga Rp187 hingga Rp234 per saham.",
+    "Dana hasil IPO dialokasikan untuk modal kerja, penambahan Dana Jaminan Perseroan, serta pengembangan sistem teknologi informasi."
    ],
-   "penting": "Rencana IPO RAIN menambah opsi investasi saham sektor asuransi serta memberikan gambaran pengalokasian modal ekspansi perusahaan."
+   "penting": "Aksi penawaran umum perdana saham menambah alternatif pilihan instrumen investasi bagi pelaku pasar di Bursa Efek Indonesia."
   },
   {
    "title": "Setoran Pajak Digital Tembus Rp61,8 T Jelang Akhir 2026, Naik 2,9%",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261221165238-4-796078/setoran-pajak-digital-tembus-rp618-t-jelang-akhir-2026-naik-29",
    "cat": "makro",
    "poin": [
-    "Penerimaan pajak sektor ekonomi digital Indonesia mencapai Rp61,84 triliun hingga 30 November 2026.",
-    "Angka penerimaan pajak tersebut mengalami kenaikan sebesar 2,9 persen dibandingkan posisi per 31 Oktober 2026.",
-    "Kontribusi terbesar berasal dari PPN PMSE sebesar Rp47,46 triliun dan Pajak SIPP senilai Rp6,51 triliun."
+    "Angka tersebut naik 2,9% dibandingkan realisasi per 31 Oktober 2026 sebesar Rp60,1 triliun.",
+    "Penerimaan berasal dari PMSE, aset kripto, fintech, serta Sistem Informasi Pengadaan Pemerintah.",
+    "Direktur Jenderal Pajak Bimo Wijayanto menyatakan capaian ini menunjukkan peran ekonomi digital terhadap penerimaan negara."
    ],
-   "penting": "Data penerimaan pajak digital mencerminkan pertumbuhan volume transaksi serta kepatuhan perpajakan pada ekosistem industri digital nasional."
+   "penting": "Data penerimaan pajak digital mencerminkan tingkat kepatuhan dan aktivitas transaksi pada sektor ekonomi berbasis elektronik."
   },
   {
    "title": "Perang Baru China-AS-Inggris, Kali Ini Berebut \"Nuklir Mini\"",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261221170059-4-796092/perang-baru-china-as-inggris-kali-ini-berebut-nuklir-mini",
    "cat": "global",
    "poin": [
-    "Pemerintah Inggris mengalokasikan dana publik sebesar 2,5 miliar poundsterling untuk membangun tiga unit reaktor nuklir kecil.",
-    "Penunjukan Rolls-Royce SMR dilakukan untuk menggarap proyek di Wylfa dengan keputusan investasi final pada 2029.",
-    "Pembangunan reaktor modular kecil diminati karena biaya pembiayaan lebih terjangkau dibandingkan proyek pembangkit listrik tenaga nuklir konvensional."
+    "Pemerintah berbagai negara meningkatkan pengembangan reaktor modular kecil untuk memenuhi lonjakan kebutuhan listrik pusat data.",
+    "Badan Energi Internasional mencatat 76 reaktor nuklir sedang dibangun di seluruh dunia dengan kapasitas hampir 80 gigawatt.",
+    "Pemerintah Inggris mengalokasikan dana publik 2,5 miliar poundsterling untuk proyek SMR di Wylfa oleh Rolls-Royce SMR."
    ],
-   "penting": "Perkembangan teknologi SMR memberikan informasi mengenai tren pendanaan infrastruktur energi global untuk memenuhi kebutuhan pusat data."
+   "penting": "Perkembangan teknologi reaktor modular kecil berkaitan langsung dengan pembiayaan infrastruktur energi bersih global."
   },
   {
    "title": "OJK Terbitkan Aturan Baru Pelaporan Kripto, Dilarang Manipulasi Data!",
@@ -61,11 +61,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261221171235-17-796117/ojk-terbitkan-aturan-baru-pelaporan-kripto-dilarang-manipulasi-data",
    "cat": "kripto",
    "poin": [
-    "Aturan ini mewajibkan penyelenggara aset kripto dan inovasi teknologi finansial memiliki sistem pengendalian internal pelaporan keuangan.",
-    "Direksi, Dewan Komisaris, serta pemegang saham dilarang keras melakukan manipulasi data maupun intervensi dalam laporan keuangan.",
-    "Penyelenggara yang telah mengantongi izin OJK hingga November 2026 mencakup enam ITSK dan 34 penyelenggara aset keuangan digital."
+    "Otoritas Jasa Keuangan menerbitkan Peraturan OJK Nomor 24 Tahun 2026 tentang Integritas Pelaporan Keuangan IAKD.",
+    "Aturan ini mewajibkan penyelenggara menerapkan pelaporan keuangan berintegritas dan pengendalian internal yang memadai.",
+    "Ketentuan ini berlaku bagi Penyelenggara ITSK, Lembaga Jasa Keuangan Aset Kripto, dan Aset Keuangan Digital lainnya."
    ],
-   "penting": "Regulasi terbaru ini menetapkan standar transparansi laporan keuangan yang mempengaruhi tata kelola dan tingkat risiko industri kripto."
+   "penting": "Penerbitan aturan baru tata kelola pelaporan menjadi pedoman kepatuhan bagi pelaku usaha di sektor aset digital dan keuangan."
   },
   {
    "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa?",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
    "cat": "komoditas",
    "poin": [
-    "Pekerja PT CNGR menggelar aksi mogok kerja di kawasan industri PT Indonesia Morowali Industrial Park pada Jumat (18/12).",
-    "Serikat pekerja sempat berusaha memblokir jalan masuk dengan menggunakan dua alat berat loader dan satu kendaraan forklift.",
-    "Manajemen PT CNGR dan perwakilan serikat pekerja saat ini sedang melangsungkan proses dialog untuk mengakhiri perselisihan."
+    "Federasi Serikat Pekerja Industri Merdeka melakukan aksi mogok kerja di PT CNGR dalam kawasan PT Indonesia Morowali Industrial Park.",
+    "Head Of Media Relation IMIP Dedy Kurniawan menyatakan situasi di lapangan sedang melalui proses dialog antara manajemen dan serikat pekerja.",
+    "Aksi tersebut sempat diwarnai upaya penggunaan alat berat untuk memblokir jalan masuk perusahaan sebelum akhirnya dilobi."
    ],
-   "penting": "Peristiwa dinamika ketenagakerjaan di industri pengolahan nikel ini menjadi perhatian terkait stabilitas operasional kawasan industri smelter."
+   "penting": "Informasi mengenai dinamika ketenagakerjaan di kawasan industri menjadi salah satu faktor operasional yang diamati pelaku pasar."
   },
   {
    "title": "Jelang Tutup Tahun, DJP Raup Rp4,15 T dari Pengampunan Sanksi Pajak",
@@ -87,11 +87,10 @@
    "link": "https://www.cnbcindonesia.com/news/20261221163851-4-796069/jelang-tutup-tahun-djp-raup-rp415-t-dari-pengampunan-sanksi-pajak",
    "cat": "makro",
    "poin": [
-    "Direktorat Jenderal Pajak mencatat penerimaan program penghapusan sanksi administrasi sebesar Rp4,51 triliun per 21 Desember 2026.",
-    "Total permohonan yang diajukan oleh wajib pajak mencapai 48.912 permohonan hingga periode 21 Desember 2026.",
-    "Nilai realisasi tersebut mengalami lonjakan sebesar 43,17 persen dibandingkan posisi per 17 Desember 2026 sebesar Rp3,15 triliun."
+    "Jumlah wajib pajak yang mengajukan permohonan program tersebut mencapai 48.912 wajib pajak.",
+    "Penerimaan tersebut meningkat 43,17% dibandingkan realisasi per 17 Desember 2026 sebesar Rp3,15 triliun."
    ],
-   "penting": "Informasi realisasi insentif perpajakan ini memberi gambaran respon masyarakat terhadap kebijakan pengampunan sanksi denda pajak negara."
+   "penting": "Realisasi pemanfaatan program pengurangan sanksi administrasi menunjukkan tingkat partisipasi wajib pajak dalam penyelesaian kewajiban perpajakan."
   }
  ]
 }
