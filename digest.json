@@ -1,84 +1,97 @@
 {
- "t": 1797883137.2503812,
- "model": "gemini-3.5-flash-lite",
+ "t": 1797960009.639698,
+ "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "Saham Perusahaan Semen Milik HKI Bakal Diakuisisi",
-   "publisher": "detikFinance",
-   "ts": 1797870008.0,
-   "link": "https://finance.detik.com/energi/d-8808360/saham-perusahaan-semen-milik-hki-bakal-diakuisisi",
-   "cat": "saham",
-   "poin": [
-    "PT Catur Inti Energi dan PT Hutama Karya Infrastruktur menandatangani perjanjian jual beli saham bersyarat di Jakarta pada Senin, 21 Desember 2026.",
-    "CIE berencana mengakuisisi saham PT Semen Indogreen Sentosa milik HKI untuk memperluas portofolio bisnis beton siap pakai dan pracetak.",
-    "Langkah korporasi ini bertujuan memperkuat fokus bisnis inti BUMN serta meningkatkan peran swasta nasional dalam pembangunan infrastruktur."
-   ],
-   "penting": "Aksi korporasi ini mengubah struktur kepemilikan dan portofolio aset perusahaan terkait dalam sektor material konstruksi dan infrastruktur."
-  },
-  {
-   "title": "IHSG Menguat 5.191 Sore Ini, 151 Saham Hijau",
+   "title": "IHSG Melemah Tipis ke 5.186 Selasa Sore",
    "publisher": "CNN Indonesia",
-   "ts": 1797846272.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261221161644-92-1441489/ihsg-menguat-5191-sore-ini-151-saham-hijau",
+   "ts": 1797931900.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261222161748-92-1441924/ihsg-melemah-tipis-ke-5186-selasa-sore",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup di level 5.191 pada perdagangan Senin sore.",
-    "IHSG menguat tipis 0,33 poin atau 0,01 persen dibandingkan perdagangan sebelumnya.",
-    "Nilai transaksi investor tercatat sebesar Rp5,7 triliun dengan volume 12,8 miliar saham dan frekuensi 764.093 kali."
+    "Indeks Harga Saham Gabungan terkoreksi tipis 0,10 persen ke level 5.186 pada penutupan perdagangan Selasa.",
+    "Total nilai transaksi bursa mencapai Rp8,31 triliun dengan pergerakan 251 saham menguat dan 378 saham melemah.",
+    "Pelemahan IHSG terutama dipicu oleh penurunan pada indeks sektor teknologi sebesar 1,06 persen."
    ],
-   "penting": "Pergerakan IHSG dan data volume transaksi mencerminkan tingkat likuiditas serta arah pergerakan pasar saham secara harian."
+   "penting": "Pergerakan indeks dan sektoral memberikan gambaran arah sentimen pasar domestik serta global bagi pelaku pasar."
   },
   {
-   "title": "Setoran Pajak Digital Tembus Rp61,8 T Jelang Akhir 2026, Naik 2,9%",
+   "title": "IHSG Ditutup Melemah 0,10% ke Level 5.186,45",
    "publisher": "CNBC Indonesia",
-   "ts": 1797858600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261221165238-4-796078/setoran-pajak-digital-tembus-rp618-t-jelang-akhir-2026-naik-29",
+   "ts": 1797930311.0,
+   "link": "https://www.cnbcindonesia.com/market/20261222160336-17-796410/ihsg-ditutup-melemah-010-ke-level-518645",
+   "cat": "saham",
+   "poin": [
+    "IHSG ditutup melemah 0,10 persen ke level 5.186,45 setelah sempat menyentuh posisi terendah harian di 5.148,06.",
+    "Nilai transaksi harian tercatat sebesar Rp5,22 triliun dengan total volume perdagangan mencapai 148,49 juta lot.",
+    "Tekanan jual mereda mendekati akhir perdagangan sehingga indeks berhasil memangkas sebagian besar pelemahannya."
+   ],
+   "penting": "Kecepatan pemulihan indeks dari posisi terendah memperlihatkan dinamika daya beli dan tingkat volatilitas transaksi harian investor."
+  },
+  {
+   "title": "Nelangsa Inggris Gara-Gara AI, Pajak Rp2.000 T per Tahun Bisa Hilang",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797949800.0,
+   "link": "https://www.cnbcindonesia.com/news/20261222182620-4-796466/nelangsa-inggris-gara-gara-ai-pajak-rp2000-t-per-tahun-bisa-hilang",
    "cat": "makro",
    "poin": [
-    "Angka tersebut mencatatkan kenaikan 2,9% dari realisasi per 31 Oktober 2026 yang sebesar Rp60,1 triliun.",
-    "Penerimaan berasal dari setoran PMSE, aset kripto, fintech, serta Sistem Informasi Pengadaan Pemerintah.",
-    "PPN PMSE menjadi kontributor terbesar dengan nilai setoran mencapai Rp47,46 triliun hingga periode tersebut."
+    "Inggris berpotensi kehilangan penerimaan pajak hingga £110 miliar atau Rp2.000 triliun per tahun akibat pesatnya perkembangan AI.",
+    "Lembaga IPPR memperkirakan potensi penurunan pendapatan pajak tersebut setara dengan 3 persen dari PDB pada 2036/2037.",
+    "Penggunaan AI berisiko menggeser basis pajak dari upah tenaga kerja menjadi keuntungan perusahaan yang ditagih di luar negeri."
    ],
-   "penting": "Perkembangan realisasi penerimaan pajak digital memberikan gambaran mengenai kontribusi sektor ekonomi modern terhadap Anggaran Pendapatan dan Belanja Negara."
+   "penting": "Perubahan struktur perpajakan akibat disrupsi teknologi dapat mempengaruhi stabilitas fiskal dan iklim bisnis di suatu negara."
   },
   {
-   "title": "Perang Baru China-AS-Inggris, Kali Ini Berebut \"Nuklir Mini\"",
+   "title": "China Dibayangi Kutukan Jepang, Ekonomi Terancam Mandek Puluhan Tahun",
    "publisher": "CNBC Indonesia",
-   "ts": 1797864000.0,
-   "link": "https://www.cnbcindonesia.com/news/20261221170059-4-796092/perang-baru-china-as-inggris-kali-ini-berebut-nuklir-mini",
+   "ts": 1797951600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261222191837-4-796501/china-dibayangi-kutukan-jepang-ekonomi-terancam-mandek-puluhan-tahun",
    "cat": "global",
    "poin": [
-    "Badan Energi Internasional mencatat ada 76 reaktor nuklir sedang dibangun di seluruh dunia dengan kapasitas hampir 80 gigawatt.",
-    "Proyek PLTN skala besar kerap menghadapi kendala keterlambatan pembangunan serta pembengkakan biaya.",
-    "Reaktor modular kecil diminati karena memiliki ukuran lebih kecil dan dapat dirakit di pabrik untuk memangkas biaya investasi."
+    "Perekonomian China berisiko mengalami stagnasi berkepanjangan akibat krisis sektor properti dan lemahnya tingkat konsumsi masyarakat.",
+    "Imbal hasil obligasi pemerintah China tenor 10 tahun merosot hingga rekor terendah sepanjang sejarah di kisaran 1,5 persen.",
+    "Penurunan imbal hasil dipicu oleh melimpahnya likuiditas yang dialihkan investor institusi ke instrumen obligasi pemerintah."
    ],
-   "penting": "Perkembangan teknologi dan pendanaan reaktor nuklir mini menjadi referensi tren penyediaan energi alternatif bagi infrastruktur digital global."
+   "penting": "Prospek pertumbuhan ekonomi China berpengaruh terhadap stabilitas pasar keuangan regional serta rantai pasok global."
   },
   {
-   "title": "Heboh Pekerja Pabrik Nikel di Morowali Mogok Kerja, Ada Apa?",
+   "title": "Dorong Transaksi dan Lindungi Aset, Bursa Kripto Perkuat Infrastruktur",
    "publisher": "CNBC Indonesia",
-   "ts": 1797860405.0,
-   "link": "https://www.cnbcindonesia.com/news/20261221202407-4-796154/heboh-pekerja-pabrik-nikel-di-morowali-mogok-kerja-ada-apa",
+   "ts": 1797927743.0,
+   "link": "https://www.cnbcindonesia.com/market/20261222142208-19-796373/dorong-transaksi-lindungi-aset-bursa-kripto-perkuat-infrastruktur",
+   "cat": "kripto",
+   "poin": [
+    "Bursa kripto ICEx memperkuat ekosistem pasar digital melalui integrasi dengan lembaga kliring CACI dan kustodian ICC.",
+    "Langkah integrasi ini bertujuan untuk mengoptimalkan pengawasan perdagangan, kelancaran penyelesaian transaksi, serta keamanan dana nasabah.",
+    "ICEx menjalankan peran pengawasan perdagangan aset kripto di bawah naungan Otoritas Jasa Keuangan."
+   ],
+   "penting": "Kelengkapan infrastruktur bursa kripto meningkatkan perlindungan keamanan aset dan kepastian hukum bagi para pelaku transaksi."
+  },
+  {
+   "title": "Cerita Negara Krisis Dolar, Warga Didukung Cari Emas di Kolam Lumpur",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797951000.0,
+   "link": "https://www.cnbcindonesia.com/news/20261222184015-4-796479/cerita-negara-krisis-dolar-warga-didukung-cari-emas-di-kolam-lumpur",
    "cat": "komoditas",
    "poin": [
-    "PT Indonesia Morowali Industrial Park mengonfirmasi aksi mogok kerja oleh Federasi Serikat Pekerja Industri Merdeka di PT CNGR.",
-    "Manajemen CNGR dan perwakilan serikat pekerja tengah melakukan proses dialog untuk menyelesaikan permasalahan di lapangan.",
-    "Aksi mogok kerja tersebut dipastikan hanya terjadi di lingkungan PT CNGR dan tidak berdampak pada aktivitas industri lain di kawasan IMIP."
+    "Pemerintah Malawi mendukung pertambangan emas informal untuk mengatasi krisis cadangan devisa dolar di negaranya.",
+    "Program pembelian emas bank sentral berhasil mengumpulkan 2.005 kilogram emas bernilai sekitar 240 juta dolar AS.",
+    "Aksi penyelundupan emas ke luar negeri diperkirakan merugikan negara lebih dari 700 juta dolar AS per tahun."
    ],
-   "penting": "Informasi mengenai gangguan operasional dan proses penyelesaian hubungan industrial di kawasan pengolahan nikel relevan untuk memantau stabilitas produksi."
+   "penting": "Pengelolaan komoditas mineral dan cadangan devisa menjadi faktor penting dalam menjaga stabilitas makroekonomi suatu negara."
   },
   {
-   "title": "Wanti-wanti Serangan Siber, OJK Minta Bank Siaga 24 Jam!",
-   "publisher": "detikFinance",
-   "ts": 1797863944.0,
-   "link": "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam",
+   "title": "OJK: 55,5 Persen Korban Scam yang Dilaporkan ke IASC Perempuan",
+   "publisher": "CNN Indonesia",
+   "ts": 1797948021.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261222205541-78-1442047/ojk-555-persen-korban-scam-yang-dilaporkan-ke-iasc-perempuan",
    "cat": "makro",
    "poin": [
-    "Otoritas Jasa Keuangan meminta perbankan meningkatkan keamanan siber untuk melindungi layanan, dana, serta data nasabah.",
-    "Perbankan diwajibkan memantau keamanan sistem selama 24 jam sehari dan memperkuat kemampuan deteksi dini ancaman siber.",
-    "OJK mencatat potensi ancaman siber semakin dinamis seiring pemanfaatan teknologi digital termasuk kecerdasan artifisial."
+    "Otoritas Jasa Keuangan mencatat sebanyak 55,5 persen korban penipuan keuangan yang dilaporkan ke IASC merupakan perempuan.",
+    "Data IASC sejak 22 November 2024 hingga 30 November 2026 mencakup 780.706 pengaduan dan 1.583.947 rekening terlapor.",
+    "Kerentanan tersebut dipicu oleh peran perempuan mengelola keuangan serta maraknya penawaran belanja daring dan diskon."
    ],
-   "penting": "Instruksi pengamanan siber dari regulator mempengaruhi kesiapan operasional perbankan dalam menghadapi risiko teknologi selama periode transaksi tinggi."
+   "penting": "Tingginya risiko kejahatan siber sektor keuangan menegaskan pentingnya peningkatan pemahaman literasi digital bagi masyarakat."
   }
  ]
 }
