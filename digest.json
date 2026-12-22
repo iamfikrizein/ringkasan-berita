@@ -1,6 +1,6 @@
 {
- "t": 1797960983.1166365,
- "model": "gemini-3.6-flash",
+ "t": 1797961417.7858012,
+ "model": "gemini-3.8-flash",
  "items": [
   {
    "title": "IHSG Melemah Tipis ke 5.186 Selasa Sore",
@@ -9,24 +9,24 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261222161748-92-1441924/ihsg-melemah-tipis-ke-5186-selasa-sore",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup melemah 0,10 persen ke level 5.186 pada Selasa (22/12) sore.",
-    "Transaksi saham mencapai Rp8,31 triliun dengan volume 18,95 miliar saham.",
-    "Penurunan indeks dipimpin oleh sektor teknologi yang terkoreksi sebesar 1,06 persen."
+    "Transaksi pasar mencapai Rp8,31 triliun dengan 18,95 miliar lembar saham diperjualbelikan.",
+    "Sebanyak 378 saham terkoreksi dengan penurunan terdalam dipimpin oleh sektor teknologi yang merosot 1,06 persen.",
+    "Pergerakan bursa saham kawasan Asia bervariasi, sedangkan bursa Eropa dan Amerika Serikat ditutup menguat."
    ],
-   "penting": "Pergerakan IHSG dan sektoral memberikan gambaran kondisi transaksi pasar saham domestik harian bagi para pemodal."
+   "penting": "Pergerakan indeks dan rotasi sektoral memberikan gambaran likuiditas serta arah sentimen pasar bagi investor domestik."
   },
   {
-   "title": "IHSG Ditutup Melemah ke Level 5.186",
-   "publisher": "detikFinance",
-   "ts": 1797931475.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8809390/ihsg-ditutup-melemah-ke-level-5-186",
+   "title": "IHSG Ditutup Melemah 0,10% ke Level 5.186,45",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797930311.0,
+   "link": "https://www.cnbcindonesia.com/market/20261222160336-17-796410/ihsg-ditutup-melemah-010-ke-level-518645",
    "cat": "saham",
    "poin": [
-    "IHSG ditutup pada level 5.186,4 setelah mengalami penurunan harian sebesar 0,10 persen pada Selasa (22/12/2026).",
-    "Nilai perdagangan tercatat sebesar Rp 8.350 triliun dengan frekuensi sebanyak 914.782 kali transaksi.",
-    "Pergerakan saham didominasi oleh 378 saham yang terkoreksi dan 207 saham stagnan."
+    "IHSG terkoreksi 0,10 persen atau 5,38 poin ke level 5.186,45 pada penutupan Selasa (22/12).",
+    "Indeks sempat menyentuh level terendah 5.148,06 sebelum memangkas pelemahan menjelang penutupan perdagangan.",
+    "Total nilai transaksi harian tercatat sekitar Rp5,22 triliun dengan volume 148,49 juta lot."
    ],
-   "penting": "Data kinerja historis IHSG memetakan tren pergerakan harga pasar modal secara harian hingga enam bulanan."
+   "penting": "Fluktuasi harian indeks saham dan komoditas energi menjadi indikator bagi investor dalam mencermati volatilitas portofolio."
   },
   {
    "title": "Nelangsa Inggris Gara-Gara AI, Pajak Rp2.000 T per Tahun Bisa Hilang",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261222182620-4-796466/nelangsa-inggris-gara-gara-ai-pajak-rp2000-t-per-tahun-bisa-hilang",
    "cat": "makro",
    "poin": [
-    "Inggris berisiko kehilangan penerimaan pajak hingga £110 miliar atau Rp2.000 triliun per tahun akibat penggunaan AI.",
-    "Lembaga IPPR menyampaikan bahwa potensi penurunan pendapatan negara tersebut setara dengan 3 persen dari PDB.",
-    "Penggunaan AI dapat menggeser sumber pendapatan dari upah pekerja menjadi keuntungan perusahaan yang ditagih di luar negeri."
+    "Lembaga IPPR memproyeksikan Inggris berisiko kehilangan potensi penerimaan pajak hingga £110 miliar per tahun pada dekade mendatang.",
+    "Perkembangan kecerdasan buatan dinilai berpotensi menggeser distribusi pendapatan nasional dari upah tenaga kerja menjadi laba korporasi.",
+    "Penerimaan negara diperkirakan dapat terpangkas 3 persen dari PDB jika sebagian besar laba AI dikenai pajak di luar negeri."
    ],
-   "penting": "Perkembangan AI mempengaruhi potensi pendapatan pajak negara dan skema perpajakan korporasi global."
+   "penting": "Wacana penyesuaian pajak korporasi global akibat disrupsi teknologi dapat memengaruhi margin laba emiten terkait secara jangka panjang."
   },
   {
    "title": "China Dibayangi Kutukan Jepang, Ekonomi Terancam Mandek Puluhan Tahun",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261222191837-4-796501/china-dibayangi-kutukan-jepang-ekonomi-terancam-mandek-puluhan-tahun",
    "cat": "global",
    "poin": [
-    "Imbal hasil obligasi pemerintah China bertenor 10 tahun turun ke kisaran 1,5 persen yang merupakan rekor terendah.",
-    "Penurunan imbal hasil terjadi di tengah krisis sektor properti dan lemahnya konsumsi masyarakat China.",
-    "Investor institusi mengalihkan kelebihan likuiditas ke obligasi pemerintah karena kekhawatiran melambatnya pertumbuhan ekonomi."
+    "Imbal hasil obligasi pemerintah China bertenor 10 tahun merosot ke kisaran 1,5 persen dan mencetak rekor terendah.",
+    "Penurunan imbal hasil terjadi seiring lesunya konsumsi domestik serta permasalahan sektor properti yang belum terselesaikan.",
+    "Kelebihan likuiditas perbankan dan investor institusi dialihkan ke obligasi negara karena keengganan korporasi mengambil utang ekspansi."
    ],
-   "penting": "Kondisi ekonomi makro dan pasar obligasi China mempengaruhi arus modal serta stabilitas pasar keuangan kawasan Asia."
+   "penting": "Pergerakan imbal hasil dan prospek ekonomi China memengaruhi likuiditas global serta aliran modal ke pasar berkembang."
   },
   {
    "title": "Dorong Transaksi dan Lindungi Aset, Bursa Kripto Perkuat Infrastruktur",
@@ -61,24 +61,24 @@
    "link": "https://www.cnbcindonesia.com/market/20261222142208-19-796373/dorong-transaksi-lindungi-aset-bursa-kripto-perkuat-infrastruktur",
    "cat": "kripto",
    "poin": [
-    "PT Fortuna Integritas Mandiri memperkuat ekosistem infrastruktur aset digital melalui integrasi dengan CACI dan ICC.",
-    "Lembaga CACI bertugas menangani penyelesaian transaksi, sedangkan ICC mengelola penyimpanan dana nasabah kripto.",
-    "Direktur ICEx Rizky Indraprasto menyatakan pihak bursa berperan membantu OJK dalam mengawasi perdagangan kripto."
+    "PT Fortuna Integritas Mandiri mengintegrasikan sistem perdagangan aset digital dengan lembaga kliring dan kustodian resmi.",
+    "Integrasi melibatkan CACI untuk penyelesaian transaksi serta ICC untuk penyimpanan dana dan aset digital nasabah.",
+    "Langkah tersebut melengkapi infrastruktur bursa kripto di bawah fungsi pengaturan dan pengawasan dari pihak OJK."
    ],
-   "penting": "Penguatan infrastruktur dan kelembagaan perdagangan aset digital berpengaruh pada keamanan serta mekanisme transaksi investor kripto."
+   "penting": "Penguatan infrastruktur dan regulasi kustodian menjadi rujukan bagi investor dalam menilai tingkat keamanan ekosistem aset digital."
   },
   {
-   "title": "Antam Olah Bijih Nikel Bahan Baku Baterai Kendaraan Listrik",
-   "publisher": "detikFinance",
-   "ts": 1797953935.0,
-   "link": "https://finance.detik.com/energi/d-8810014/antam-olah-bijih-nikel-bahan-baku-baterai-kendaraan-listrik",
+   "title": "Cerita Negara Krisis Dolar, Warga Didukung Cari Emas di Kolam Lumpur",
+   "publisher": "CNBC Indonesia",
+   "ts": 1797951000.0,
+   "link": "https://www.cnbcindonesia.com/news/20261222184015-4-796479/cerita-negara-krisis-dolar-warga-didukung-cari-emas-di-kolam-lumpur",
    "cat": "komoditas",
    "poin": [
-    "PT ANTAM Tbk mengembangkan fasilitas pengolahan HPAL di Buli untuk memproduksi bahan baku baterai kendaraan listrik.",
-    "Proyek kolaborasi bersama IBC dan CBL ini memproses bijih nikel menjadi Mixed Hydroxide Precipitate.",
-    "Penjualan feronikel ANTAM periode Januari-September 2026 mencapai 13.971 TNi atau melonjak 71 persen secara tahunan."
+    "Pemerintah Malawi mengintervensi penambangan emas rakyat demi mengatasi krisis devisa yang menekan pasokan komoditas vital.",
+    "Bank Sentral Malawi telah menyerap 2.005 kilogram emas informal senilai US$240 juta dari Maret hingga November.",
+    "Kerugian negara akibat aktivitas penyelundupan emas diperkirakan menembus lebih dari US$700 juta dalam setiap tahunnya."
    ],
-   "penting": "Perkembangan proyek hilirisasi dan kinerja operasional emiten memberikan informasi mengenai ekspansi bisnis di rantai pasok industri."
+   "penting": "Intervensi bank sentral terhadap komoditas emas menunjukkan strategi pengelolaan cadangan devisa di tengah tekanan likuiditas mata uang."
   },
   {
    "title": "OJK: 55,5 Persen Korban Scam yang Dilaporkan ke IASC Perempuan",
@@ -87,11 +87,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261222205541-78-1442047/ojk-555-persen-korban-scam-yang-dilaporkan-ke-iasc-perempuan",
    "cat": "makro",
    "poin": [
-    "Otoritas Jasa Keuangan mencatat sebanyak 55,5 persen korban penipuan keuangan yang terlaporkan adalah perempuan.",
-    "Lembaga IASC menerima 780.706 pengaduan serta mendata 1.583.947 rekening terkait penipuan sejak November 2024.",
-    "Ketua Dewan Komisioner OJK Friderica Widyasari Dewi menyebutkan modus penipuan banyak memanfaatkan penawaran diskon belanja."
+    "OJK mencatat sebanyak 55,5 persen korban penipuan yang terdata di IASC merupakan perempuan.",
+    "Sistem IASC menghimpun 780.706 laporan penipuan dan mencatat 1.583.947 rekening sejak November 2024 hingga November 2026.",
+    "Modus kejahatan banyak memanfaatkan tawaran belanja daring, diskon, hingga pemalsuan akun media sosial orang terdekat."
    ],
-   "penting": "Tingkat risiko penipuan keuangan digital menjadi perhatian penting bagi kehati-hatian masyarakat dalam bertransaksi serta mengelola aset."
+   "penting": "Tingginya laporan penipuan transaksi digital menggarisbawahi pentingnya kewaspadaan investor dalam mengelola rekening dan instrumen keuangan."
   }
  ]
 }
