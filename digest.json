@@ -1,6 +1,6 @@
 {
- "t": 1798131186.8819847,
- "model": "gemini-flash-latest",
+ "t": 1798132895.6288197,
+ "model": "gemini-3.6-flash",
  "items": [
   {
    "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
    "cat": "saham",
    "poin": [
-    "Sebanyak 19 saham resmi keluar dari pencatatan BEI sepanjang tahun 2026.",
-    "Dari jumlah tersebut, 18 emiten didepak secara serempak pada 10 November 2026.",
-    "Emiten yang terdepak antara lain SRIL, COWL, DUCK, ENVY, hingga TELE."
+    "Bursa Efek Indonesia mencatat rekor penghapusan pencatatan 19 saham emiten sepanjang tahun 2026.",
+    "Sebanyak 18 emiten didelisting serempak pada 10 November 2026 dan satu emiten lainnya pada 30 Juli 2026.",
+    "Angka penghapusan emiten ini menjadi yang tertinggi dalam jangka waktu lima tahun terakhir."
    ],
-   "penting": "Aksi delisting massal menghapus likuiditas saham di bursa sehingga investor tidak dapat lagi memperdagangkannya di pasar reguler."
+   "penting": "Informasi ini relevan bagi investor untuk memantau status kelangsungan emiten dan risiko likuiditas portofolio saham mereka."
   },
   {
    "title": "Bursa Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
@@ -22,63 +22,11 @@
    "link": "https://finance.detik.com/bursa-dan-valas/d-8811753/bursa-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
    "cat": "saham",
    "poin": [
-    "BEI memperpanjang ketentuan batasan Auto Rejection Bawah perdagangan saham hingga 30 Juni 2027.",
-    "Kebijakan melalui Kep-00186/BEI/12-2026 ini mulai berlaku efektif sejak 1 Januari 2027.",
-    "Batas ARB untuk saham berharga Rp15 ke atas dipatok tetap sebesar 7%."
+    "PT Bursa Efek Indonesia memperpanjang ketentuan Auto Rejection Bawah hingga tanggal 30 Juni 2027.",
+    "Keputusan berdasarkan Surat Keputusan Direksi BEI Nomor Kep-00186/BEI/12-2026 ini mulai berlaku efektif 1 Januari 2027.",
+    "Aturan menetapkan batas simetris Auto Rejection Bawah sebesar 7 persen untuk saham berharga Rp 15 ke atas."
    ],
-   "penting": "Batasan ARB menentukan risiko penurunan harga harian maksimal bagi saham yang ditransaksikan pelaku pasar."
-  },
-  {
-   "title": "BI Tetapkan Jadwal Rapat Dewan Gubernur 2027",
-   "publisher": "detikFinance",
-   "ts": 1798102802.0,
-   "link": "https://finance.detik.com/moneter/d-8811945/bi-tetapkan-jadwal-rapat-dewan-gubernur-2027",
-   "cat": "makro",
-   "poin": [
-    "Bank Indonesia menetapkan jadwal Rapat Dewan Gubernur bulanan sepanjang tahun 2027.",
-    "Pertemuan rutin tersebut diselenggarakan setiap bulan selama dua hari berturut-turut.",
-    "RDG perdana tahun 2027 dijadwalkan berlangsung pada tanggal 19 hingga 20 Januari."
-   ],
-   "penting": "Jadwal RDG menjadi acuan pasar untuk memantau pengumuman suku bunga acuan dan arah kebijakan moneter nasional."
-  },
-  {
-   "title": "China Pertimbangkan Larangan Total Ekspor Logam Tanah Jarang",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798122600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261224200255-4-797092/china-pertimbangkan-larangan-total-ekspor-logam-tanah-jarang",
-   "cat": "global",
-   "poin": [
-    "Pemerintah China mempertimbangkan pemberlakuan larangan total terhadap ekspor komoditas logam tanah jarang.",
-    "Rencana ini dirancang sebagai tanggapan atas pembatasan cip kecerdasan buatan oleh Amerika Serikat.",
-    "Berdasarkan data IEA, China menguasai 91% produksi dunia untuk unsur tanah jarang olahan magnet."
-   ],
-   "penting": "Dinamika pasokan mineral penting memengaruhi pergerakan industri teknologi semikonduktor dan rantai pasok manufaktur global."
-  },
-  {
-   "title": "Bitcoin Terancam Masuk Tahun Kedua Kejatuhan, Siklus 4 Tahunnya Patah?",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798120200.0,
-   "link": "https://www.cnbcindonesia.com/market/20261224190543-17-797078/bitcoin-terancam-masuk-tahun-kedua-kejatuhan-siklus-4-tahunnya-patah",
-   "cat": "kripto",
-   "poin": [
-    "Bitcoin terancam mencatat kerugian tahunan dua tahun beruntun untuk pertama kali dalam sejarah.",
-    "Harga Bitcoin terkoreksi sekitar 6% pada 2025 dan jatuh hampir 50% sepanjang 2026.",
-    "Produk ETF Bitcoin mencatat arus keluar US$6,2 miliar pada November dan US$1,92 miliar Desember."
-   ],
-   "penting": "Volatilitas dan tren arus modal ETF memengaruhi pergerakan harga serta alokasi investasi pada aset kripto."
-  },
-  {
-   "title": "Pemerintah Bebaskan Pungutan Ekspor Sawit ke Uni Eropa",
-   "publisher": "CNN Indonesia",
-   "ts": 1798102460.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261224154049-537-1442696/pemerintah-bebaskan-pungutan-ekspor-sawit-ke-uni-eropa",
-   "cat": "komoditas",
-   "poin": [
-    "Pemerintah menyepakati pembebasan pungutan ekspor produk kelapa sawit menuju Uni Eropa mulai 2027.",
-    "Tarif Rp0 per metrik ton diberikan untuk kuota 1,9 juta metrik ton CPO.",
-    "Kuota produk CPKO ditetapkan 140.000 metrik ton dengan kenaikan kuota 3% setiap tahun."
-   ],
-   "penting": "Kebijakan tarif dan regulasi sertifikasi memengaruhi arus perdagangan serta biaya operasional emiten sektor kelapa sawit."
+   "penting": "Penetapan batas penurunan harga saham menentukan batasan risiko harian dan mekanisme perdagangan yang wajib diperhitungkan oleh investor."
   },
   {
    "title": "BI Beri Kemudahan Eksportir Terpilih Beli Valas di 2027",
@@ -87,11 +35,63 @@
    "link": "https://finance.detik.com/moneter/d-8812407/bi-beri-kemudahan-eksportir-terpilih-beli-valas-di-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia menyiapkan kemudahan pembelian kembali valuta asing tanpa dokumen underlying bagi eksportir terpilih.",
-    "Fasilitas ini khusus diberikan kepada eksportir yang telah menjual valas di pasar domestik.",
-    "Nilai transaksi akan dibatasi dengan nominal maksimum serta periode waktu tertentu sesuai aturan."
+    "Bank Indonesia memberikan kemudahan pembelian valuta asing tanpa dokumen underlying bagi eksportir terpilih.",
+    "Aturan baru bauran kebijakan moneter ini ditargetkan terbit pada Februari 2027 sebelum memasuki tahap implementasi.",
+    "Fasilitas ini berlaku bagi eksportir terpilih yang sebelumnya telah menjual valuta asing di pasar domestik."
    ],
-   "penting": "Kebijakan pasokan valas ini berdampak langsung pada pergerakan nilai tukar rupiah dan ketersediaan likuiditas pasar."
+   "penting": "Perubahan regulasi valuta asing ini memengaruhi pasokan Dolar AS di pasar domestik serta stabilitas pergerakan nilai tukar rupiah."
+  },
+  {
+   "title": "Ekspor Sawit ke Eropa Bebas Pungutan Lewat IEU-CEPA, Segini Kuotanya",
+   "publisher": "detikFinance",
+   "ts": 1798124420.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812545/ekspor-sawit-ke-eropa-bebas-pungutan-lewat-ieu-cepa-segini-kuotanya",
+   "cat": "global",
+   "poin": [
+    "Pemerintah membebaskan tarif pungutan ekspor minyak kelapa sawit mentah menuju Uni Eropa mulai 1 Januari 2027.",
+    "Kebijakan dalam skema IEU-CEPA menetapkan tarif Rp 0 untuk kuota 1,9 juta metrik ton CPO pada 2027.",
+    "Kuota tambahan disiapkan sebesar 140.000 metrik ton CPKO dengan kenaikan kuota 3 persen saban tahun."
+   ],
+   "penting": "Kebijakan pembebasan tarif ekspor ini berdampak pada struktur biaya dan volume penjualan emiten produsen minyak kelapa sawit."
+  },
+  {
+   "title": "Bitcoin Terancam Masuk Tahun Kedua Kejatuhan, Siklus 4 Tahunnya Patah?",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798120200.0,
+   "link": "https://www.cnbcindonesia.com/market/20261224190543-17-797078/bitcoin-terancam-masuk-tahun-kedua-kejatuhan-siklus-4-tahunnya-patah",
+   "cat": "kripto",
+   "poin": [
+    "Harga Bitcoin berpotensi mencatatkan penurunan tahunan selama dua tahun berturut-turut pada tahun 2027.",
+    "Setelah turun 6 persen pada 2025, nilai Bitcoin anjlok hampir 50 persen sepanjang tahun 2026.",
+    "Produk ETF Bitcoin di Amerika Serikat mencatat penarikan dana keluar mencapai 6,2 miliar Dolar AS pada November."
+   ],
+   "penting": "Informasi tren siklus dan arus dana institusi ini menjadi acuan analisis risiko bagi investor aset kripto."
+  },
+  {
+   "title": "Petani RI Temukan Emas 16 Kilogram di Sawah, Warga Kampung Heboh",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798091100.0,
+   "link": "https://www.cnbcindonesia.com/market/20261224102154-17-796993/petani-ri-temukan-emas-16-kilogram-di-sawah-warga-kampung-heboh",
+   "cat": "komoditas",
+   "poin": [
+    "Penemuan harta karun emas seberat 16 kilogram terjadi di Desa Wonoboyo, Klaten pada tahun 1990.",
+    "Petani bernama Cipto Suwarno menemukan artefak bersejarah tersebut saat menggali sawah di kedalaman 2,5 meter.",
+    "Artefak temuan berupa guci, perhiasan, dan koin emas murni tersebut berasal dari abad ke-9 hingga ke-10."
+   ],
+   "penting": "Berita sejarah ini memberikan wawasan mengenai rekam jejak nilai sejarah dan penggunaan emas sebagai komoditas berharga di Indonesia."
+  },
+  {
+   "title": "China Pertimbangkan Larangan Total Ekspor Logam Tanah Jarang",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798122600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261224200255-4-797092/china-pertimbangkan-larangan-total-ekspor-logam-tanah-jarang",
+   "cat": "global",
+   "poin": [
+    "Pemerintah China mempertimbangkan pembatasan hingga larangan total ekspor komoditas logam tanah jarang.",
+    "Langkah ini disiapkan sebagai balasan terhadap kebijakan Amerika Serikat membatasi akses teknologi cip kecerdasan buatan.",
+    "Data IEA mencatat China menguasai 91 persen produksi global logam tanah jarang olahan pada 2024."
+   ],
+   "penting": "Ketegangan perdagangan mineral kritis ini memengaruhi pasokan rantai industri teknologi global dan saham emiten sektor terkait."
   }
  ]
 }
