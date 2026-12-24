@@ -1,84 +1,97 @@
 {
- "t": 1798047592.7453032,
- "model": "gemini-3.6-flash",
+ "t": 1798131186.8819847,
+ "model": "gemini-flash-latest",
  "items": [
   {
-   "title": "BEI Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
+   "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
    "publisher": "CNBC Indonesia",
-   "ts": 1798040096.0,
-   "link": "https://www.cnbcindonesia.com/market/20261223223255-17-796957/bei-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
+   "ts": 1798102833.0,
+   "link": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
    "cat": "saham",
    "poin": [
-    "PT Bursa Efek Indonesia memperpanjang aturan batas penurunan harga saham otomatis hingga 30 Juni 2027.",
-    "Ketentuan batas bawah untuk kelompok harga saham 15 Rupiah ke atas tetap ditahan sebesar 7 persen.",
-    "Batas atas disesuaikan hingga 35 persen bergantung pada rentang kelompok harga saham masing-masing."
+    "Sebanyak 19 saham resmi keluar dari pencatatan BEI sepanjang tahun 2026.",
+    "Dari jumlah tersebut, 18 emiten didepak secara serempak pada 10 November 2026.",
+    "Emiten yang terdepak antara lain SRIL, COWL, DUCK, ENVY, hingga TELE."
    ],
-   "penting": "Perubahan dan perpanjangan rentang batas pergerakan harga mempengaruhi potensi risiko penurunan serta tingkat volatilitas transaksi harian investor."
+   "penting": "Aksi delisting massal menghapus likuiditas saham di bursa sehingga investor tidak dapat lagi memperdagangkannya di pasar reguler."
   },
   {
-   "title": "Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798030284.0,
-   "link": "https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk",
+   "title": "Bursa Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
+   "publisher": "detikFinance",
+   "ts": 1798095609.0,
+   "link": "https://finance.detik.com/bursa-dan-valas/d-8811753/bursa-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
    "cat": "saham",
    "poin": [
-    "PT Kustodian Sentral Efek Indonesia telah menyiapkan dana pengembalian bagi investor korban praktik manipulasi saham.",
-    "Total alokasi dana yang siap disalurkan saat ini mencapai sekitar 5 miliar hingga 6 miliar Rupiah.",
-    "Otoritas Jasa Keuangan juga mencatat total dana terkait kasus manipulasi ini bernilai 28,8 miliar Rupiah."
+    "BEI memperpanjang ketentuan batasan Auto Rejection Bawah perdagangan saham hingga 30 Juni 2027.",
+    "Kebijakan melalui Kep-00186/BEI/12-2026 ini mulai berlaku efektif sejak 1 Januari 2027.",
+    "Batas ARB untuk saham berharga Rp15 ke atas dipatok tetap sebesar 7%."
    ],
-   "penting": "Kejelasan proses pemulihan dana ini menjadi penunjuk mekanisme perlindungan hukum serta pengembalian hak bagi investor pasar modal."
+   "penting": "Batasan ARB menentukan risiko penurunan harga harian maksimal bagi saham yang ditransaksikan pelaku pasar."
   },
   {
-   "title": "GP Ansor: Indonesia Emas 2045 ditentukan ekonomi tumbuh dan SDM unggul",
-   "publisher": "Antara",
-   "ts": 1798045771.0,
-   "link": "https://www.antaranews.com/berita/5935358/gp-ansor-indonesia-emas-2045-ditentukan-ekonomi-tumbuh-dan-sdm-unggul",
+   "title": "BI Tetapkan Jadwal Rapat Dewan Gubernur 2027",
+   "publisher": "detikFinance",
+   "ts": 1798102802.0,
+   "link": "https://finance.detik.com/moneter/d-8811945/bi-tetapkan-jadwal-rapat-dewan-gubernur-2027",
    "cat": "makro",
    "poin": [
-    "Gerakan Pemuda Ansor menekankan pentingnya penguatan ekonomi dan kualitas sumber daya manusia demi pencapaian Indonesia Emas 2045.",
-    "Pengelolaan usia produktif difokuskan pada penghentian penjualan bahan mentah melalui dorongan hilirisasi produk bernilai tambah.",
-    "Ketua Umum Addin Jauharudin menyebut ancaman konflik global dapat mengganggu keteraturan rantai pasokan pangan serta energi."
+    "Bank Indonesia menetapkan jadwal Rapat Dewan Gubernur bulanan sepanjang tahun 2027.",
+    "Pertemuan rutin tersebut diselenggarakan setiap bulan selama dua hari berturut-turut.",
+    "RDG perdana tahun 2027 dijadwalkan berlangsung pada tanggal 19 hingga 20 Januari."
    ],
-   "penting": "Arah pengembangan SDM dan industri hilirisasi berdampak pada kinerja sektor manufaktur serta potensi pertumbuhan ekonomi nasional."
+   "penting": "Jadwal RDG menjadi acuan pasar untuk memantau pengumuman suku bunga acuan dan arah kebijakan moneter nasional."
   },
   {
-   "title": "Geger 73 Orang Dikarantina di Eropa, Wabah Meluas ke 3 Negara",
+   "title": "China Pertimbangkan Larangan Total Ekspor Logam Tanah Jarang",
    "publisher": "CNBC Indonesia",
-   "ts": 1798030800.0,
-   "link": "https://www.cnbcindonesia.com/news/20261223093912-4-796625/geger-73-orang-dikarantina-di-eropa-wabah-meluas-ke-3-negara",
+   "ts": 1798122600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261224200255-4-797092/china-pertimbangkan-larangan-total-ekspor-logam-tanah-jarang",
    "cat": "global",
    "poin": [
-    "Sebanyak 73 orang menjalani karantina akibat lonjakan penyebaran wabah penyakit campak di Basel, Swiss.",
-    "Kasus ini memicu pelacakan kontak yang melibatkan lebih dari 350 orang di tiga negara Eropa.",
-    "Sembilan bayi di bawah enam bulan terinfeksi, sementara tingkat vaksinasi Swiss baru mencapai 90 persen."
+    "Pemerintah China mempertimbangkan pemberlakuan larangan total terhadap ekspor komoditas logam tanah jarang.",
+    "Rencana ini dirancang sebagai tanggapan atas pembatasan cip kecerdasan buatan oleh Amerika Serikat.",
+    "Berdasarkan data IEA, China menguasai 91% produksi dunia untuk unsur tanah jarang olahan magnet."
    ],
-   "penting": "Perkembangan penyebaran penyakit menular di Eropa dapat mempengaruhi aktivitas perjalanan internasional dan industri layanan kesehatan."
+   "penting": "Dinamika pasokan mineral penting memengaruhi pergerakan industri teknologi semikonduktor dan rantai pasok manufaktur global."
   },
   {
-   "title": "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027",
+   "title": "Bitcoin Terancam Masuk Tahun Kedua Kejatuhan, Siklus 4 Tahunnya Patah?",
    "publisher": "CNBC Indonesia",
-   "ts": 1798035001.0,
-   "link": "https://www.cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
+   "ts": 1798120200.0,
+   "link": "https://www.cnbcindonesia.com/market/20261224190543-17-797078/bitcoin-terancam-masuk-tahun-kedua-kejatuhan-siklus-4-tahunnya-patah",
+   "cat": "kripto",
+   "poin": [
+    "Bitcoin terancam mencatat kerugian tahunan dua tahun beruntun untuk pertama kali dalam sejarah.",
+    "Harga Bitcoin terkoreksi sekitar 6% pada 2025 dan jatuh hampir 50% sepanjang 2026.",
+    "Produk ETF Bitcoin mencatat arus keluar US$6,2 miliar pada November dan US$1,92 miliar Desember."
+   ],
+   "penting": "Volatilitas dan tren arus modal ETF memengaruhi pergerakan harga serta alokasi investasi pada aset kripto."
+  },
+  {
+   "title": "Pemerintah Bebaskan Pungutan Ekspor Sawit ke Uni Eropa",
+   "publisher": "CNN Indonesia",
+   "ts": 1798102460.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261224154049-537-1442696/pemerintah-bebaskan-pungutan-ekspor-sawit-ke-uni-eropa",
    "cat": "komoditas",
    "poin": [
-    "Pemerintah memastikan kelanjutan penerapan program mandatori biodiesel 50 persen atau B50 pada tahun 2027 mendatang.",
-    "Pelaksanaan kebijakan energi ini memerlukan pasokan tambahan minyak sawit mentah sebanyak 3 hingga 4 juta ton.",
-    "Kebutuhan bahan FAME diperkirakan 20 juta ton dengan sokongan dana BPDP Sawit melebihi 40 triliun Rupiah."
+    "Pemerintah menyepakati pembebasan pungutan ekspor produk kelapa sawit menuju Uni Eropa mulai 2027.",
+    "Tarif Rp0 per metrik ton diberikan untuk kuota 1,9 juta metrik ton CPO.",
+    "Kuota produk CPKO ditetapkan 140.000 metrik ton dengan kenaikan kuota 3% setiap tahun."
    ],
-   "penting": "Kebijakan pasokan B50 mempengaruhi permintaan CPO domestik serta dinamika porsi ekspor emiten kelapa sawit di bursa."
+   "penting": "Kebijakan tarif dan regulasi sertifikasi memengaruhi arus perdagangan serta biaya operasional emiten sektor kelapa sawit."
   },
   {
-   "title": "Kemenko Perekonomian Komitmen 4 Aksi Cegah Korupsi Perkuat Tata Kelola",
-   "publisher": "CNN Indonesia",
-   "ts": 1798036000.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261223205739-537-1442498/kemenko-perekonomian-komitmen-4-aksi-cegah-korupsi-perkuat-tata-kelola",
+   "title": "BI Beri Kemudahan Eksportir Terpilih Beli Valas di 2027",
+   "publisher": "detikFinance",
+   "ts": 1798117223.0,
+   "link": "https://finance.detik.com/moneter/d-8812407/bi-beri-kemudahan-eksportir-terpilih-beli-valas-di-2027",
    "cat": "makro",
    "poin": [
-    "Kementerian Koordinator Bidang Perekonomian menetapkan empat aksi pencegahan korupsi strategis untuk pelaksanaan periode 2027 hingga 2028.",
-    "Kebijakan Stranas PK berbasis Peraturan Presiden Nomor 54 Tahun 2018 berfokus pada efisiensi perizinan dan penerimaan negara.",
-    "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto meluncurkan agenda ini bersama Komisi Pemberantasan Korupsi."
+    "Bank Indonesia menyiapkan kemudahan pembelian kembali valuta asing tanpa dokumen underlying bagi eksportir terpilih.",
+    "Fasilitas ini khusus diberikan kepada eksportir yang telah menjual valas di pasar domestik.",
+    "Nilai transaksi akan dibatasi dengan nominal maksimum serta periode waktu tertentu sesuai aturan."
    ],
-   "penting": "Integrasi data dan transparansi tata niaga mempengaruhi efisiensi kepabeanan serta kepastian hukum operasi bisnis perusahaan tercatat."
+   "penting": "Kebijakan pasokan valas ini berdampak langsung pada pergerakan nilai tukar rupiah dan ketersediaan likuiditas pasar."
   }
  ]
 }
