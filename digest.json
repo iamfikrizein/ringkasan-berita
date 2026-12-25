@@ -1,5 +1,5 @@
 {
- "t": 1798219202.1387622,
+ "t": 1798219681.960377,
  "model": "gemini-3.6-flash",
  "items": [
   {
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
    "cat": "saham",
    "poin": [
-    "IHSG merosot 39,99 persen ke level 5.189 pada 23 Desember 2026 setelah sempat menyentuh rekor tertinggi.",
-    "Rekor penutupan tertinggi IHSG sebelumnya tercatat pada 20 Januari 2026 di level 9.134,70.",
-    "Pelemahan dipicu aksi ambil untung serta pengumuman pembekuan perubahan indeks Indonesia oleh MSCI akibat isu transparansi."
+    "IHSG bergerak melemah drastis sepanjang tahun 2026 setelah sempat mencetak rekor tertinggi.",
+    "Indeks anjlok 39,99% ke level 5.189 pada 23 Desember 2026 dari puncaknya di 9.134,70.",
+    "Penurunan ini menghapus kapitalisasi pasar Bursa Efek Indonesia yang pada Januari sempat mencapai Rp16.434 triliun."
    ],
-   "penting": "Pergerakan drastis IHSG dan sentimen MSCI menggambarkan besarnya risiko volatilitas pasar saham domestik sepanjang tahun 2026."
+   "penting": "Pergerakan drastis IHSG ini memengaruhi tingkat volatilitas serta nilai portofolio investasi saham bagi para pelaku pasar modal."
   },
   {
    "title": "BEI Perpanjang Pemberlakuan Batas Auto Rejection Bawah Saham",
@@ -22,11 +22,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8359917/bei-perpanjang-pemberlakuan-batas-auto-rejection-bawah-saham",
    "cat": "saham",
    "poin": [
-    "BEI resmi memperpanjang ketentuan batas Auto Rejection Bawah saham yang berlaku mulai 1 Januari hingga 30 Juni 2027.",
-    "Aturan ini menetapkan batas Auto Rejection Bawah sebesar 7 persen untuk saham berharga di atas Rp15.",
-    "Bursa Efek Indonesia membantah kabar mengenai penerapan mekanisme auto rejection simetris pada awal tahun 2027."
+    "Bursa Efek Indonesia resmi memperpanjang masa perlakuan batas Auto Rejection Bawah saham.",
+    "Kebijakan batas ARB 7% ini berlaku efektif mulai 1 Januari 2027 hingga 30 Juni 2027.",
+    "Aturan berlaku untuk papan utama, pengembangan, dan ekonomi baru melalui SK Direksi Nomor Kep-00186/BEI/12-2026."
    ],
-   "penting": "Aturan batas auto rejection menentukan batasan risiko penurunan harga harian saham yang ditransaksikan oleh investor di bursa."
+   "penting": "Perpanjangan batas ARB membatasi persentase penurunan harga saham harian sehingga menjadi acuan manajemen risiko transaksi bagi investor."
   },
   {
    "title": "BI Siapkan Kemudahan Beli Valas Buat Eksportir, Berlaku Februari 2027",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261225145149-17-797197/bi-siapkan-kemudahan-beli-valas-buat-eksportir-berlaku-februari-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia menyiapkan fasilitas kemudahan pembelian kembali valuta asing tanpa dokumen pembuktian transaksi bagi eksportir terpilih.",
-    "Aturan mengenai fasilitas tersebut rencananya akan resmi diterbitkan oleh Bank Indonesia pada Februari 2027.",
-    "Pembelian kembali valas akan dibatasi berdasarkan batas nominal maksimum serta periode waktu tertentu."
+    "Bank Indonesia menyiapkan fasilitas pembebasan dokumen underlying untuk pembelian kembali valuta asing oleh eksportir terpilih.",
+    "Kebijakan transaksi valas tersebut dijadwalkan terbit pada Februari 2027 dengan pembatasan nominal serta periode tertentu.",
+    "Kemudahan ini diberikan khusus kepada para pelaku ekspor yang telah menjual valas mereka di pasar domestik."
    ],
-   "penting": "Kebijakan valas ini dapat memengaruhi ketersediaan likuiditas dolar AS dan stabilitas nilai tukar rupiah di pasar keuangan domestik."
+   "penting": "Kebijakan valas ini berdampak pada pasokan dolar di pasar domestik serta pergerakan nilai tukar rupiah yang memengaruhi instrumen investasi."
   },
   {
    "title": "Penjualan Toyota Anjlok 7,8%, Tergilas Pasar Mobil EV China",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261225161422-17-797219/penjualan-toyota-anjlok-78-tergilas-pasar-mobil-ev-china",
    "cat": "global",
    "poin": [
-    "Penjualan global Toyota Motor anjlok 7,8 persen secara tahunan menjadi 890.849 unit pada November 2026.",
-    "Penurunan penjualan merek Toyota dan Lexus di pasar China mencapai 22 persen akibat persaingan ketat kendaraan listrik lokal.",
-    "Meski penjualan melemah, perusahaan justru menaikkan proyeksi laba operasional tahunan menjadi 3,9 triliun yen."
+    "Penjualan global Toyota Motor mengalami penurunan selama 10 bulan berturut-turut hingga November 2026.",
+    "Total penjualan global Toyota tercatat turun 7,8% menjadi 890.849 unit dengan penurunan penjualan di China mencapai 22%.",
+    "Toyota tetap menaikkan estimasi laba operasional menjadi 3,9 triliun yen untuk tahun fiskal hingga Maret 2027."
    ],
-   "penting": "Perubahan kinerja Toyota mencerminkan dinamika persaingan industri otomotif global antara kendaraan konvensional hibrida dan kendaraan listrik."
+   "penting": "Kinerja Toyota mencerminkan dinamika transisi industri otomotif global menuju kendaraan listrik yang memengaruhi kinerja saham produsen kendaraan."
   },
   {
    "title": "Investor Arab Cabut dari Bisnis Kripto Keluarga Trump",
@@ -61,11 +61,11 @@
    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813363/investor-arab-cabut-dari-bisnis-kripto-keluarga-trump",
    "cat": "kripto",
    "poin": [
-    "Investor asal Uni Emirat Arab Sheikh Tahnoon melepas 49 persen sahamnya di perusahaan kripto milik keluarga Donald Trump.",
-    "Kepemilikan saham World Liberty Financial tersebut dialihkan kepada sebuah yayasan amal yang diawasi mantan senator Amerika Serikat.",
-    "Transaksinya terjadi di tengah rencana pengawasan ketat oleh Kongres AS dan setelah investasi awal senilai US$500 juta."
+    "Investor Uni Emirat Arab melepas seluruh kepemilikan saham pada bisnis kripto World Liberty Financial milik keluarga Donald Trump.",
+    "Sheikh Tahnoon bin Zayed Al Nahyan mengalihkan 49% sahamnya yang bernilai investasi awal US$500 juta ke yayasan amal.",
+    "Langkah pengalihan ini terjadi dua pekan sebelum Partai Demokrat di Kongres AS memperoleh wewenang menerbitkan surat panggilan."
    ],
-   "penting": "Keputusan divestasi ini menyoroti risiko politik dan regulasi yang melingkupi bisnis aset kripto yang terhubung dengan tokoh politik."
+   "penting": "Isu ini menggambarkan ketidakpastian regulasi serta risiko politik global yang mengelilingi bisnis aset kripto dan entitas terkait."
   },
   {
    "title": "Harta Pengusaha Sawit Ciliandra Fangiono Melonjak 21%, Tembus Rp68 T",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261225123513-17-797179/harta-pengusaha-sawit-ciliandra-fangiono-melonjak-21-tembus-rp68-t",
    "cat": "komoditas",
    "poin": [
-    "Kekayaan pengusaha sawit Ciliandra Fangiono dan keluarga melonjak 21 persen menjadi 3,7 miliar dolar AS pada 2026.",
-    "Lonjakan kekayaan hingga Rp68,08 triliun tersebut mengantarkan Ciliandra melesat ke peringkat 16 daftar orang terkaya Indonesia.",
-    "Peningkatan aset ini ditopang lonjakan harga saham First Resources di Singapura yang naik lebih dari 40 persen."
+    "Kekayaan pengusaha kelapa sawit Ciliandra Fangiono bersama keluarganya mengalami kenaikan drastis pada 2026.",
+    "Peringkat Ciliandra dalam daftar orang terkaya Indonesia versi Forbes naik 11 posisi menuju urutan ke-16.",
+    "Kenaikan nilai kekayaan tersebut didorong oleh penguatan harga saham First Resources lebih dari 40% di Bursa Singapura."
    ],
-   "penting": "Lonjakan kekayaan ini memperlihatkan dampak langsung pergerakan harga komoditas sawit global terhadap valuasi emiten dan pemiliknya."
+   "penting": "Kenaikan kekayaan ini menunjukkan korelasi langsung antara pergerakan harga saham emiten kelapa sawit dengan akumulasi nilai pemegang sahamnya."
   },
   {
    "title": "Badai Picu Chaos di AS saat Malam Natal, 1.200 Penerbangan Dibatalkan",
@@ -87,11 +87,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261225142051-4-797193/badai-picu-chaos-di-as-saat-malam-natal-1200-penerbangan-dibatalkan",
    "cat": "global",
    "poin": [
-    "Badai musim dingin ekstrem memicu pembatalan lebih dari 1.200 penerbangan di Amerika Serikat menjelang libur Natal.",
-    "Gangguan cuaca buruk tersebut juga menyebabkan penundaan perjalanan udara pada lebih dari 6.800 penerbangan domestik maupun internasional.",
-    "Insiden pesawat tergelincir dan pemadaman listrik bagi 185.000 pelanggan turut terjadi di berbagai kawasan Pantai Timur."
+    "Badai musim dingin ekstrem menyebabkan gangguan transportasi massal di Amerika Serikat saat malam Natal.",
+    "Sebanyak 1.200 penerbangan dibatalkan, 6.800 penerbangan tertunda, dan 185.000 pelanggan mengalami pemadaman listrik.",
+    "Gangguan ini berdampak pada rencana perjalanan 121,46 juta warga AS yang diperkirakan bepergian selama liburan."
    ],
-   "penting": "Gangguan transportasi massal dan infrastruktur energi saat puncak liburan berpotensi menekan operasional bisnis serta sektor penerbangan komersial."
+   "penting": "Gangguan cuaca ekstrem ini memengaruhi sektor penerbangan, logistik, dan konsumsi energi di negara dengan perekonomian terbesar di dunia."
   }
  ]
 }
