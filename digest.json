@@ -1,97 +1,97 @@
 {
- "t": 1798133443.1513555,
- "model": "gemini-3.6-flash",
+ "t": 1798217604.900256,
+ "model": "gemini-3.8-flash",
  "items": [
   {
-   "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
+   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
    "publisher": "CNBC Indonesia",
-   "ts": 1798102833.0,
-   "link": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
+   "ts": 1798189221.0,
+   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
    "cat": "saham",
    "poin": [
-    "Sebanyak 19 saham tercatat mengalami penghapusan pencatatan atau delisting dari Bursa Efek Indonesia sepanjang tahun 2026.",
-    "Sebanyak 18 emiten dikeluarkan secara serentak pada 10 November 2026, menjadikannya angka tertinggi dalam lima tahun terakhir.",
-    "Langkah pembersihan bursa ini dilakukan sesuai Peraturan Nomor I-N karena perusahaan mengalami masalah kelangsungan usaha atau suspensi 24 bulan."
+    "IHSG merosot 39,99% sepanjang 2026 dan mendarat di posisi 5.189 per 23 Desember 2026.",
+    "Indeks sempat mencatatkan rekor penutupan tertinggi sepanjang sejarah di level 9.134,70 pada 20 Januari 2026.",
+    "Pelemahan bermula dari aksi ambil untung saham berkapitalisasi besar serta pembekuan sejumlah indeks saham Indonesia oleh MSCI."
    ],
-   "penting": "Informasi ini memberi kejelasan mengenai status legalitas serta likuiditas saham emiten terkait bagi pemegang saham publik."
+   "penting": "Penurunan signifikan ini mencerminkan dinamika volatilitas pasar modal domestik serta pengaruh faktor makroekonomi terhadap pergerakan harga saham."
   },
   {
-   "title": "Bursa Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
-   "publisher": "detikFinance",
-   "ts": 1798095609.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8811753/bursa-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
+   "title": "BEI Perpanjang Pemberlakuan Batas Auto Rejection Bawah Saham",
+   "publisher": "Liputan6",
+   "ts": 1798164006.0,
+   "link": "https://www.liputan6.com/bisnis/read/8359917/bei-perpanjang-pemberlakuan-batas-auto-rejection-bawah-saham",
    "cat": "saham",
    "poin": [
-    "Bursa Efek Indonesia memperpanjang masa berlaku ketentuan batas Auto Rejection Bawah hingga 30 Juni 2027.",
-    "Kebijakan yang didukung OJK ini tertuang dalam Surat Keputusan Direksi BEI Nomor Kep-00186/BEI/12-2026 dan berlaku mulai 1 Januari 2027.",
-    "Aturan ini mempertahankan batas ARB sebesar 7 persen untuk saham kelompok harga Rp 15 ke atas."
+    "BEI memperpanjang aturan batas Auto Rejection Bawah efek saham yang berlaku mulai 1 Januari hingga 30 Juni 2027.",
+    "Perpanjangan ini ditetapkan lewat SK Direksi BEI Nomor Kep-00186/BEI/12-2026 bagi papan utama, pengembangan, dan ekonomi baru.",
+    "Batas penurunan harian ditetapkan sebesar 7% untuk kelompok saham berharga di atas Rp15 hingga melampaui Rp5.000."
    ],
-   "penting": "Penetapan batas ARB ini membatasi potensi penurunan harga maksimal saham harian dalam aktivitas perdagangan di bursa."
+   "penting": "Batasan persentase penurunan harian ini menjadi acuan teknis bagi pelaku pasar dalam mengelola batasan risiko transaksi saham."
   },
   {
-   "title": "BI Beri Kemudahan Eksportir Terpilih Beli Valas di 2027",
-   "publisher": "detikFinance",
-   "ts": 1798117223.0,
-   "link": "https://finance.detik.com/moneter/d-8812407/bi-beri-kemudahan-eksportir-terpilih-beli-valas-di-2027",
+   "title": "BI Siapkan Kemudahan Beli Valas Buat Eksportir, Berlaku Februari 2027",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798197049.0,
+   "link": "https://www.cnbcindonesia.com/market/20261225145149-17-797197/bi-siapkan-kemudahan-beli-valas-buat-eksportir-berlaku-februari-2027",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia akan memberikan kemudahan fasilitas pembelian valuta asing bagi eksportir terpilih mulai tahun 2027.",
-    "Eksportir yang telah menjual valas domestik dapat membeli kembali valas tanpa perlu menyertakan dokumen underlying transaksi.",
-    "Kebijakan moneter ini ditargetkan terbit pada Februari 2027 sebelum memasuki tahap implementasi secara bertahap."
+    "Bank Indonesia menyiapkan fasilitas kemudahan pembelian kembali valuta asing tanpa dokumen underlying transaksi bagi eksportir terpilih.",
+    "Ketentuan mengenai fasilitas transaksi valas ini dijadwalkan terbit pada Februari 2027 sebelum dilanjutkan ke tahap implementasi.",
+    "Fasilitas ini ditujukan bagi eksportir yang telah menjual valuta asing mereka di pasar domestik guna mendukung kelancaran operasional usaha."
    ],
-   "penting": "Kebijakan ini memengaruhi ketersediaan likuiditas valuta asing serta stabilitas nilai tukar rupiah di pasar keuangan domestik."
+   "penting": "Kebijakan likuiditas valas Bank Indonesia ini berdampak langsung pada dinamika pasokan mata uang asing dan stabilitas nilai tukar rupiah."
   },
   {
-   "title": "Ekspor Sawit ke Eropa Bebas Pungutan Lewat IEU-CEPA, Segini Kuotanya",
-   "publisher": "detikFinance",
-   "ts": 1798124420.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8812545/ekspor-sawit-ke-eropa-bebas-pungutan-lewat-ieu-cepa-segini-kuotanya",
+   "title": "Penjualan Toyota Anjlok 7,8%, Tergilas Pasar Mobil EV China",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798206008.0,
+   "link": "https://www.cnbcindonesia.com/market/20261225161422-17-797219/penjualan-toyota-anjlok-78-tergilas-pasar-mobil-ev-china",
    "cat": "global",
    "poin": [
-    "Pemerintah membebaskan tarif pungutan ekspor minyak kelapa sawit ke Uni Eropa mulai 1 Januari 2027.",
-    "Fasilitas tarif Rp 0 berlaku untuk kuota 1,9 juta MT CPO dan 140.000 MT CPKO pada 2027.",
-    "Keputusan hasil rapat BPDP ini menindaklanjuti Perpres 122/2026 terkait pengesahan perjanjian IEU-CEPA."
+    "Penjualan global Toyota turun 7,8% year-on-year menjadi 890.849 unit pada November 2026, mencatat pelemahan 10 bulan berturut-turut.",
+    "Penjualan merek Toyota dan Lexus di China anjlok 22% akibat persaingan ketat dengan kendaraan listrik pabrikan lokal seperti BYD.",
+    "Produsen asal Jepang ini berencana membangun pabrik di Shanghai guna memproduksi mobil listrik Lexus mulai akhir 2027."
    ],
-   "penting": "Perubahan tarif ekspor ini memengaruhi beban biaya operasional dan daya saing industri kelapa sawit di pasar Eropa."
+   "penting": "Pergeseran industri menuju kendaraan listrik memengaruhi pangsa pasar produsen otomotif global serta kinerja keuangan perusahaan di pasar internasional."
   },
   {
-   "title": "Bitcoin Terancam Masuk Tahun Kedua Kejatuhan, Siklus 4 Tahunnya Patah?",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798120200.0,
-   "link": "https://www.cnbcindonesia.com/market/20261224190543-17-797078/bitcoin-terancam-masuk-tahun-kedua-kejatuhan-siklus-4-tahunnya-patah",
+   "title": "Meneropong Prospek Pasar Kripto pada 2027",
+   "publisher": "Liputan6",
+   "ts": 1798169052.0,
+   "link": "https://www.liputan6.com/bisnis/read/8359919/meneropong-prospek-pasar-kripto-pada-2027",
    "cat": "kripto",
    "poin": [
-    "Bitcoin berpotensi mengalami penurunan harga selama dua tahun berturut-turut untuk pertama kalinya dalam sejarah.",
-    "Setelah terkoreksi 6 persen pada 2025, harga Bitcoin kembali merosot hampir 50 persen sepanjang tahun 2026.",
-    "Tren penurunan ini mematahkan siklus empat tahunan akibat melemahnya minat investor institusi dan kenaikan suku bunga."
+    "Harga Bitcoin merosot sekitar 37% dalam 30 hari dari US$73.900 ke US$46.900 pada 10 Desember 2026.",
+    "Berdasarkan data Reuters, Bitcoin terkoreksi sekitar 46% sepanjang 2026, mencatat kinerja tahunan terlemah sejak tahun 2022.",
+    "Investor merealisasikan kerugian transaksi on-chain sebesar US$67 miliar dalam sebulan serta likuidasi derivatif kuartal IV mencapai US$9,97 miliar."
    ],
-   "penting": "Dinamika harga dan arus modal ETF ini mengindikasikan perubahan pola pergerakan risiko pada pasar aset kripto global."
+   "penting": "Fluktuasi harga dan besarnya likuidasi di pasar kripto memperlihatkan sensitivitas aset digital terhadap faktor makroekonomi dan suku bunga global."
   },
   {
-   "title": "Petani RI Temukan Emas 16 Kilogram di Sawah, Warga Kampung Heboh",
+   "title": "Harta Pengusaha Sawit Ciliandra Fangiono Melonjak 21%, Tembus Rp68 T",
    "publisher": "CNBC Indonesia",
-   "ts": 1798091100.0,
-   "link": "https://www.cnbcindonesia.com/market/20261224102154-17-796993/petani-ri-temukan-emas-16-kilogram-di-sawah-warga-kampung-heboh",
+   "ts": 1798182614.0,
+   "link": "https://www.cnbcindonesia.com/market/20261225123513-17-797179/harta-pengusaha-sawit-ciliandra-fangiono-melonjak-21-tembus-rp68-t",
    "cat": "komoditas",
    "poin": [
-    "Seorang petani menemukan artefak emas murni seberat 16 kilogram di Desa Wonoboyo, Klaten, pada Oktober 1990.",
-    "Penemuan oleh Cipto Suwarno terjadi secara tidak sengaja saat menggali sawah pada kedalaman 2,5 meter.",
-    "Barang temuan terdiri dari puluhan gelang, mangkuk, guci, hingga koin emas yang berasal dari abad ke-9 hingga ke-10."
+    "Posisi Ciliandra melonjak ke peringkat ke-16 dalam daftar 50 orang terkaya Indonesia versi Forbes, naik dari posisi ke-27.",
+    "Pertumbuhan kekayaan CEO First Resources berusia 50 tahun ini ditopang reli saham perusahaannya di Singapura sebesar lebih dari 40%.",
+    "Lonjakan harga saham perkebunan tersebut didorong oleh tren kenaikan harga komoditas kelapa sawit di pasar internasional."
    ],
-   "penting": "Berita sejarah ini memberikan wawasan historis mengenai penggunaan emas sebagai komoditas dan alat transaksi pada masa kuno."
+   "penting": "Perubahan kekayaan konglomerat sektor agribisnis ini memperlihatkan korelasi langsung antara harga komoditas sawit dan valuasi saham emiten terkait."
   },
   {
-   "title": "China Pertimbangkan Larangan Total Ekspor Logam Tanah Jarang",
+   "title": "Badai Picu Chaos di AS saat Malam Natal, 1.200 Penerbangan Dibatalkan",
    "publisher": "CNBC Indonesia",
-   "ts": 1798122600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261224200255-4-797092/china-pertimbangkan-larangan-total-ekspor-logam-tanah-jarang",
+   "ts": 1798191049.0,
+   "link": "https://www.cnbcindonesia.com/news/20261225142051-4-797193/badai-picu-chaos-di-as-saat-malam-natal-1200-penerbangan-dibatalkan",
    "cat": "global",
    "poin": [
-    "Pemerintah China mempertimbangkan larangan total ekspor logam tanah jarang ke berbagai negara.",
-    "Langkah ini disiapkan sebagai balasan atas kebijakan Amerika Serikat yang membatasi akses teknologi cip kecerdasan buatan.",
-    "Data IEA mencatat China menguasai 91 persen produksi global tanah jarang olahan untuk magnet pada 2024."
+    "Badai musim dingin menyebabkan pembatalan lebih dari 1.200 penerbangan serta penundaan 6.800 jadwal di Amerika Serikat pada 24 Desember 2026.",
+    "Cuaca ekstrem ini juga memicu pemadaman aliran listrik terhadap sekitar 185.000 pelanggan di berbagai wilayah Pantai Timur AS.",
+    "Gangguan transportasi terjadi di tengah perkiraan mobilitas liburan akhir tahun yang melibatkan 121,46 juta warga Amerika Serikat."
    ],
-   "penting": "Potensi gangguan pasokan tanah jarang ini memengaruhi rantai pasok global industri semikonduktor dan manufaktur teknologi tinggi."
+   "penting": "Gangguan operasional transportasi dan pemadaman listrik akibat cuaca ekstrem dapat memengaruhi aktivitas logistik serta perputaran ekonomi musiman di AS."
   }
  ]
 }
