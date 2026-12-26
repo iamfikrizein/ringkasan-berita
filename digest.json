@@ -1,97 +1,97 @@
 {
- "t": 1798219681.960377,
+ "t": 1798300808.6246448,
  "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
+   "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
    "publisher": "CNBC Indonesia",
-   "ts": 1798189221.0,
-   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
+   "ts": 1798275601.0,
+   "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
    "cat": "saham",
    "poin": [
-    "IHSG bergerak melemah drastis sepanjang tahun 2026 setelah sempat mencetak rekor tertinggi.",
-    "Indeks anjlok 39,99% ke level 5.189 pada 23 Desember 2026 dari puncaknya di 9.134,70.",
-    "Penurunan ini menghapus kapitalisasi pasar Bursa Efek Indonesia yang pada Januari sempat mencapai Rp16.434 triliun."
+    "Lima petinggi BEI dan OJK mengundurkan diri secara serentak pasca gejolak besar pasar modal Indonesia pada 2026.",
+    "Sentimen negatif dipicu pembekuan penyesuaian indeks oleh MSCI akibat masalah transparansi data free float emiten domestik.",
+    "IHSG mengalami penurunan tajam hingga perdagangan bursa saham terpaksa dihentikan sementara pada 28 Januari 2026."
    ],
-   "penting": "Pergerakan drastis IHSG ini memengaruhi tingkat volatilitas serta nilai portofolio investasi saham bagi para pelaku pasar modal."
+   "penting": "Perubahan tata kelola dan penilaian lembaga indeks global memengaruhi persepsi serta aliran dana investor internasional di pasar saham Indonesia."
   },
   {
-   "title": "BEI Perpanjang Pemberlakuan Batas Auto Rejection Bawah Saham",
+   "title": "IHSG Rontok Hampir 40%, Begini Prospek Pasar Saham Indonesia pada 2027",
    "publisher": "Liputan6",
-   "ts": 1798164006.0,
-   "link": "https://www.liputan6.com/bisnis/read/8359917/bei-perpanjang-pemberlakuan-batas-auto-rejection-bawah-saham",
+   "ts": 1798285629.0,
+   "link": "https://www.liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027",
    "cat": "saham",
    "poin": [
-    "Bursa Efek Indonesia resmi memperpanjang masa perlakuan batas Auto Rejection Bawah saham.",
-    "Kebijakan batas ARB 7% ini berlaku efektif mulai 1 Januari 2027 hingga 30 Juni 2027.",
-    "Aturan berlaku untuk papan utama, pengembangan, dan ekonomi baru melalui SK Direksi Nomor Kep-00186/BEI/12-2026."
+    "IHSG merosot 39,99 persen ke level 5.189,20 hingga 23 Desember 2026 seiring tertekan seluruh sektor saham.",
+    "Investor asing mencatatkan aksi jual bersih saham di bursa domestik mencapai nilai Rp 106,66 triliun sepanjang 2026.",
+    "Sektor teknologi mengalami penurunan terdalam sebesar 60,91 persen, disusul infrastruktur sebesar 54,43 persen dan energi sebesar 48,67 persen."
    ],
-   "penting": "Perpanjangan batas ARB membatasi persentase penurunan harga saham harian sehingga menjadi acuan manajemen risiko transaksi bagi investor."
+   "penting": "Kinerja IHSG dan pergerakan dana asing mencerminkan kondisi risiko makroekonomi serta volatilitas pasar saham domestik."
   },
   {
-   "title": "BI Siapkan Kemudahan Beli Valas Buat Eksportir, Berlaku Februari 2027",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798197049.0,
-   "link": "https://www.cnbcindonesia.com/market/20261225145149-17-797197/bi-siapkan-kemudahan-beli-valas-buat-eksportir-berlaku-februari-2027",
+   "title": "SBY Pamer Ekonomi RI Sanggup 6% Tanpa Korbankan Demokrasi di Eranya",
+   "publisher": "CNN Indonesia",
+   "ts": 1798298723.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261226213708-532-1443221/sby-pamer-ekonomi-ri-sanggup-6-tanpa-korbankan-demokrasi-di-eranya",
    "cat": "makro",
    "poin": [
-    "Bank Indonesia menyiapkan fasilitas pembebasan dokumen underlying untuk pembelian kembali valuta asing oleh eksportir terpilih.",
-    "Kebijakan transaksi valas tersebut dijadwalkan terbit pada Februari 2027 dengan pembatasan nominal serta periode tertentu.",
-    "Kemudahan ini diberikan khusus kepada para pelaku ekspor yang telah menjual valas mereka di pasar domestik."
+    "Presiden ke-6 RI SBY membantah pandangan bahwa pertumbuhan ekonomi dan kebebasan demokrasi tidak bisa berjalan seiringan.",
+    "Selama masa kepemimpinannya dua periode, perekonomian Indonesia tercatat mampu tumbuh pada tingkat 6 persen.",
+    "Tingkat pengangguran nasional juga berhasil ditekan turun dari 11 persen menjadi sekitar 5 hingga 6 persen."
    ],
-   "penting": "Kebijakan valas ini berdampak pada pasokan dolar di pasar domestik serta pergerakan nilai tukar rupiah yang memengaruhi instrumen investasi."
+   "penting": "Pernyataan tokoh politik mengenai rekam jejak pertumbuhan ekonomi memberikan gambaran historis terkait tata kelola negara dan stabilitas."
   },
   {
-   "title": "Penjualan Toyota Anjlok 7,8%, Tergilas Pasar Mobil EV China",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798206008.0,
-   "link": "https://www.cnbcindonesia.com/market/20261225161422-17-797219/penjualan-toyota-anjlok-78-tergilas-pasar-mobil-ev-china",
+   "title": "AS dan China Perpanjang Gencatan Perang Dagang Selama 6 Bulan",
+   "publisher": "detikFinance",
+   "ts": 1798288237.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814311/as-dan-china-perpanjang-gencatan-perang-dagang-selama-6-bulan",
    "cat": "global",
    "poin": [
-    "Penjualan global Toyota Motor mengalami penurunan selama 10 bulan berturut-turut hingga November 2026.",
-    "Total penjualan global Toyota tercatat turun 7,8% menjadi 890.849 unit dengan penurunan penjualan di China mencapai 22%.",
-    "Toyota tetap menaikkan estimasi laba operasional menjadi 3,9 triliun yen untuk tahun fiskal hingga Maret 2027."
+    "Amerika Serikat dan China sepakat memperpanjang gencatan senjata perang dagang selama enam bulan hingga 10 Juli 2027.",
+    "Kesepakatan diumumkan Menteri Keuangan AS Scott Bessent untuk mengamankan rantai pasok mineral kritis dan menunda tarif baru.",
+    "Rencana Presiden Donald Trump menandatangani aturan pembatasan ekspor chip AI memicu reaksi keras dari pemerintah China."
    ],
-   "penting": "Kinerja Toyota mencerminkan dinamika transisi industri otomotif global menuju kendaraan listrik yang memengaruhi kinerja saham produsen kendaraan."
+   "penting": "Dinamika hubungan dagang AS-China memengaruhi stabilitas rantai pasok global, industri teknologi, serta pasar komoditas dunia."
   },
   {
-   "title": "Investor Arab Cabut dari Bisnis Kripto Keluarga Trump",
-   "publisher": "detikFinance",
-   "ts": 1798203616.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813363/investor-arab-cabut-dari-bisnis-kripto-keluarga-trump",
+   "title": "Bitcoin Hadapi Ujian Berat pada 2027, Ini 3 Faktor Penentunya",
+   "publisher": "Liputan6",
+   "ts": 1798278267.0,
+   "link": "https://www.liputan6.com/bisnis/read/8360276/bitcoin-hadapi-ujian-berat-pada-2027-ini-3-faktor-penentunya",
    "cat": "kripto",
    "poin": [
-    "Investor Uni Emirat Arab melepas seluruh kepemilikan saham pada bisnis kripto World Liberty Financial milik keluarga Donald Trump.",
-    "Sheikh Tahnoon bin Zayed Al Nahyan mengalihkan 49% sahamnya yang bernilai investasi awal US$500 juta ke yayasan amal.",
-    "Langkah pengalihan ini terjadi dua pekan sebelum Partai Demokrat di Kongres AS memperoleh wewenang menerbitkan surat panggilan."
+    "Pergerakan harga Bitcoin terancam mencatat kerugian tahunan berturut-turut setelah merosot hampir 50 persen sepanjang 2026.",
+    "Produk ETF Bitcoin AS mengalami arus dana keluar sebesar US$ 6,2 miliar pada November dan US$ 1,92 miliar pada Desember.",
+    "Kepala Riset Aset Digital VanEck Matt Sigel menilai volatilitas tinggi membuat minat investor institusi terhadap Bitcoin melemah."
    ],
-   "penting": "Isu ini menggambarkan ketidakpastian regulasi serta risiko politik global yang mengelilingi bisnis aset kripto dan entitas terkait."
+   "penting": "Perkembangan arus modal institusi dan dinamika siklus Bitcoin menjadi indikator penting bagi pergerakan pasar aset kripto."
   },
   {
-   "title": "Harta Pengusaha Sawit Ciliandra Fangiono Melonjak 21%, Tembus Rp68 T",
+   "title": "Gebrakan Bahlil di Awal Tahun: Pangkas Produksi Batu Bara-Nikel RI",
    "publisher": "CNBC Indonesia",
-   "ts": 1798182614.0,
-   "link": "https://www.cnbcindonesia.com/market/20261225123513-17-797179/harta-pengusaha-sawit-ciliandra-fangiono-melonjak-21-tembus-rp68-t",
+   "ts": 1798290001.0,
+   "link": "https://www.cnbcindonesia.com/news/20261226080330-4-797283/gebrakan-bahlil-di-awal-tahun-pangkas-produksi-batu-bara-nikel-ri",
    "cat": "komoditas",
    "poin": [
-    "Kekayaan pengusaha kelapa sawit Ciliandra Fangiono bersama keluarganya mengalami kenaikan drastis pada 2026.",
-    "Peringkat Ciliandra dalam daftar orang terkaya Indonesia versi Forbes naik 11 posisi menuju urutan ke-16.",
-    "Kenaikan nilai kekayaan tersebut didorong oleh penguatan harga saham First Resources lebih dari 40% di Bursa Singapura."
+    "Pemerintah memangkas kuota produksi batu bara dan nikel tahun 2026 guna menjaga pasokan pasar serta mendongkrak harga.",
+    "Target awal batu bara dipatok 600 juta ton dan nikel 260 juta ton, lebih rendah dibanding realisasi 2025.",
+    "Dirjen Minerba Tri Winarno menyatakan revisi RKAB pada Oktober 2026 menaikkan kuota batu bara menjadi 700 juta ton."
    ],
-   "penting": "Kenaikan kekayaan ini menunjukkan korelasi langsung antara pergerakan harga saham emiten kelapa sawit dengan akumulasi nilai pemegang sahamnya."
+   "penting": "Penyesuaian kuota produksi pertambangan memengaruhi tingkat pasokan komoditas, pendapatan emiten tambang, dan pemenuhan kebutuhan energi nasional."
   },
   {
-   "title": "Badai Picu Chaos di AS saat Malam Natal, 1.200 Penerbangan Dibatalkan",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798191049.0,
-   "link": "https://www.cnbcindonesia.com/news/20261225142051-4-797193/badai-picu-chaos-di-as-saat-malam-natal-1200-penerbangan-dibatalkan",
+   "title": "Durian RI Bisa Diekspor Utuh ke China",
+   "publisher": "detikFinance",
+   "ts": 1798291800.0,
+   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814516/durian-ri-bisa-diekspor-utuh-ke-china",
    "cat": "global",
    "poin": [
-    "Badai musim dingin ekstrem menyebabkan gangguan transportasi massal di Amerika Serikat saat malam Natal.",
-    "Sebanyak 1.200 penerbangan dibatalkan, 6.800 penerbangan tertunda, dan 185.000 pelanggan mengalami pemadaman listrik.",
-    "Gangguan ini berdampak pada rencana perjalanan 121,46 juta warga AS yang diperkirakan bepergian selama liburan."
+    "Indonesia resmi menandatangani protokol ekspor durian segar utuh ke China pada 14 Desember 2026 di Beijing.",
+    "Nilai ekspor produk buah beku ke China mencapai US$ 58,91 juta pada periode Januari-November 2026.",
+    "Atase Perdagangan RI Junita Syartika menyampaikan eksportir wajib memenuhi standar karantina dan registrasi kebun di GACC."
    ],
-   "penting": "Gangguan cuaca ekstrem ini memengaruhi sektor penerbangan, logistik, dan konsumsi energi di negara dengan perekonomian terbesar di dunia."
+   "penting": "Pembukaan akses pasar komoditas pertanian ke luar negeri memengaruhi volume perdagangan bilateral dan kinerja sektor agribisnis domestik."
   }
  ]
 }
