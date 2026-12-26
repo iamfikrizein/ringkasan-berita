@@ -1,5 +1,5 @@
 {
- "t": 1798300808.6246448,
+ "t": 1798302765.5796046,
  "model": "gemini-3.6-flash",
  "items": [
   {
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
    "cat": "saham",
    "poin": [
-    "Lima petinggi BEI dan OJK mengundurkan diri secara serentak pasca gejolak besar pasar modal Indonesia pada 2026.",
-    "Sentimen negatif dipicu pembekuan penyesuaian indeks oleh MSCI akibat masalah transparansi data free float emiten domestik.",
-    "IHSG mengalami penurunan tajam hingga perdagangan bursa saham terpaksa dihentikan sementara pada 28 Januari 2026."
+    "MSCI membekukan kenaikan pembobotan saham Indonesia pada 27 Januari 2026 akibat isu keterbukaan data free float.",
+    "Kebijakan lembaga indeks global tersebut memicu penghentian sementara perdagangan pasar saham domestik pada 28 Januari 2026.",
+    "Gejolak krisis kepercayaan pasar modal ini berujung pada pengunduran diri serentak lima petinggi BEI dan OJK."
    ],
-   "penting": "Perubahan tata kelola dan penilaian lembaga indeks global memengaruhi persepsi serta aliran dana investor internasional di pasar saham Indonesia."
+   "penting": "Isu kredibilitas data dan perombakan regulasi memengaruhi persepsi investor internasional serta aliran dana asing di pasar modal."
   },
   {
    "title": "IHSG Rontok Hampir 40%, Begini Prospek Pasar Saham Indonesia pada 2027",
@@ -22,11 +22,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027",
    "cat": "saham",
    "poin": [
-    "IHSG merosot 39,99 persen ke level 5.189,20 hingga 23 Desember 2026 seiring tertekan seluruh sektor saham.",
-    "Investor asing mencatatkan aksi jual bersih saham di bursa domestik mencapai nilai Rp 106,66 triliun sepanjang 2026.",
-    "Sektor teknologi mengalami penurunan terdalam sebesar 60,91 persen, disusul infrastruktur sebesar 54,43 persen dan energi sebesar 48,67 persen."
+    "Indeks Harga Saham Gabungan merosot 39,99 persen ke level 5.189,20 hingga 23 Desember 2026.",
+    "Investor asing mencatatkan aksi jual bersih saham domestik mencapai Rp106,66 triliun sepanjang tahun 2026.",
+    "Penurunan IHSG dipicu tekanan sektor teknologi sebesar 60,91 persen serta kekhawatiran kondisi makroekonomi domestik."
    ],
-   "penting": "Kinerja IHSG dan pergerakan dana asing mencerminkan kondisi risiko makroekonomi serta volatilitas pasar saham domestik."
+   "penting": "Kinerja indeks dan aksi lepas saham oleh investor asing menggambarkan tingginya risiko pasar serta kenaikan biaya modal."
   },
   {
    "title": "SBY Pamer Ekonomi RI Sanggup 6% Tanpa Korbankan Demokrasi di Eranya",
@@ -35,24 +35,24 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261226213708-532-1443221/sby-pamer-ekonomi-ri-sanggup-6-tanpa-korbankan-demokrasi-di-eranya",
    "cat": "makro",
    "poin": [
-    "Presiden ke-6 RI SBY membantah pandangan bahwa pertumbuhan ekonomi dan kebebasan demokrasi tidak bisa berjalan seiringan.",
-    "Selama masa kepemimpinannya dua periode, perekonomian Indonesia tercatat mampu tumbuh pada tingkat 6 persen.",
-    "Tingkat pengangguran nasional juga berhasil ditekan turun dari 11 persen menjadi sekitar 5 hingga 6 persen."
+    "Presiden ke-6 RI Susilo Bambang Yudhoyono membantah anggapan bahwa pertumbuhan ekonomi dan demokrasi tidak bisa berjalan seiringan.",
+    "SBY menyampaikan bahwa pertumbuhan ekonomi Indonesia mampu mencapai 6 persen selama masa kepemimpinannya.",
+    "Angka pengangguran terbuka nasional juga berhasil diturunkan dari 11 persen menjadi 5 hingga 6 persen saat itu."
    ],
-   "penting": "Pernyataan tokoh politik mengenai rekam jejak pertumbuhan ekonomi memberikan gambaran historis terkait tata kelola negara dan stabilitas."
+   "penting": "Pandangan tokoh politik mengenai hubungan stabilitas dan pertumbuhan ekonomi memberikan perspektif sejarah terkait iklim investasi nasional."
   },
   {
-   "title": "AS dan China Perpanjang Gencatan Perang Dagang Selama 6 Bulan",
-   "publisher": "detikFinance",
-   "ts": 1798288237.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814311/as-dan-china-perpanjang-gencatan-perang-dagang-selama-6-bulan",
+   "title": "China dan Korea Perang Diskon Gila-gilaan Harga Mobil Listrik di RI",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798290428.0,
+   "link": "https://www.cnbcindonesia.com/news/20261226130534-4-797310/china-dan-korea-perang-diskon-gila-gilaan-harga-mobil-listrik-di-ri",
    "cat": "global",
    "poin": [
-    "Amerika Serikat dan China sepakat memperpanjang gencatan senjata perang dagang selama enam bulan hingga 10 Juli 2027.",
-    "Kesepakatan diumumkan Menteri Keuangan AS Scott Bessent untuk mengamankan rantai pasok mineral kritis dan menunda tarif baru.",
-    "Rencana Presiden Donald Trump menandatangani aturan pembatasan ekspor chip AI memicu reaksi keras dari pemerintah China."
+    "Produsen otomotif Hyundai dan BYD menggelar diskon besar untuk penjualan mobil di Indonesia pada akhir 2026.",
+    "Hyundai memotong harga New Creta lebih dari Rp70 juta dan Stargazer Cartenz hingga Rp40 juta.",
+    "BYD memberikan potongan harga M6 DM sebesar Rp25 juta serta varian Atto 1 hingga Rp10 juta."
    ],
-   "penting": "Dinamika hubungan dagang AS-China memengaruhi stabilitas rantai pasok global, industri teknologi, serta pasar komoditas dunia."
+   "penting": "Persaingan harga antarprodusen otomotif berdampak pada tingkat adopsi kendaraan listrik dan dinamika industri manufaktur domestik."
   },
   {
    "title": "Bitcoin Hadapi Ujian Berat pada 2027, Ini 3 Faktor Penentunya",
@@ -61,11 +61,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8360276/bitcoin-hadapi-ujian-berat-pada-2027-ini-3-faktor-penentunya",
    "cat": "kripto",
    "poin": [
-    "Pergerakan harga Bitcoin terancam mencatat kerugian tahunan berturut-turut setelah merosot hampir 50 persen sepanjang 2026.",
-    "Produk ETF Bitcoin AS mengalami arus dana keluar sebesar US$ 6,2 miliar pada November dan US$ 1,92 miliar pada Desember.",
-    "Kepala Riset Aset Digital VanEck Matt Sigel menilai volatilitas tinggi membuat minat investor institusi terhadap Bitcoin melemah."
+    "Harga Bitcoin merosot hampir 50 persen sepanjang 2026 setelah sebelumnya turun sekitar 6 persen pada 2025.",
+    "Penurunan berturut-turut ini menguji keandalan pola siklus pasar empat tahunan Bitcoin menjelang tahun 2027.",
+    "Produk ETF Bitcoin AS mencatatkan penarikan dana keluar sebesar 6,2 miliar dolar AS pada November 2026."
    ],
-   "penting": "Perkembangan arus modal institusi dan dinamika siklus Bitcoin menjadi indikator penting bagi pergerakan pasar aset kripto."
+   "penting": "Pergerakan harga dan tren arus dana institusi menjadi acuan evaluasi risiko bagi investor aset kripto."
   },
   {
    "title": "Gebrakan Bahlil di Awal Tahun: Pangkas Produksi Batu Bara-Nikel RI",
@@ -74,24 +74,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261226080330-4-797283/gebrakan-bahlil-di-awal-tahun-pangkas-produksi-batu-bara-nikel-ri",
    "cat": "komoditas",
    "poin": [
-    "Pemerintah memangkas kuota produksi batu bara dan nikel tahun 2026 guna menjaga pasokan pasar serta mendongkrak harga.",
-    "Target awal batu bara dipatok 600 juta ton dan nikel 260 juta ton, lebih rendah dibanding realisasi 2025.",
-    "Dirjen Minerba Tri Winarno menyatakan revisi RKAB pada Oktober 2026 menaikkan kuota batu bara menjadi 700 juta ton."
+    "Menteri ESDM Bahlil Lahadalia memangkas kuota produksi batu bara dan nikel Indonesia pada tahun 2026.",
+    "Target produksi bijih nikel ditetapkan 290 juta ton dan batu bara sebesar 700 juta ton setelah revisi.",
+    "Realisasi produksi batu bara nasional Januari hingga Juli 2026 tercatat turun 8 juta ton per bulan."
    ],
-   "penting": "Penyesuaian kuota produksi pertambangan memengaruhi tingkat pasokan komoditas, pendapatan emiten tambang, dan pemenuhan kebutuhan energi nasional."
+   "penting": "Kebijakan pembatasan produksi komoditas energi memengaruhi pendapatan emiten tambang dan pasokan pasar komoditas global."
   },
   {
-   "title": "Durian RI Bisa Diekspor Utuh ke China",
-   "publisher": "detikFinance",
-   "ts": 1798291800.0,
-   "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814516/durian-ri-bisa-diekspor-utuh-ke-china",
-   "cat": "global",
+   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798284600.0,
+   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
+   "cat": "komoditas",
    "poin": [
-    "Indonesia resmi menandatangani protokol ekspor durian segar utuh ke China pada 14 Desember 2026 di Beijing.",
-    "Nilai ekspor produk buah beku ke China mencapai US$ 58,91 juta pada periode Januari-November 2026.",
-    "Atase Perdagangan RI Junita Syartika menyampaikan eksportir wajib memenuhi standar karantina dan registrasi kebun di GACC."
+    "Pertamina menguji penggunaan avtur berbahan minyak jelantah pada penerbangan Pelita Air rute Jakarta ke Denpasar.",
+    "Penggunaan bahan bakar ramah lingkungan hasil Kilang Cilacap ini berpotensi menekan emisi karbon hingga 80 persen.",
+    "Pertamina bekerja sama dengan Koperasi Desa Merah Putih untuk mengumpulkan pasokan minyak jelantah masyarakat."
    ],
-   "penting": "Pembukaan akses pasar komoditas pertanian ke luar negeri memengaruhi volume perdagangan bilateral dan kinerja sektor agribisnis domestik."
+   "penting": "Pengembangan bahan bakar terbarukan menentukan arah keberlanjutan bisnis emiten energi serta kesiapan menghadapi regulasi transisi hijau."
   }
  ]
 }
