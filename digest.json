@@ -1,6 +1,6 @@
 {
- "t": 1798390789.715105,
- "model": "gemini-3.6-flash",
+ "t": 1798391361.6069825,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Geliat Bursa RI 2026 Meredup, Transaksi Saham Makin Sepi",
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20261226195425-17-797414/geliat-bursa-ri-2026-meredup-transaksi-saham-makin-sepi",
    "cat": "saham",
    "poin": [
-    "Aktivitas perdagangan pasar saham Indonesia mengalami penurunan signifikan sepanjang tahun 2026.",
-    "Nilai transaksi harian IHSG sempat merosot ke angka Rp6,24 triliun pada 8 Desember 2026.",
-    "Rata-rata nilai transaksi harian kuartal III-2026 tercatat sebesar Rp14,99 triliun, anjlok 22,11% secara tahunan."
+    "Aktivitas transaksi saham di bursa Indonesia meredup sepanjang 2026 akibat lesunya aliran dana pemodal domestik.",
+    "Nilai transaksi harian bursa sempat menyentuh level terendah lima tahun pada 8 Desember 2026, yakni Rp6,24 triliun.",
+    "Tekanan bursa dipicu ketidakpastian global, penjualan oleh investor asing, serta persoalan kepercayaan dan transparansi kepemilikan saham."
    ],
-   "penting": "Penurunan likuiditas transaksi dan partisipasi investor mempengaruhi dinamika pergerakan harga serta efisiensi perdagangan di bursa."
+   "penting": "Penurunan likuiditas dan nilai transaksi harian bursa memengaruhi kemudahan investor dalam memperjualbelikan saham di pasar modal."
   },
   {
    "title": "Kepemilikan Saham AVIA di Dextone Meningkat Jadi 37,5%",
@@ -22,11 +22,11 @@
    "link": "https://www.liputan6.com/bisnis/read/8360786/kepemilikan-saham-avia-di-dextone-meningkat-jadi-375",
    "cat": "saham",
    "poin": [
-    "PT Avia Avian Tbk menambah modal sebesar Rp553,36 miliar pada PT Dextone Lemindo.",
-    "Aksi korporasi lewat penerbitan saham baru tersebut menaikkan porsi kepemilikan AVIA dari 16,67% menjadi 37,5%.",
-    "Sebelumnya, AVIA mengantongi pendapatan dividen interim sebesar Rp5 miliar dari Dextone pada November 2026."
+    "PT Avia Avian Tbk menambah penyertaan modal sebesar Rp553,36 miliar ke PT Dextone Lemindo lewat saham baru.",
+    "Aksi korporasi tersebut menaikkan porsi kepemilikan saham AVIA di produsen perekat Dextone dari 16,67% menjadi 37,5%.",
+    "Investasi ini bertujuan mengoptimalkan sinergi operasional dan memperluas distribusi produk Dextone melalui jaringan milik AVIA."
    ],
-   "penting": "Aksi penambahan kepemilikan saham ini memengaruhi struktur portofolio investasi emiten serta potensi kontribusi pendapatan anak usahanya."
+   "penting": "Aksi penambahan kepemilikan saham ini memengaruhi portofolio investasi serta struktur pendapatan dividen emiten AVIA ke depan."
   },
   {
    "title": "Rupiah Berpeluang Pulih Bertahap pada 2027, Ini Katalisnya",
@@ -35,11 +35,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tqp3ud423/rupiah-berpeluang-pulih-bertahap-pada-2027-ini-katalisnya",
    "cat": "makro",
    "poin": [
-    "Nilai tukar rupiah dan pasar keuangan Indonesia diproyeksikan berpeluang pulih secara bertahap pada tahun 2027.",
-    "Penurunan imbal hasil obligasi AS serta disiplin APBN menjadi faktor pendorong utama pemulihan tersebut.",
-    "Bank Indonesia telah menaikkan suku bunga acuan BI-Rate sebesar 150 basis poin menjadi 6,25% sepanjang 2026."
+    "Nilai tukar rupiah dan pasar keuangan Indonesia diproyeksikan Indef berpeluang pulih secara bertahap pada 2027.",
+    "Katalis pemulihan berasal dari penurunan imbal hasil obligasi AS serta penerapan disiplin anggaran belanja negara.",
+    "Sepanjang Januari hingga November 2026, investor asing mencatatkan jual bersih saham senilai Rp100,68 triliun."
    ],
-   "penting": "Prospek pemulihan rupiah dan arah suku bunga acuan mempengaruhi arus modal asing serta stabilitas instrumen investasi domestik."
+   "penting": "Arah pergerakan rupiah dan suku bunga acuan berdampak langsung pada aliran modal asing serta valuasi instrumen investasi."
   },
   {
    "title": "Berdayakan UMKM, BRI Dukung Acuksae Bawa Wastra Nusantara ke AS",
@@ -48,11 +48,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261227201349-625-1443430/berdayakan-umkm-bri-dukung-acuksae-bawa-wastra-nusantara-ke-as",
    "cat": "global",
    "poin": [
-    "Pelaku UMKM fesyen asal Bandung bernama Acuksae berhasil menembus pasar ekspor hingga Amerika Serikat.",
-    "Usaha ini berkembang setelah mengikuti inkubasi Rumah BUMN BRI Bandung serta memanfaatkan fasilitas Kredit Usaha Rakyat.",
-    "Acuksae mengolah kain tradisional dengan prinsip zero waste dan membagikan keterampilannya melalui workshop pemberdayaan masyarakat."
+    "UMKM fesyen etnik asal Bandung, Acuksae, berhasil memperluas jangkauan pemasarannya hingga menembus pasar Amerika Serikat.",
+    "Perkembangan bisnis tersebut dicapai melalui pembinaan Rumah BUMN BRI Bandung serta pemanfaatan fasilitas Kredit Usaha Rakyat.",
+    "Acuksae memproduksi pakaian berbahan wastra lokal dengan menerapkan prinsip pengolahan limbah kain perca minim sampah."
    ],
-   "penting": "Efektivitas program penyaluran kredit dan pendampingan UMKM menjadi indikator kinerja penyaluran pembiayaan sektor perbankan."
+   "penting": "Penyaluran pembiayaan dan pendampingan UMKM mencerminkan realisasi fungsi intermediasi perbankan bagi sektor usaha produktif."
   },
   {
    "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
@@ -61,11 +61,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
    "cat": "komoditas",
    "poin": [
-    "Bareskrim Polri mengusut dugaan tindak pidana pencucian uang hasil penambangan emas ilegal di Jawa Timur.",
-    "Nilai transaksi jual beli emas dari tambang tanpa izin tersebut mencapai Rp25,8 triliun pada 2019-2025.",
-    "Penyidik menggeledah Toko Emas Semar serta beberapa perusahaan pemurnian emas di wilayah Surabaya dan Sidoarjo."
+    "Bareskrim Polri mengusut dugaan tindak pidana pencucian uang dari hasil penambangan emas ilegal periode 2019 hingga 2025.",
+    "Data PPATK menunjukkan akumulasi nilai transaksi jual beli emas ilegal dalam kasus tersebut mencapai Rp25,8 triliun.",
+    "Penyidik menggeledah beberapa lokasi toko serta pemurnian emas di wilayah Nganjuk, Surabaya, dan Sidoarjo."
    ],
-   "penting": "Penegakan hukum terhadap transaksi komoditas ilegal berdampak pada tata kelola industri pertambangan serta integritas perdagangan emas."
+   "penting": "Penegakan hukum terhadap transaksi komoditas ilegal menjadi perhatian pasar terkait tata kelola dan kepatuhan industri logam mulia."
   },
   {
    "title": "Heboh 10 Perusahaan Besar Kelapa Sawit Manipulasi Ekspor",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261226175117-4-797390/heboh-10-perusahaan-besar-kelapa-sawit-manipulasi-ekspor",
    "cat": "komoditas",
    "poin": [
-    "Mantan Menkeu Purbaya Yudhi Sadewa mengungkap dugaan manipulasi ekspor oleh 10 perusahaan minyak kelapa sawit.",
-    "Dugaan pelanggaran hukum tersebut mencakup praktik transaksi under-invoicing dan transfer pricing pada industri CPO.",
-    "GAPKI menyatakan dukungan terhadap proses hukum dan tidak akan melindungi anggotanya jika terbukti bersalah."
+    "Sepuluh perusahaan kelapa sawit besar terseret isu dugaan manipulasi harga ekspor dan transaksi transfer pricing.",
+    "Ketua Umum GAPKI Eddy Martono menyatakan mendukung penuh proses penegakan hukum bagi pihak yang terbukti bersalah.",
+    "GAPKI menjelaskan arus devisa ekspor sawit telah dimonitor ketat oleh Bank Indonesia melalui mekanisme pelaporan sistematis."
    ],
-   "penting": "Dugaan pelanggaran administrasi ekspor komoditas utama dapat memengaruhi kepatuhan perpajakan serta reputasi emiten sektor kelapa sawit."
+   "penting": "Isu transparansi tata kelola ekspor komoditas memengaruhi sentimen investor terhadap emiten di sektor minyak kelapa sawit."
   }
  ]
 }
