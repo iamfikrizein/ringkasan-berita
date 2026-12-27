@@ -1,97 +1,84 @@
 {
- "t": 1798303315.6006467,
- "model": "gemini-flash-latest",
+ "t": 1798389778.3028002,
+ "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
+   "title": "Bursa Kripto Coinbase Diretas, Dana Rp 1,59 T Diduga Raib",
+   "publisher": "detikFinance",
+   "ts": 1798383605.0,
+   "link": "https://finance.detik.com/fintech/d-8815879/bursa-kripto-coinbase-diretas-dana-rp-1-59-t-diduga-raib",
+   "cat": "saham",
+   "poin": [
+    "Bursa kripto Coinbase mengalami pembobolan sistem pada 25 Desember 2026 akibat celah pemrosesan setoran.",
+    "Peretas diduga menarik dana perusahaan hingga 86,4 juta dolar AS atau sekitar Rp1,59 triliun.",
+    "Kepala Keamanan Coinbase Jeff Lunglhofer menyatakan celah sistem tersebut kini telah diperbaiki pihak perusahaan."
+   ],
+   "penting": "Insiden keamanan bursa kripto dapat memengaruhi kepercayaan investor terhadap stabilitas platform perdagangan aset digital."
+  },
+  {
+   "title": "Geliat Bursa RI 2026 Meredup, Transaksi Saham Makin Sepi",
    "publisher": "CNBC Indonesia",
-   "ts": 1798275601.0,
-   "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
+   "ts": 1798362027.0,
+   "link": "https://www.cnbcindonesia.com/market/20261226195425-17-797414/geliat-bursa-ri-2026-meredup-transaksi-saham-makin-sepi",
    "cat": "saham",
    "poin": [
-    "MSCI menyoroti transparansi struktur kepemilikan saham serta keandalan data free float emiten di pasar modal Indonesia.",
-    "Lembaga indeks global tersebut membekukan penambahan Foreign Inclusion Factor, Number of Shares, dan penambahan saham RI ke indeksnya.",
-    "Sentimen negatif tersebut memicu tekanan jual hebat hingga terjadi trading halt di Bursa Efek Indonesia pada 28 Januari 2026."
+    "Aktivitas perdagangan saham di Bursa Efek Indonesia mengalami penurunan signifikan sepanjang tahun 2026.",
+    "Nilai transaksi harian sempat menyentuh Rp6,24 triliun pada 8 Desember 2026, terendah dalam lima tahun.",
+    "Lesunya transaksi disebabkan oleh ketidakpastian global, aksi jual investor asing, serta menurunnya aktivitas investor domestik."
    ],
-   "penting": "Sorotan indeks global dan perombakan otoritas mempengaruhi kepercayaan pemodal asing serta likuiditas perdagangan saham di bursa domestik."
+   "penting": "Penurunan likuiditas transaksi bursa memengaruhi kemudahan investor dalam memperdagangkan saham dan pergerakan Indeks Harga Saham Gabungan."
   },
   {
-   "title": "IHSG Rontok Hampir 40%, Begini Prospek Pasar Saham Indonesia pada 2027",
-   "publisher": "Liputan6",
-   "ts": 1798285629.0,
-   "link": "https://www.liputan6.com/bisnis/read/8360300/ihsg-rontok-hampir-40-begini-prospek-pasar-saham-indonesia-pada-2027",
-   "cat": "saham",
-   "poin": [
-    "IHSG terperosok 39,99 persen ke level 5.189,20 secara tahun berjalan hingga 23 Desember 2026.",
-    "Aksi jual bersih pemodal asing di pasar saham tercatat mencapai angka Rp106,66 triliun sepanjang tahun 2026.",
-    "Sektor teknologi mencatat kemerosotan terbesar hingga 60,91 persen, disusul infrastruktur 54,43 persen dan energi 48,67 persen."
-   ],
-   "penting": "Pelemahan indeks dan tingginya arus keluar dana asing merefleksikan peningkatan risiko makroekonomi serta volatilitas pasar modal Indonesia."
-  },
-  {
-   "title": "SBY Pamer Ekonomi RI Sanggup 6% Tanpa Korbankan Demokrasi di Eranya",
-   "publisher": "CNN Indonesia",
-   "ts": 1798298723.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261226213708-532-1443221/sby-pamer-ekonomi-ri-sanggup-6-tanpa-korbankan-demokrasi-di-eranya",
+   "title": "Konser BTS di Jakarta Diprediksi Hasilkan Perputaran Ekonomi Rp900 Miliar",
+   "publisher": "detikFinance",
+   "ts": 1798379489.0,
+   "link": "https://finance.detik.com/foto-bisnis/d-8815986/konser-bts-di-jakarta-diprediksi-hasilkan-perputaran-ekonomi-rp900-miliar",
    "cat": "makro",
    "poin": [
-    "Presiden ke-6 RI Susilo Bambang Yudhoyono menyebut pertentangan antara demokrasi dan pertumbuhan ekonomi hanyalah sebuah mitos.",
-    "SBY mengklaim ekonomi mampu tumbuh 6 persen pada masa kepemimpinannya tanpa harus mengorbankan ruang kebebasan berdemokrasi.",
-    "Tingkat pengangguran terbuka berhasil dipangkas dari level 11 persen menjadi 5 hingga 6 persen saat itu."
+    "Konser grup musik BTS di Gelora Bung Karno Jakarta berlangsung selama tiga hari berturut-turut.",
+    "Acara tersebut diprediksi menghasilkan nilai perputaran ekonomi mencapai Rp900 miliar di kawasan Jakarta.",
+    "Proyeksi angka perputaran ekonomi ini disampaikan langsung oleh Gubernur DKI Jakarta Pramono Anung Wibowo."
    ],
-   "penting": "Pernyataan tokoh negara mengenai stabilitas politik dan demokrasi memberikan konteks historis terkait iklim investasi jangka panjang."
+   "penting": "Kegiatan hiburan berskala besar memicu perputaran uang yang memengaruhi kinerja aktivitas bisnis ritel dan ekonomi daerah."
   },
   {
-   "title": "China dan Korea Perang Diskon Gila-gilaan Harga Mobil Listrik di RI",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798290428.0,
-   "link": "https://www.cnbcindonesia.com/news/20261226130534-4-797310/china-dan-korea-perang-diskon-gila-gilaan-harga-mobil-listrik-di-ri",
+   "title": "Berdayakan UMKM, BRI Dukung Acuksae Bawa Wastra Nusantara ke AS",
+   "publisher": "CNN Indonesia",
+   "ts": 1798379030.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261227201349-625-1443430/berdayakan-umkm-bri-dukung-acuksae-bawa-wastra-nusantara-ke-as",
    "cat": "global",
    "poin": [
-    "Produsen otomotif Hyundai dan BYD menggelar diskon besar mobil listrik di Indonesia menjelang akhir tahun 2026.",
-    "Hyundai memberikan potongan harga hingga Rp40 jutaan untuk Stargazer Cartenz serta diskon melebihi Rp70 juta pada New Creta.",
-    "BYD menawarkan pemotongan harga Rp25 juta untuk M6 DM, Rp15 juta versi M6 EV, dan Rp10 juta model Atto 1."
+    "Pelaku UMKM fesyen asal Bandung, Acuksae, berhasil memperluas jangkauan pemasaran produk hingga ke Amerika Serikat.",
+    "Usaha ini memanfaatkan fasilitas Kredit Usaha Rakyat serta program pembinaan dari Rumah BUMN BRI Bandung.",
+    "Corporate Secretary BRI Dhanny menyatakan pendampingan berkelanjutan membantu pelaku usaha meningkatkan kapasitas serta akses pasar."
    ],
-   "penting": "Perang harga antarprodusen kendaraan listrik mempengaruhi margin profitabilitas industri otomotif serta dinamika adopsi pasar domestik."
+   "penting": "Dukungan pembiayaan perbankan pada sektor UMKM mencerminkan peran penyaluran kredit terhadap ekspansi bisnis dan pemberdayaan masyarakat."
   },
   {
-   "title": "Bitcoin Hadapi Ujian Berat pada 2027, Ini 3 Faktor Penentunya",
-   "publisher": "Liputan6",
-   "ts": 1798278267.0,
-   "link": "https://www.liputan6.com/bisnis/read/8360276/bitcoin-hadapi-ujian-berat-pada-2027-ini-3-faktor-penentunya",
-   "cat": "kripto",
-   "poin": [
-    "Harga Bitcoin anjlok nyaris 50 persen sepanjang 2026 setelah sebelumnya terkoreksi 6 persen pada 2025.",
-    "Penurunan berturut-turut ini memunculkan keraguan pasar terhadap konsistensi siklus kenaikan empat tahunan pasca-halving pada 2027.",
-    "ETF Bitcoin di AS berbalik mencatat arus keluar 6,2 miliar dolar AS pada November dan 1,92 miliar dolar AS Desember."
-   ],
-   "penting": "Penyusutan likuiditas institusi dan koreksi tajam harga Bitcoin memberikan gambaran tingkat risiko di pasar aset kripto."
-  },
-  {
-   "title": "Gebrakan Bahlil di Awal Tahun: Pangkas Produksi Batu Bara-Nikel RI",
+   "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
    "publisher": "CNBC Indonesia",
-   "ts": 1798290001.0,
-   "link": "https://www.cnbcindonesia.com/news/20261226080330-4-797283/gebrakan-bahlil-di-awal-tahun-pangkas-produksi-batu-bara-nikel-ri",
+   "ts": 1798380000.0,
+   "link": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
    "cat": "komoditas",
    "poin": [
-    "Pemerintah melalui Menteri Bahlil Lahadalia memangkas kuota produksi batu bara dan bijih nikel dalam RKAB 2026.",
-    "Target produksi awal batu bara dipangkas 26 persen menjadi 600 juta ton, sementara nikel turun 31 persen ke 260 juta ton.",
-    "Revisi kuota kemudian dinaikkan kembali menjadi 700 juta ton batu bara dan 290 juta ton nikel."
+    "Bareskrim Polri mengusut dugaan tindak pidana pencucian uang hasil pertambangan emas ilegal di Jawa Timur.",
+    "Data PPATK mencatat total transaksi jual beli emas ilegal tersebut mencapai Rp25,8 triliun periode 2019-2025.",
+    "Dirtipideksus Bareskrim Polri Brigjen Ade Safri Simanjuntak menegaskan tindakan hukum dilakukan terhadap penampung emas ilegal."
    ],
-   "penting": "Intervensi kuota produksi tambang oleh pemerintah berpengaruh langsung pada volume penjualan dan pendapatan emiten komoditas energi."
+   "penting": "Penegakan hukum kasus pencucian uang di industri komoditas memengaruhi kepatuhan hukum dan kredibilitas pasar emas nasional."
   },
   {
-   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
+   "title": "Heboh 10 Perusahaan Besar Kelapa Sawit Manipulasi Ekspor",
    "publisher": "CNBC Indonesia",
-   "ts": 1798284600.0,
-   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
+   "ts": 1798369200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261226175117-4-797390/heboh-10-perusahaan-besar-kelapa-sawit-manipulasi-ekspor",
    "cat": "komoditas",
    "poin": [
-    "Pertamina menguji coba avtur ramah lingkungan berbahan 1,5 persen minyak jelantah pada Pelita Air rute Jakarta-Denpasar.",
-    "Bahan bakar SAF bersertifikasi ISCC CORSIA yang diproduksi di Kilang Cilacap ini berpotensi mereduksi emisi karbon hingga 80 persen.",
-    "Pasokan bahan baku diamankan melalui pengumpulan jelantah di SPBU serta kemitraan bersama Koperasi Desa Merah Putih."
+    "Sepuluh perusahaan besar minyak kelapa sawit diduga melakukan manipulasi ekspor melalui under-invoicing dan transfer pricing.",
+    "Ketua Umum GAPKI Eddy Martono menyatakan mendukung proses hukum dan tidak melindungi anggota yang terbukti melanggar.",
+    "GAPKI memastikan sistem pemantauan devisa hasil ekspor oleh Bank Indonesia selama ini berjalan dengan ketat."
    ],
-   "penting": "Pengembangan bahan bakar ramah lingkungan menjadi faktor yang mempengaruhi pemenuhan standar keberlanjutan dan operasional sektor transportasi udara."
+   "penting": "Dugaan pelanggaran tata kelola ekspor komoditas dapat berdampak pada kepatuhan emiten serta stabilitas regulasi industri sawit."
   }
  ]
 }
