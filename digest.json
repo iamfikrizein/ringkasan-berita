@@ -1,84 +1,84 @@
 {
- "t": 1798391361.6069825,
- "model": "gemini-flash-latest",
+ "t": 1798489252.3398883,
+ "model": "gemini-3.8-flash",
  "items": [
   {
-   "title": "Geliat Bursa RI 2026 Meredup, Transaksi Saham Makin Sepi",
+   "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
    "publisher": "CNBC Indonesia",
-   "ts": 1798362027.0,
-   "link": "https://www.cnbcindonesia.com/market/20261226195425-17-797414/geliat-bursa-ri-2026-meredup-transaksi-saham-makin-sepi",
+   "ts": 1798470000.0,
+   "link": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
    "cat": "saham",
    "poin": [
-    "Aktivitas transaksi saham di bursa Indonesia meredup sepanjang 2026 akibat lesunya aliran dana pemodal domestik.",
-    "Nilai transaksi harian bursa sempat menyentuh level terendah lima tahun pada 8 Desember 2026, yakni Rp6,24 triliun.",
-    "Tekanan bursa dipicu ketidakpastian global, penjualan oleh investor asing, serta persoalan kepercayaan dan transparansi kepemilikan saham."
+    "Mantan Menteri Turki Fatma Betul Sayan Kaya ditahan atas dugaan manipulasi pasar modal dan pencucian uang.",
+    "Kaya dituduh meraup keuntungan 2,17 miliar lira atau Rp783,1 miliar dari transaksi saham sebelum pasar bergejolak.",
+    "Modal awal investasi tersebut bernilai 163 juta lira atau sekitar Rp58,8 miliar pada emiten galangan kapal Ozata Denizcilik."
    ],
-   "penting": "Penurunan likuiditas dan nilai transaksi harian bursa memengaruhi kemudahan investor dalam memperjualbelikan saham di pasar modal."
+   "penting": "Kasus manipulasi saham dan perdagangan orang dalam berpotensi memicu krisis likuiditas serta memengaruhi kepercayaan investor terhadap integritas pasar modal."
   },
   {
-   "title": "Kepemilikan Saham AVIA di Dextone Meningkat Jadi 37,5%",
-   "publisher": "Liputan6",
-   "ts": 1798380031.0,
-   "link": "https://www.liputan6.com/bisnis/read/8360786/kepemilikan-saham-avia-di-dextone-meningkat-jadi-375",
+   "title": "IHSG Ditutup di Zona Merah, Turun 0,30%",
+   "publisher": "detikFinance",
+   "ts": 1798450732.0,
+   "link": "https://finance.detik.com/bursa-dan-valas/d-8817116/ihsg-ditutup-di-zona-merah-turun-0-30",
    "cat": "saham",
    "poin": [
-    "PT Avia Avian Tbk menambah penyertaan modal sebesar Rp553,36 miliar ke PT Dextone Lemindo lewat saham baru.",
-    "Aksi korporasi tersebut menaikkan porsi kepemilikan saham AVIA di produsen perekat Dextone dari 16,67% menjadi 37,5%.",
-    "Investasi ini bertujuan mengoptimalkan sinergi operasional dan memperluas distribusi produk Dextone melalui jaringan milik AVIA."
+    "Indeks Harga Saham Gabungan ditutup melemah 0,30 persen ke level 5.173,86 pada perdagangan Senin.",
+    "Nilai transaksi harian bursa mencapai Rp8,78 triliun dengan volume perdagangan tercatat sebanyak 17,52 miliar saham.",
+    "Pelemahan indeks diiringi koreksi 503 saham, sementara 194 saham menguat dan 141 saham bergerak stagnan."
    ],
-   "penting": "Aksi penambahan kepemilikan saham ini memengaruhi portofolio investasi serta struktur pendapatan dividen emiten AVIA ke depan."
+   "penting": "Penurunan IHSG dan dominasi saham yang melemah mencerminkan dinamika likuiditas serta sentimen pergerakan modal harian di bursa domestik."
   },
   {
-   "title": "Rupiah Berpeluang Pulih Bertahap pada 2027, Ini Katalisnya",
-   "publisher": "Republika",
-   "ts": 1798360501.0,
-   "link": "https://ekonomi.republika.co.id/berita/tqp3ud423/rupiah-berpeluang-pulih-bertahap-pada-2027-ini-katalisnya",
+   "title": "11 Update AS Bom Kuba: Respons Rusia dan Komunis Dunia ke Dolar Perkasa",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798470600.0,
+   "link": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
    "cat": "makro",
    "poin": [
-    "Nilai tukar rupiah dan pasar keuangan Indonesia diproyeksikan Indef berpeluang pulih secara bertahap pada 2027.",
-    "Katalis pemulihan berasal dari penurunan imbal hasil obligasi AS serta penerapan disiplin anggaran belanja negara.",
-    "Sepanjang Januari hingga November 2026, investor asing mencatatkan jual bersih saham senilai Rp100,68 triliun."
+    "Militer Amerika Serikat melancarkan serangan udara presisi ke fasilitas galangan kapal angkatan laut di Havana, Kuba.",
+    "Jet tempur siluman F-35 dilaporkan menjatuhkan 32 bom berpemandu untuk melumpuhkan program drone serta rudal Kuba.",
+    "Presiden Donald Trump mengonfirmasi serangan tersebut dan memperingatkan potensi tindakan militer lanjutan bila ada perlawanan."
    ],
-   "penting": "Arah pergerakan rupiah dan suku bunga acuan berdampak langsung pada aliran modal asing serta valuasi instrumen investasi."
+   "penting": "Eskalasi konflik militer dan geopolitik global dapat memengaruhi stabilitas pasar keuangan serta pergerakan nilai tukar mata uang dunia."
   },
   {
-   "title": "Berdayakan UMKM, BRI Dukung Acuksae Bawa Wastra Nusantara ke AS",
+   "title": "Layanan Digital Standard Chartered Kembali Eror di 3 Negara Asia",
    "publisher": "CNN Indonesia",
-   "ts": 1798379030.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261227201349-625-1443430/berdayakan-umkm-bri-dukung-acuksae-bawa-wastra-nusantara-ke-as",
+   "ts": 1798466252.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261228200221-78-1443841/layanan-digital-standard-chartered-kembali-eror-di-3-negara-asia",
    "cat": "global",
    "poin": [
-    "UMKM fesyen etnik asal Bandung, Acuksae, berhasil memperluas jangkauan pemasarannya hingga menembus pasar Amerika Serikat.",
-    "Perkembangan bisnis tersebut dicapai melalui pembinaan Rumah BUMN BRI Bandung serta pemanfaatan fasilitas Kredit Usaha Rakyat.",
-    "Acuksae memproduksi pakaian berbahan wastra lokal dengan menerapkan prinsip pengolahan limbah kain perca minim sampah."
+    "Layanan perbankan digital Standard Chartered Plc kembali mengalami gangguan operasional di Singapura, Hong Kong, dan Malaysia.",
+    "Pihak bank mengonfirmasi kendala teknis tersebut bukan disebabkan oleh masalah keamanan siber.",
+    "Gangguan ini terjadi setelah pemadaman sistem digital sempat melanda sejumlah negara selama 45 jam pada awal Desember."
    ],
-   "penting": "Penyaluran pembiayaan dan pendampingan UMKM mencerminkan realisasi fungsi intermediasi perbankan bagi sektor usaha produktif."
+   "penting": "Gangguan sistem perbankan digital menjadi indikator penting dalam mengevaluasi risiko operasional dan keandalan infrastruktur teknologi institusi keuangan."
   },
   {
-   "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
+   "title": "Harta Karun Emas 1,3 Juta Ons Ditemukan, Ini Lokasinya",
    "publisher": "CNBC Indonesia",
-   "ts": 1798380000.0,
-   "link": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
+   "ts": 1798468800.0,
+   "link": "https://www.cnbcindonesia.com/news/20261228171127-4-797851/harta-karun-emas-13-juta-ons-ditemukan-ini-lokasinya",
    "cat": "komoditas",
    "poin": [
-    "Bareskrim Polri mengusut dugaan tindak pidana pencucian uang dari hasil penambangan emas ilegal periode 2019 hingga 2025.",
-    "Data PPATK menunjukkan akumulasi nilai transaksi jual beli emas ilegal dalam kasus tersebut mencapai Rp25,8 triliun.",
-    "Penyidik menggeledah beberapa lokasi toko serta pemurnian emas di wilayah Nganjuk, Surabaya, dan Sidoarjo."
+    "Endeavour Mining mengumumkan penemuan cadangan sumber daya emas baru sebesar 1,3 juta ons di Burkina Faso.",
+    "Temuan di deposit Vindaloo Deeps tersebut meningkatkan basis sumber daya tambang Hounde sebesar 50 persen.",
+    "Batuan pada deposit baru tersebut memiliki kadar emas rata-rata 4,25 gram per ton."
    ],
-   "penting": "Penegakan hukum terhadap transaksi komoditas ilegal menjadi perhatian pasar terkait tata kelola dan kepatuhan industri logam mulia."
+   "penting": "Penemuan cadangan mineral baru berbiaya rendah memengaruhi estimasi umur tambang serta valuasi fundamental bagi emiten produsen komoditas emas."
   },
   {
-   "title": "Heboh 10 Perusahaan Besar Kelapa Sawit Manipulasi Ekspor",
+   "title": "Prabowo Resmikan Mulainya Pembangunan Proyek Rp385 T Jepang di RI",
    "publisher": "CNBC Indonesia",
-   "ts": 1798369200.0,
-   "link": "https://www.cnbcindonesia.com/news/20261226175117-4-797390/heboh-10-perusahaan-besar-kelapa-sawit-manipulasi-ekspor",
-   "cat": "komoditas",
+   "ts": 1798462801.0,
+   "link": "https://www.cnbcindonesia.com/news/20261228154837-4-797796/prabowo-resmikan-mulainya-pembangunan-proyek-rp385-t-jepang-di-ri",
+   "cat": "global",
    "poin": [
-    "Sepuluh perusahaan kelapa sawit besar terseret isu dugaan manipulasi harga ekspor dan transaksi transfer pricing.",
-    "Ketua Umum GAPKI Eddy Martono menyatakan mendukung penuh proses penegakan hukum bagi pihak yang terbukti bersalah.",
-    "GAPKI menjelaskan arus devisa ekspor sawit telah dimonitor ketat oleh Bank Indonesia melalui mekanisme pelaporan sistematis."
+    "Presiden Prabowo Subianto meresmikan peletakan batu pertama proyek gas Blok Masela senilai Rp385,06 triliun di Maluku.",
+    "Proyek migas kerja sama dengan Inpex Corporation ini memiliki potensi gas mencapai 6,97 triliun kaki kubik.",
+    "Fasilitas tersebut ditargetkan memproduksi 9,5 juta ton LNG per tahun serta 35.000 barel kondensat per hari."
    ],
-   "penting": "Isu transparansi tata kelola ekspor komoditas memengaruhi sentimen investor terhadap emiten di sektor minyak kelapa sawit."
+   "penting": "Dimulainya proyek energi berskala besar ini relevan bagi pasar karena menentukan pasokan gas dan realisasi investasi migas domestik."
   }
  ]
 }
