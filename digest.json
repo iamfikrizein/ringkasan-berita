@@ -1,6 +1,6 @@
 {
- "t": 1798489252.3398883,
- "model": "gemini-3.8-flash",
+ "t": 1798491128.4124846,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
@@ -9,24 +9,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
    "cat": "saham",
    "poin": [
-    "Mantan Menteri Turki Fatma Betul Sayan Kaya ditahan atas dugaan manipulasi pasar modal dan pencucian uang.",
-    "Kaya dituduh meraup keuntungan 2,17 miliar lira atau Rp783,1 miliar dari transaksi saham sebelum pasar bergejolak.",
-    "Modal awal investasi tersebut bernilai 163 juta lira atau sekitar Rp58,8 miliar pada emiten galangan kapal Ozata Denizcilik."
+    "Pengadilan Istanbul menahan mantan Menteri Turki Fatma Betul Sayan Kaya atas dugaan pelanggaran pasar modal dan keterlibatan organisasi kejahatan.",
+    "Kaya dituduh menggunakan informasi orang dalam untuk meraup untung 2,17 miliar lira atau setara Rp783,1 miliar dari transaksi saham.",
+    "Keuntungan itu diperoleh dari modal awal 163 juta lira pada saham Ozata Denizcilik sebelum harga anjlok drastis."
    ],
-   "penting": "Kasus manipulasi saham dan perdagangan orang dalam berpotensi memicu krisis likuiditas serta memengaruhi kepercayaan investor terhadap integritas pasar modal."
+   "penting": "Penegakan hukum terkait manipulasi pasar dan transaksi orang dalam menjadi perhatian pelaku pasar karena berdampak langsung pada likuiditas industri investasi."
   },
   {
-   "title": "IHSG Ditutup di Zona Merah, Turun 0,30%",
-   "publisher": "detikFinance",
-   "ts": 1798450732.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8817116/ihsg-ditutup-di-zona-merah-turun-0-30",
+   "title": "IHSG Melemah ke 5.173 Awali Pekan Terakhir 2026",
+   "publisher": "CNN Indonesia",
+   "ts": 1798450392.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261228161217-92-1443708/ihsg-melemah-ke-5173-awali-pekan-terakhir-2026",
    "cat": "saham",
    "poin": [
-    "Indeks Harga Saham Gabungan ditutup melemah 0,30 persen ke level 5.173,86 pada perdagangan Senin.",
-    "Nilai transaksi harian bursa mencapai Rp8,78 triliun dengan volume perdagangan tercatat sebanyak 17,52 miliar saham.",
-    "Pelemahan indeks diiringi koreksi 503 saham, sementara 194 saham menguat dan 141 saham bergerak stagnan."
+    "IHSG terkoreksi 0,30 persen atau 15,34 poin ke level 5.173 pada penutupan perdagangan awal pekan akhir tahun.",
+    "Nilai transaksi harian bursa mencapai Rp8,75 triliun dengan volume perdagangan tercatat sebanyak 17,50 miliar lembar saham.",
+    "Pelemahan dipicu penurunan sepuluh sektor dengan koreksi terdalam pada sektor transportasi sebesar 1,7 persen."
    ],
-   "penting": "Penurunan IHSG dan dominasi saham yang melemah mencerminkan dinamika likuiditas serta sentimen pergerakan modal harian di bursa domestik."
+   "penting": "Pergerakan indeks mencerminkan arah sentimen pasar domestik dan regional yang memengaruhi valuasi portofolio saham para investor ritel."
   },
   {
    "title": "11 Update AS Bom Kuba: Respons Rusia dan Komunis Dunia ke Dolar Perkasa",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
    "cat": "makro",
    "poin": [
-    "Militer Amerika Serikat melancarkan serangan udara presisi ke fasilitas galangan kapal angkatan laut di Havana, Kuba.",
-    "Jet tempur siluman F-35 dilaporkan menjatuhkan 32 bom berpemandu untuk melumpuhkan program drone serta rudal Kuba.",
-    "Presiden Donald Trump mengonfirmasi serangan tersebut dan memperingatkan potensi tindakan militer lanjutan bila ada perlawanan."
+    "Presiden Amerika Serikat Donald Trump meluncurkan serangan udara presisi ke fasilitas militer angkatan laut Kuba di Havana.",
+    "Jet tempur siluman F-35 milik militer Amerika Serikat menjatuhkan 32 bom berpandu presisi ke target sasaran.",
+    "Serangan yang menimbulkan enam ledakan ini ditujukan untuk melumpuhkan program drone serta rudal ofensif Kuba."
    ],
-   "penting": "Eskalasi konflik militer dan geopolitik global dapat memengaruhi stabilitas pasar keuangan serta pergerakan nilai tukar mata uang dunia."
+   "penting": "Eskalasi konflik geopolitik internasional dapat memicu volatilitas nilai tukar mata uang, komoditas global, serta pasar modal dunia."
   },
   {
    "title": "Layanan Digital Standard Chartered Kembali Eror di 3 Negara Asia",
@@ -48,11 +48,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261228200221-78-1443841/layanan-digital-standard-chartered-kembali-eror-di-3-negara-asia",
    "cat": "global",
    "poin": [
-    "Layanan perbankan digital Standard Chartered Plc kembali mengalami gangguan operasional di Singapura, Hong Kong, dan Malaysia.",
-    "Pihak bank mengonfirmasi kendala teknis tersebut bukan disebabkan oleh masalah keamanan siber.",
-    "Gangguan ini terjadi setelah pemadaman sistem digital sempat melanda sejumlah negara selama 45 jam pada awal Desember."
+    "Layanan perbankan digital Standard Chartered Plc kembali mengalami gangguan teknis di Singapura, Hong Kong, dan Malaysia.",
+    "Pihak bank memastikan investigasi sementara menunjukkan bahwa kendala operasional tersebut bukan disebabkan oleh serangan siber.",
+    "Gangguan ini menyusul penghentian layanan serupa selama 45 jam pada awal Desember di kawasan Asia dan Afrika."
    ],
-   "penting": "Gangguan sistem perbankan digital menjadi indikator penting dalam mengevaluasi risiko operasional dan keandalan infrastruktur teknologi institusi keuangan."
+   "penting": "Keandalan sistem perbankan digital menjadi faktor penting bagi kelancaran operasional transaksi keuangan harian serta penilaian risiko nasabah."
   },
   {
    "title": "Harta Karun Emas 1,3 Juta Ons Ditemukan, Ini Lokasinya",
@@ -61,11 +61,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228171127-4-797851/harta-karun-emas-13-juta-ons-ditemukan-ini-lokasinya",
    "cat": "komoditas",
    "poin": [
-    "Endeavour Mining mengumumkan penemuan cadangan sumber daya emas baru sebesar 1,3 juta ons di Burkina Faso.",
-    "Temuan di deposit Vindaloo Deeps tersebut meningkatkan basis sumber daya tambang Hounde sebesar 50 persen.",
-    "Batuan pada deposit baru tersebut memiliki kadar emas rata-rata 4,25 gram per ton."
+    "Endeavour Mining menemukan sumber daya emas baru sekitar 1,3 juta ons di tambang Hounde, Burkina Faso.",
+    "Temuan pada deposit Vindaloo Deeps ini meningkatkan total basis sumber daya tambang Hounde sebesar 50 persen.",
+    "Batuan di area tersebut mengandung kadar rata-rata 4,25 gram emas per ton dari 9,7 juta ton mineral."
    ],
-   "penting": "Penemuan cadangan mineral baru berbiaya rendah memengaruhi estimasi umur tambang serta valuasi fundamental bagi emiten produsen komoditas emas."
+   "penting": "Informasi penambahan cadangan dan efisiensi biaya eksplorasi memengaruhi proyeksi kinerja operasional emiten pertambangan serta pasokan komoditas emas."
   },
   {
    "title": "Prabowo Resmikan Mulainya Pembangunan Proyek Rp385 T Jepang di RI",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228154837-4-797796/prabowo-resmikan-mulainya-pembangunan-proyek-rp385-t-jepang-di-ri",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto meresmikan peletakan batu pertama proyek gas Blok Masela senilai Rp385,06 triliun di Maluku.",
-    "Proyek migas kerja sama dengan Inpex Corporation ini memiliki potensi gas mencapai 6,97 triliun kaki kubik.",
-    "Fasilitas tersebut ditargetkan memproduksi 9,5 juta ton LNG per tahun serta 35.000 barel kondensat per hari."
+    "Presiden Prabowo Subianto meresmikan peletakan batu pertama proyek gas Blok Masela senilai Rp385,06 triliun di Kepulauan Tanimbar.",
+    "Proyek garapan Inpex Corporation asal Jepang ini memiliki potensi cadangan gas mencapai 6,97 triliun kaki kubik.",
+    "Lapangan migas ini ditargetkan menghasilkan 9,5 juta ton gas alam cair per tahun dan 150 MMSCFD gas pipa."
    ],
-   "penting": "Dimulainya proyek energi berskala besar ini relevan bagi pasar karena menentukan pasokan gas dan realisasi investasi migas domestik."
+   "penting": "Perkembangan proyek energi skala besar berdampak pada pasokan gas nasional serta kelangsungan investasi industri terkait di masa depan."
   }
  ]
 }
