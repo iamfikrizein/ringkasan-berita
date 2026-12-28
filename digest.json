@@ -1,6 +1,6 @@
 {
- "t": 1798491128.4124846,
- "model": "gemini-flash-latest",
+ "t": 1798492533.278646,
+ "model": "gemini-3.8-flash",
  "items": [
   {
    "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
    "cat": "saham",
    "poin": [
-    "Pengadilan Istanbul menahan mantan Menteri Turki Fatma Betul Sayan Kaya atas dugaan pelanggaran pasar modal dan keterlibatan organisasi kejahatan.",
-    "Kaya dituduh menggunakan informasi orang dalam untuk meraup untung 2,17 miliar lira atau setara Rp783,1 miliar dari transaksi saham.",
-    "Keuntungan itu diperoleh dari modal awal 163 juta lira pada saham Ozata Denizcilik sebelum harga anjlok drastis."
+    "Mantan Menteri Turki Fatma Betul Sayan Kaya ditahan pengadilan Istanbul atas dugaan pelanggaran hukum pasar modal.",
+    "Ia diduga mengantongi keuntungan 2,17 miliar lira Turki atau Rp783,1 miliar dari transaksi saham Ozata Denizcilik.",
+    "Nilai saham tersebut melonjak drastis dari 220 lira menjadi 4.980 lira sebelum akhirnya anjlok pada 16 September."
    ],
-   "penting": "Penegakan hukum terkait manipulasi pasar dan transaksi orang dalam menjadi perhatian pelaku pasar karena berdampak langsung pada likuiditas industri investasi."
+   "penting": "Kasus manipulasi pasar dan perdagangan orang dalam dapat memicu krisis likuiditas serta memengaruhi kepercayaan investor terhadap instrumen reksa dana."
   },
   {
    "title": "IHSG Melemah ke 5.173 Awali Pekan Terakhir 2026",
@@ -22,11 +22,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261228161217-92-1443708/ihsg-melemah-ke-5173-awali-pekan-terakhir-2026",
    "cat": "saham",
    "poin": [
-    "IHSG terkoreksi 0,30 persen atau 15,34 poin ke level 5.173 pada penutupan perdagangan awal pekan akhir tahun.",
-    "Nilai transaksi harian bursa mencapai Rp8,75 triliun dengan volume perdagangan tercatat sebanyak 17,50 miliar lembar saham.",
-    "Pelemahan dipicu penurunan sepuluh sektor dengan koreksi terdalam pada sektor transportasi sebesar 1,7 persen."
+    "Nilai transaksi harian bursa mencapai Rp8,75 triliun dengan volume perdagangan sebesar 17,50 miliar lembar saham.",
+    "Pelemahan indeks didorong penurunan 10 sektor saham, dengan koreksi terdalam dialami sektor transportasi sebesar 1,7 persen.",
+    "Sebanyak 503 saham berakhir melemah, sejalan dengan mayoritas pergerakan bursa saham kawasan Asia yang berada di zona merah."
    ],
-   "penting": "Pergerakan indeks mencerminkan arah sentimen pasar domestik dan regional yang memengaruhi valuasi portofolio saham para investor ritel."
+   "penting": "Pergerakan IHSG dan dominasi pelemahan sektoral mencerminkan sentimen pasar domestik serta arah aliran dana di kawasan regional."
   },
   {
    "title": "11 Update AS Bom Kuba: Respons Rusia dan Komunis Dunia ke Dolar Perkasa",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
    "cat": "makro",
    "poin": [
-    "Presiden Amerika Serikat Donald Trump meluncurkan serangan udara presisi ke fasilitas militer angkatan laut Kuba di Havana.",
-    "Jet tempur siluman F-35 milik militer Amerika Serikat menjatuhkan 32 bom berpandu presisi ke target sasaran.",
-    "Serangan yang menimbulkan enam ledakan ini ditujukan untuk melumpuhkan program drone serta rudal ofensif Kuba."
+    "Presiden Amerika Serikat Donald Trump meluncurkan serangan udara terarah ke galangan kapal angkatan laut Havana di Kuba.",
+    "Pesawat tempur siluman F-35 milik AS dilaporkan menjatuhkan 32 bom presisi dan memicu enam ledakan di ibu kota.",
+    "Operasi militer ini ditujukan untuk melumpuhkan program drone serta senjata ofensif milik Kuba di dekat pesisir Florida."
    ],
-   "penting": "Eskalasi konflik geopolitik internasional dapat memicu volatilitas nilai tukar mata uang, komoditas global, serta pasar modal dunia."
+   "penting": "Eskalasi konflik geopolitik antara negara besar dapat memengaruhi volatilitas pasar keuangan global dan nilai tukar mata uang dunia."
   },
   {
    "title": "Layanan Digital Standard Chartered Kembali Eror di 3 Negara Asia",
@@ -48,11 +48,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261228200221-78-1443841/layanan-digital-standard-chartered-kembali-eror-di-3-negara-asia",
    "cat": "global",
    "poin": [
-    "Layanan perbankan digital Standard Chartered Plc kembali mengalami gangguan teknis di Singapura, Hong Kong, dan Malaysia.",
-    "Pihak bank memastikan investigasi sementara menunjukkan bahwa kendala operasional tersebut bukan disebabkan oleh serangan siber.",
-    "Gangguan ini menyusul penghentian layanan serupa selama 45 jam pada awal Desember di kawasan Asia dan Afrika."
+    "Pihak bank memastikan investigasi awal menunjukkan kendala operasional tersebut bukan disebabkan oleh serangan keamanan siber.",
+    "Insiden serupa sempat melanda jaringan perbankan digital bank ini selama sekitar 45 jam pada awal Desember.",
+    "Gangguan operasional berulang ini menyoroti risiko keandalan sistem perbankan global di tengah maraknya ancaman teknologi."
    ],
-   "penting": "Keandalan sistem perbankan digital menjadi faktor penting bagi kelancaran operasional transaksi keuangan harian serta penilaian risiko nasabah."
+   "penting": "Stabilitas sistem digital perbankan menjadi perhatian pelaku pasar karena langsung memengaruhi operasional transaksi nasabah dan reputasi emiten."
   },
   {
    "title": "Harta Karun Emas 1,3 Juta Ons Ditemukan, Ini Lokasinya",
@@ -61,11 +61,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228171127-4-797851/harta-karun-emas-13-juta-ons-ditemukan-ini-lokasinya",
    "cat": "komoditas",
    "poin": [
-    "Endeavour Mining menemukan sumber daya emas baru sekitar 1,3 juta ons di tambang Hounde, Burkina Faso.",
-    "Temuan pada deposit Vindaloo Deeps ini meningkatkan total basis sumber daya tambang Hounde sebesar 50 persen.",
-    "Batuan di area tersebut mengandung kadar rata-rata 4,25 gram emas per ton dari 9,7 juta ton mineral."
+    "Endeavour Mining mengumumkan penemuan cadangan emas baru sebesar 1,3 juta ons di tambang Hounde, Burkina Faso.",
+    "Deposit Vindaloo Deeps memiliki kadar rata-rata 4,25 gram emas per ton dalam 9,7 juta ton batuan.",
+    "Temuan ini menaikkan basis sumber daya terukur dan terindikasi tambang tersebut sebesar 50 persen menjadi 3,961 juta ons."
    ],
-   "penting": "Informasi penambahan cadangan dan efisiensi biaya eksplorasi memengaruhi proyeksi kinerja operasional emiten pertambangan serta pasokan komoditas emas."
+   "penting": "Penemuan cadangan emas berbiaya rendah memengaruhi estimasi produksi emiten tambang serta pasokan komoditas logam mulia di pasar global."
   },
   {
    "title": "Prabowo Resmikan Mulainya Pembangunan Proyek Rp385 T Jepang di RI",
@@ -74,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261228154837-4-797796/prabowo-resmikan-mulainya-pembangunan-proyek-rp385-t-jepang-di-ri",
    "cat": "global",
    "poin": [
-    "Presiden Prabowo Subianto meresmikan peletakan batu pertama proyek gas Blok Masela senilai Rp385,06 triliun di Kepulauan Tanimbar.",
-    "Proyek garapan Inpex Corporation asal Jepang ini memiliki potensi cadangan gas mencapai 6,97 triliun kaki kubik.",
-    "Lapangan migas ini ditargetkan menghasilkan 9,5 juta ton gas alam cair per tahun dan 150 MMSCFD gas pipa."
+    "Presiden Prabowo Subianto meresmikan dimulainya pembangunan proyek gas Blok Masela di Kepulauan Tanimbar pada 16 Juli 2026.",
+    "Proyek bernilai investasi US$ 20,95 miliar atau Rp385,06 triliun ini digarap oleh perusahaan migas Jepang, Inpex Corporation.",
+    "Ladang gas ini ditargetkan memproduksi 9,5 juta ton LNG per tahun serta 150 MMSCFD gas pipa."
    ],
-   "penting": "Perkembangan proyek energi skala besar berdampak pada pasokan gas nasional serta kelangsungan investasi industri terkait di masa depan."
+   "penting": "Realisasi proyek energi berskala besar ini memengaruhi ketahanan pasokan gas domestik dan arus investasi langsung luar negeri ke Indonesia."
   }
  ]
 }
