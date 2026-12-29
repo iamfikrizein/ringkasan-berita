@@ -1,84 +1,97 @@
 {
- "t": 1798492533.278646,
- "model": "gemini-3.8-flash",
+ "t": 1798566082.661368,
+ "model": "gemini-3.6-flash",
  "items": [
   {
-   "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798470000.0,
-   "link": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
+   "title": "Mirae Asset proyeksikan IHSG 2027 tembus 5.800",
+   "publisher": "Antara",
+   "ts": 1798553258.0,
+   "link": "https://www.antaranews.com/berita/5941850/mirae-asset-proyeksikan-ihsg-2027-tembus-5800",
    "cat": "saham",
    "poin": [
-    "Mantan Menteri Turki Fatma Betul Sayan Kaya ditahan pengadilan Istanbul atas dugaan pelanggaran hukum pasar modal.",
-    "Ia diduga mengantongi keuntungan 2,17 miliar lira Turki atau Rp783,1 miliar dari transaksi saham Ozata Denizcilik.",
-    "Nilai saham tersebut melonjak drastis dari 220 lira menjadi 4.980 lira sebelum akhirnya anjlok pada 16 September."
+    "PT Mirae Asset Sekuritas Indonesia memproyeksikan IHSG mencapai level 5.500 pada skenario dasar hingga 5.800 pada skenario optimistis akhir 2027.",
+    "Proyeksi skenario dasar memiliki probabilitas 55 persen, sedangkan skenario optimistis sebesar 20 persen dan pesimistis di level 5.000 sebesar 25 persen.",
+    "Pemulihan pasar didukung stimulus pemerintah senilai Rp31,7 triliun untuk menopang target pertumbuhan ekonomi sebesar 6 persen."
    ],
-   "penting": "Kasus manipulasi pasar dan perdagangan orang dalam dapat memicu krisis likuiditas serta memengaruhi kepercayaan investor terhadap instrumen reksa dana."
+   "penting": "Proyeksi IHSG dan analisis sektor terdampak stimulus pemerintah memberikan acuan bagi investor dalam mengevaluasi portofolio saham domestik."
   },
   {
-   "title": "IHSG Melemah ke 5.173 Awali Pekan Terakhir 2026",
-   "publisher": "CNN Indonesia",
-   "ts": 1798450392.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261228161217-92-1443708/ihsg-melemah-ke-5173-awali-pekan-terakhir-2026",
+   "title": "IHSG Selasa sore ditutup melemah 1,03 persen di level 5.120,60",
+   "publisher": "Antara",
+   "ts": 1798538278.0,
+   "link": "https://www.antaranews.com/berita/5941424/ihsg-selasa-sore-ditutup-melemah-103-persen-di-level-512060",
    "cat": "saham",
    "poin": [
-    "Nilai transaksi harian bursa mencapai Rp8,75 triliun dengan volume perdagangan sebesar 17,50 miliar lembar saham.",
-    "Pelemahan indeks didorong penurunan 10 sektor saham, dengan koreksi terdalam dialami sektor transportasi sebesar 1,7 persen.",
-    "Sebanyak 503 saham berakhir melemah, sejalan dengan mayoritas pergerakan bursa saham kawasan Asia yang berada di zona merah."
+    "IHSG ditutup melemah 1,03 persen ke level 5.120,60 pada perdagangan Selasa.",
+    "Tekanan jual emiten tambang terjadi akibat penerbitan PMK No. 95/2026 terkait tambahan PNBP sektor pertambangan.",
+    "Sektor barang baku mencatat penurunan terdalam sebesar 3,83 persen, disusul sektor energi yang melemah 2,95 persen."
    ],
-   "penting": "Pergerakan IHSG dan dominasi pelemahan sektoral mencerminkan sentimen pasar domestik serta arah aliran dana di kawasan regional."
+   "penting": "Informasi pergerakan indeks dan sentimen regulasi tambang memengaruhi pertimbangan transaksi serta manajemen risiko para pelaku pasar modal."
   },
   {
-   "title": "11 Update AS Bom Kuba: Respons Rusia dan Komunis Dunia ke Dolar Perkasa",
+   "title": "Ekonomi Vietnam Tumbuh 8,4%, Apa Indonesia Bisa Nyusul?",
    "publisher": "CNBC Indonesia",
-   "ts": 1798470600.0,
-   "link": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
+   "ts": 1798551640.0,
+   "link": "https://www.cnbcindonesia.com/news/20261229170840-4-798195/ekonomi-vietnam-tumbuh-84-apa-indonesia-bisa-nyusul",
    "cat": "makro",
    "poin": [
-    "Presiden Amerika Serikat Donald Trump meluncurkan serangan udara terarah ke galangan kapal angkatan laut Havana di Kuba.",
-    "Pesawat tempur siluman F-35 milik AS dilaporkan menjatuhkan 32 bom presisi dan memicu enam ledakan di ibu kota.",
-    "Operasi militer ini ditujukan untuk melumpuhkan program drone serta senjata ofensif milik Kuba di dekat pesisir Florida."
+    "Pertumbuhan ekonomi Indonesia diproyeksikan mencapai kisaran 5,4 hingga 5,5 persen sepanjang 2026.",
+    "Angka tersebut masih berada di bawah proyeksi pertumbuhan ekonomi Vietnam yang diperkirakan mampu mencapai 8,4 persen.",
+    "Proyeksi ekonomi Indonesia didapatkan dari Chief Economist Bank Mandiri Andry Asmoro dalam acara Squawk Box CNBC Indonesia."
    ],
-   "penting": "Eskalasi konflik geopolitik antara negara besar dapat memengaruhi volatilitas pasar keuangan global dan nilai tukar mata uang dunia."
+   "penting": "Data pertumbuhan ekonomi dan kendala struktural nasional menjadi pembanding bagi investor untuk menilai prospek makroekonomi pasar domestik."
   },
   {
-   "title": "Layanan Digital Standard Chartered Kembali Eror di 3 Negara Asia",
-   "publisher": "CNN Indonesia",
-   "ts": 1798466252.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261228200221-78-1443841/layanan-digital-standard-chartered-kembali-eror-di-3-negara-asia",
+   "title": "Ternyata Ada Dendam Kesumat Trump ke Kuba: Aset AS Rp 378 T Dirampas!",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798555200.0,
+   "link": "https://www.cnbcindonesia.com/news/20261229130009-4-798059/ternyata-ada-dendam-kesumat-trump-ke-kuba-aset-as-rp-378-t-dirampas",
    "cat": "global",
    "poin": [
-    "Pihak bank memastikan investigasi awal menunjukkan kendala operasional tersebut bukan disebabkan oleh serangan keamanan siber.",
-    "Insiden serupa sempat melanda jaringan perbankan digital bank ini selama sekitar 45 jam pada awal Desember.",
-    "Gangguan operasional berulang ini menyoroti risiko keandalan sistem perbankan global di tengah maraknya ancaman teknologi."
+    "Amerika Serikat melancarkan serangan udara ke fasilitas galangan kapal angkatan laut Kuba di Havana pada Senin.",
+    "Serangan tersebut berakar dari penyitaan aset perusahaan AS senilai 20,4 miliar dolar AS atau Rp278 triliun sejak 1959.",
+    "Pemerintah Fidel Castro menasionalisasi aset sektor gula, minyak, asuransi, hingga perbankan milik entitas Amerika Serikat."
    ],
-   "penting": "Stabilitas sistem digital perbankan menjadi perhatian pelaku pasar karena langsung memengaruhi operasional transaksi nasabah dan reputasi emiten."
+   "penting": "Eskalasi konflik geopolitik antara Amerika Serikat dan Kuba dapat memengaruhi stabilitas politik serta dinamika pasar keuangan global."
   },
   {
-   "title": "Harta Karun Emas 1,3 Juta Ons Ditemukan, Ini Lokasinya",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798468800.0,
-   "link": "https://www.cnbcindonesia.com/news/20261228171127-4-797851/harta-karun-emas-13-juta-ons-ditemukan-ini-lokasinya",
+   "title": "OJK Siapkan Aturan Kripto Berbasis Syariah Usai Fatwa MUI",
+   "publisher": "CNN Indonesia",
+   "ts": 1798530331.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261229123844-78-1444006/ojk-siapkan-aturan-kripto-berbasis-syariah-usai-fatwa-mui",
+   "cat": "kripto",
+   "poin": [
+    "Otoritas Jasa Keuangan sedang merumuskan Peraturan OJK terkait tokenisasi dan aset kripto berbasis prinsip syariah.",
+    "Penyusunan aturan baru ini menyusul keluarnya fatwa dari Majelis Ulama Indonesia mengenai hukum perdagangan mata uang kripto.",
+    "Kepala Eksekutif OJK Adi Budiarso menyatakan fatwa MUI menjadi acuan untuk mendukung aset kripto yang memiliki underlying."
+   ],
+   "penting": "Rencana regulasi kripto syariah oleh OJK memberi kejelasan kepastian hukum dan batasan transaksi bagi para pelaku pasar aset digital."
+  },
+  {
+   "title": "Pertamina Angkut 2,4 Juta Barel Minyak dari Aset di Malaysia-Aljazair",
+   "publisher": "CNN Indonesia",
+   "ts": 1798544279.0,
+   "link": "https://www.cnnindonesia.com/ekonomi/20261229175829-85-1444166/pertamina-angkut-24-juta-barel-minyak-dari-aset-di-malaysia-aljazair",
    "cat": "komoditas",
    "poin": [
-    "Endeavour Mining mengumumkan penemuan cadangan emas baru sebesar 1,3 juta ons di tambang Hounde, Burkina Faso.",
-    "Deposit Vindaloo Deeps memiliki kadar rata-rata 4,25 gram emas per ton dalam 9,7 juta ton batuan.",
-    "Temuan ini menaikkan basis sumber daya terukur dan terindikasi tambang tersebut sebesar 50 persen menjadi 3,961 juta ons."
+    "Pasokan tersebut berasal dari pengiriman 1,3 juta barel minyak Aljazair dan 1,2 juta barel minyak Malaysia.",
+    "Pengangkutan minyak dari luar negeri dilakukan melalui skenario bring barrel home untuk memperkuat pasokan kilang domestik.",
+    "Wakil Direktur Utama Pertamina Oki Muraza menyatakan langkah ini mengoptimalkan portofolio aset hulu internasional demi ketahanan energi nasional."
    ],
-   "penting": "Penemuan cadangan emas berbiaya rendah memengaruhi estimasi produksi emiten tambang serta pasokan komoditas logam mulia di pasar global."
+   "penting": "Realisasi pasokan minyak mentah dari aset luar negeri memberikan gambaran mengenai kinerja operasional Pertamina dan pasokan energi nasional."
   },
   {
-   "title": "Prabowo Resmikan Mulainya Pembangunan Proyek Rp385 T Jepang di RI",
+   "title": "Aturan Terbit! Ini Syarat Restru BUMN oleh Danantara Kena Pajak 0%",
    "publisher": "CNBC Indonesia",
-   "ts": 1798462801.0,
-   "link": "https://www.cnbcindonesia.com/news/20261228154837-4-797796/prabowo-resmikan-mulainya-pembangunan-proyek-rp385-t-jepang-di-ri",
-   "cat": "global",
+   "ts": 1798551264.0,
+   "link": "https://www.cnbcindonesia.com/news/20261229202254-4-798236/aturan-terbit-ini-syarat-restru-bumn-oleh-danantara-kena-pajak-0",
+   "cat": "makro",
    "poin": [
-    "Presiden Prabowo Subianto meresmikan dimulainya pembangunan proyek gas Blok Masela di Kepulauan Tanimbar pada 16 Juli 2026.",
-    "Proyek bernilai investasi US$ 20,95 miliar atau Rp385,06 triliun ini digarap oleh perusahaan migas Jepang, Inpex Corporation.",
-    "Ladang gas ini ditargetkan memproduksi 9,5 juta ton LNG per tahun serta 150 MMSCFD gas pipa."
+    "Menteri Keuangan Suahasil Nazara menerbitkan PMK Nomor 98 Tahun 2026 mengenai insentif perpajakan transaksi Badan Pengelola Investasi Danantara.",
+    "Aturan ini memberikan insentif Pajak Penghasilan final 0 persen untuk pengalihan saham BUMN yang dilakukan melalui hibah.",
+    "Pembebasan utang dalam rangka likuidasi BUMN juga dikenai tarif PPh final 0 persen dengan pemenuhan kriteria tertentu."
    ],
-   "penting": "Realisasi proyek energi berskala besar ini memengaruhi ketahanan pasokan gas domestik dan arus investasi langsung luar negeri ke Indonesia."
+   "penting": "Pemberian insentif pajak atas restrukturisasi BUMN menjadi acuan penting dalam menilai efisiensi tata kelola entitas usaha milik negara."
   }
  ]
 }
