@@ -1,6 +1,6 @@
 {
- "t": 1798567607.221816,
- "model": "gemini-3.7-flash",
+ "t": 1798568489.8389804,
+ "model": "gemini-flash-latest",
  "items": [
   {
    "title": "Mirae Asset proyeksikan IHSG 2027 tembus 5.800",
@@ -9,11 +9,11 @@
    "link": "https://www.antaranews.com/berita/5941850/mirae-asset-proyeksikan-ihsg-2027-tembus-5800",
    "cat": "saham",
    "poin": [
-    "Mirae Asset Sekuritas memproyeksikan target dasar IHSG berada di level 5.500 dengan peluang 55 persen pada akhir 2027.",
-    "Skenario optimistis indeks diperkirakan mencapai 5.800 sebesar 20 persen, sedangkan skenario pesimistis di level 5.000 sebesar 25 persen.",
-    "Pasar saham didukung rencana stimulus pemerintah senilai Rp31,7 triliun guna menopang target pertumbuhan ekonomi 6 persen pada 2027."
+    "Proyeksi skenario dasar IHSG berada di level 5.500 berpeluang 55 persen, sedangkan skenario pesimistis di 5.000 berprobabilitas 25 persen.",
+    "Head of Research Mirae Asset Rully Arya Wisnubroto menyebut potensi risiko mencakup kemungkinan reklasifikasi pasar saham Indonesia.",
+    "Faktor pendukung pasar mencakup rencana stimulus pemerintah senilai Rp31,7 triliun untuk mengejar target pertumbuhan ekonomi 6 persen."
    ],
-   "penting": "Proyeksi indeks dan stimulus fiskal ini menjadi acuan pertimbangan valuasi emiten serta alokasi portofolio saham bagi investor."
+   "penting": "Proyeksi indeks dan stimulus fiskal memberi gambaran target valuasi serta sektor emiten yang berpotensi terdampak dinamika ekonomi nasional."
   },
   {
    "title": "IHSG Selasa sore ditutup melemah 1,03 persen di level 5.120,60",
@@ -22,11 +22,11 @@
    "link": "https://www.antaranews.com/berita/5941424/ihsg-selasa-sore-ditutup-melemah-103-persen-di-level-512060",
    "cat": "saham",
    "poin": [
-    "IHSG terkoreksi 1,03 persen ke posisi 5.120,60 pada penutupan perdagangan bursa hari Selasa.",
-    "Pelemahan dipicu tekanan jual saham tambang akibat terbitnya PMK No. 95/2026 terkait tambahan PNBP pertambangan.",
-    "Sektor barang baku memimpin penurunan sebesar 3,83 persen, disusul sektor energi yang melemah 2,95 persen."
+    "IHSG ditutup melemah 1,03 persen ke posisi 5.120,60 pada perdagangan Selasa dengan indeks LQ45 turun ke level 540,77.",
+    "Sektor barang baku terkoreksi paling dalam hingga 3,83 persen, disusul sektor energi yang turun 2,95 persen.",
+    "Pelemahan dipicu aturan PMK Nomor 95/2026 terkait tambahan PNBP tambang serta depresiasi rupiah ke Rp18.452 per dolar AS."
    ],
-   "penting": "Perubahan regulasi tarif royalti pertambangan dan fluktuasi kurs memengaruhi ekspektasi margin laba bersih emiten terkait di bursa."
+   "penting": "Pergerakan indeks mencerminkan respons pasar terhadap perubahan regulasi royalti tambang serta fluktuasi nilai tukar rupiah terhadap dolar AS."
   },
   {
    "title": "Ekonomi Vietnam Tumbuh 8,4%, Apa Indonesia Bisa Nyusul?",
@@ -35,11 +35,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261229170840-4-798195/ekonomi-vietnam-tumbuh-84-apa-indonesia-bisa-nyusul",
    "cat": "makro",
    "poin": [
-    "Pertumbuhan ekonomi Indonesia tahun 2026 diproyeksikan sebesar 5,4 hingga 5,5 persen oleh Ekonom Utama Bank Mandiri.",
-    "Realisasi tersebut berada di bawah estimasi pertumbuhan ekonomi Vietnam yang diperkirakan mampu mencapai 8,4 persen.",
-    "Sektor manufaktur dan pertanian nasional tercatat tumbuh lambat masing-masing sekitar 4,9 persen serta 2,5 hingga 2,6 persen."
+    "Pertumbuhan ekonomi Vietnam diperkirakan mencapai 8,4 persen pada 2026, melampaui proyeksi pertumbuhan ekonomi Indonesia sebesar 5,4 hingga 5,5 persen.",
+    "Proyeksi pertumbuhan Indonesia tersebut tercatat masih lebih tinggi daripada Malaysia sebesar 5,2 persen, Filipina 3,4 persen, dan Thailand 2,1 persen.",
+    "Chief Economist Bank Mandiri Andry Asmoro menyoroti tantangan struktural domestik berupa kesenjangan pendapatan, sektor ekonomi, dan anggaran antardaerah."
    ],
-   "penting": "Informasi disparitas laju sektor ekonomi membantu pemodal memetakan prospek pendapatan emiten manufaktur maupun konsumsi secara lebih cermat."
+   "penting": "Data pembanding pertumbuhan regional dan ketimpangan sektoral menjadi acuan dalam menganalisis daya beli serta kinerja emiten manufaktur domestik."
   },
   {
    "title": "Ternyata Ada Dendam Kesumat Trump ke Kuba: Aset AS Rp 378 T Dirampas!",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261229130009-4-798059/ternyata-ada-dendam-kesumat-trump-ke-kuba-aset-as-rp-378-t-dirampas",
    "cat": "global",
    "poin": [
-    "Militer Amerika Serikat melancarkan serangan udara terhadap galangan kapal angkatan laut Kuba pada 28 Desember 2026.",
-    "Aksi militer tersebut berakar dari ketegangan sejarah penyitaan aset perusahaan Amerika Serikat pada masa Revolusi Kuba 1959.",
-    "Nilai aset yang dinasionalisasi tersebut ditaksir mencapai 20,4 miliar dolar AS atau sekitar Rp278 triliun saat ini."
+    "Amerika Serikat melancarkan serangan udara presisi ke galangan kapal angkatan laut Kuba di Havana pada Senin, 28 Desember 2026.",
+    "Ketegangan berakar dari nasionalisasi aset AS pasca-Revolusi Kuba 1959 yang nilainya kini setara 20,4 miliar dolar AS atau Rp278 triliun.",
+    "Undang-Undang Kuba Nomor 851 Tahun 1960 memicu perampasan aset asing pada sektor gula, minyak, asuransi, perbankan, hingga tembakau."
    ],
-   "penting": "Eskalasi konflik geopolitik internasional dapat memicu volatilitas harga komoditas energi serta mengubah sentimen risiko di pasar keuangan."
+   "penting": "Eskalasi geopolitik global dapat memengaruhi sentimen pasar finansial serta stabilitas harga komoditas strategis lintas negara."
   },
   {
    "title": "OJK Siapkan Aturan Kripto Berbasis Syariah Usai Fatwa MUI",
@@ -61,24 +61,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261229123844-78-1444006/ojk-siapkan-aturan-kripto-berbasis-syariah-usai-fatwa-mui",
    "cat": "kripto",
    "poin": [
-    "Otoritas Jasa Keuangan tengah menyiapkan regulasi baru mengenai tokenisasi dan aset kripto berbasis prinsip syariah.",
-    "Aturan ini disusun menyusul fatwa MUI yang memperbolehkan perdagangan aset kripto bermuatan aset dasar atau underlying.",
-    "Sebelumnya, MUI telah menetapkan larangan penggunaan uang kripto sebagai alat pembayaran karena mengandung unsur gharar dan dharar."
+    "Otoritas Jasa Keuangan menyiapkan peraturan terkait tokenisasi dan aset kripto berbasis syariah menyusul terbitnya fatwa Majelis Ulama Indonesia.",
+    "Kepala Eksekutif OJK Adi Budiarso menyatakan regulasi dalam bentuk POJK akan mengakomodasi aset kripto yang memiliki aset pendukung.",
+    "Fatwa MUI sebelumnya mengharamkan kripto sebagai mata uang karena unsur gharar, dharar, serta bertentangan dengan undang-undang."
    ],
-   "penting": "Kejelasan regulasi kripto syariah memberikan landasan hukum bagi pelaku pasar dalam menentukan instrumen investasi digital yang sah."
-  },
-  {
-   "title": "Pertamina Angkut 2,4 Juta Barel Minyak dari Aset di Malaysia-Aljazair",
-   "publisher": "CNN Indonesia",
-   "ts": 1798544279.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20261229175829-85-1444166/pertamina-angkut-24-juta-barel-minyak-dari-aset-di-malaysia-aljazair",
-   "cat": "komoditas",
-   "poin": [
-    "Pasokan berasal dari Aljazair sebesar 1,3 juta barel dan lapangan migas Malaysia sebanyak 1,2 juta barel.",
-    "Minyak jenis Saharan Oil, Kidurong, dan Kimanis tersebut diangkut ke Indonesia untuk diolah pada kilang domestik perseroan.",
-    "Langkah optimalisasi portofolio hulu luar negeri ini dijalankan perseroan guna memperkuat pasokan energi dan ketahanan minyak nasional."
-   ],
-   "penting": "Kinerja operasional pasokan minyak mentah BUMN memengaruhi neraca impor energi dan stabilitas biaya operasional industri pengolahan bahan bakar."
+   "penting": "Kerangka regulasi ini menentukan kepatuhan syariah dan legalitas operasional bagi perdagangan aset kripto di pasar modal digital Indonesia."
   },
   {
    "title": "Aturan Terbit! Ini Syarat Restru BUMN oleh Danantara Kena Pajak 0%",
@@ -87,11 +74,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261229202254-4-798236/aturan-terbit-ini-syarat-restru-bumn-oleh-danantara-kena-pajak-0",
    "cat": "makro",
    "poin": [
-    "Menteri Keuangan menerbitkan PMK Nomor 98 Tahun 2026 yang mengatur fasilitas perpajakan restrukturisasi badan pengelola Danantara.",
-    "Beleid menetapkan tarif PPh final 0 persen untuk pengalihan saham hibah seri A dwiwarna maupun seri B.",
-    "Pembebasan utang dalam rangka likuidasi entitas yang memiliki hubungan istimewa juga memperoleh pengenaan pajak final nihil."
+    "Menteri Keuangan Suahasil Nazara menerbitkan PMK Nomor 98 Tahun 2026 terkait fasilitas perpajakan transaksi Badan Pengelola Investasi Danantara dan BUMN.",
+    "Aturan tersebut memuat insentif Pajak Penghasilan final bertarif 0 persen untuk pengalihan saham Seri A Dwiwarna dan Seri B secara hibah.",
+    "Pembebasan utang dalam rangka likuidasi entitas restrukturisasi juga dikenakan PPh final 0 persen dengan pemenuhan sejumlah kriteria teknis."
    ],
-   "penting": "Ketentuan perpajakan restrukturisasi BUMN ini menjadi pedoman penilaian dampak biaya konsolidasi dan efisiensi neraca emiten pelat merah."
+   "penting": "Ketentuan perpajakan ini menjadi dasar penghitungan beban fiskal dalam proses restrukturisasi kepemilikan dan konsolidasi portofolio emiten BUMN."
   }
  ]
 }
