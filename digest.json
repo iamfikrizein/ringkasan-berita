@@ -1,6 +1,6 @@
 {
- "t": 1798739751.166428,
- "model": "gemini-flash-latest",
+ "t": 1798741013.1666133,
+ "model": "gemini-3.6-flash",
  "items": [
   {
    "title": "Krakatau Steel Masuk ke Daftar Efek Margin BEI di Januari 2027",
@@ -9,24 +9,24 @@
    "link": "https://www.liputan6.com/bisnis/read/8362930/krakatau-steel-masuk-ke-daftar-efek-margin-bei-di-januari-2027",
    "cat": "saham",
    "poin": [
-    "BEI menetapkan saham PT Krakatau Steel (Persero) Tbk (KRAS) masuk ke Daftar Efek Margin per Januari 2027.",
-    "KRAS menjadi satu-satunya saham baru dalam daftar tersebut, sedangkan 14 saham dan 2 ETF justru dikeluarkan.",
-    "Saham ini memenuhi kriteria transaksi minimal 90% hari bursa serta nilai transaksi harian tertentu selama enam bulan."
+    "PT Krakatau Steel (Persero) Tbk berkode KRAS resmi menjadi saham baru yang masuk Daftar Efek Margin BEI periode Januari 2027.",
+    "Pada saat bersamaan, Bursa Efek Indonesia mengeluarkan 16 efek yang terdiri atas 14 saham dan 2 ETF dari daftar tersebut.",
+    "Penetapan KRAS dilakukan melalui evaluasi bursa berdasarkan kriteria frekuensi perdagangan dan ambang batas nilai transaksi harian tertentu."
    ],
-   "penting": "Status efek margin menentukan fasilitas pembiayaan sekuritas yang dapat digunakan investor untuk memperdagangkan saham KRAS di bursa."
+   "penting": "Perubahan daftar efek margin memberikan informasi bagi investor mengenai saham yang dapat ditransaksikan menggunakan fasilitas pembiayaan sekuritas."
   },
   {
-   "title": "Garuda Terbitkan 98,69 Miliar Saham Baru, Bidik Dana Rp 6,2 T",
-   "publisher": "detikFinance",
-   "ts": 1798699987.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8821549/garuda-terbitkan-98-69-miliar-saham-baru-bidik-dana-rp-6-2-t",
+   "title": "Masih Ada 4 Calon Emiten Antre IPO per Akhir 2026, 2 Beraset Jumbo",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798699771.0,
+   "link": "https://www.cnbcindonesia.com/market/20261231132731-17-798802/masih-ada-4-calon-emiten-antre-ipo-per-akhir-2026-2-beraset-jumbo",
    "cat": "saham",
    "poin": [
-    "PT Garuda Indonesia (Persero) Tbk (GIAA) menggelar rights issue dengan membidik total dana hingga Rp6,22 triliun.",
-    "PT Danantara Asset Management menyetor haknya melalui inbreng 82,10 miliar saham Seri B GMFI senilai kepemilikan 65,77%.",
-    "Sisa dana tunai sekitar Rp552,7 miliar dialokasikan untuk membiayai program transformasi armada serta konektivitas penerbangan."
+    "Bursa Efek Indonesia mencatat sebanyak empat calon emiten berada dalam antrean penawaran umum perdana saham per 30 Desember 2026.",
+    "Calon emiten terdiri dari dua perusahaan beraset menengah Rp50 miliar-Rp250 miliar dan dua perusahaan beraset besar di atas Rp250 miliar.",
+    "Perusahaan tersebut berasal dari sektor Basic Materials sebanyak dua emiten, sektor Energy satu emiten, serta sektor Healthcare satu emiten."
    ],
-   "penting": "Aksi penambahan modal ini memengaruhi persentase kepemilikan saham pemegang lama serta struktur pendanaan transformasi operasional perseroan."
+   "penting": "Data pipa IPO memberikan gambaran bagi investor terkait potensi penambahan pilihan instrumen saham baru di pasar modal Indonesia."
   },
   {
    "title": "H-1 Tahun Baru Kemenko Perekonomian Rapat Bareng Kemenkeu, Bahas Apa?",
@@ -35,11 +35,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20261231204447-532-1445061/h-1-tahun-baru-kemenko-perekonomian-rapat-bareng-kemenkeu-bahas-apa",
    "cat": "makro",
    "poin": [
-    "Kemenko Perekonomian bersama Kemenkeu menggelar rapat koordinasi menjelang pemberlakuan aturan baru per 1 Januari 2027.",
-    "Pertemuan membahas kesiapan teknis perjanjian dagang IEU-CEPA dan sistem ekspor satu pintu Danantara Sumberdaya Indonesia (DSI).",
-    "Pemerintah juga memeriksa kesiapan regulasi turunan berupa Peraturan Menteri Perdagangan serta Peraturan Menteri Keuangan."
+    "Kemenko Perekonomian menggelar rapat koordinasi bersama Kementerian Keuangan untuk finalisasi regulasi yang mulai berlaku pada 1 Januari 2027.",
+    "Pertemuan dihadiri Wamenko Perekonomian Dradjad Hari Wibowo, Wamenkeu Nurkholisoh Ibnu Aman, serta Direktur Jenderal Pajak Bimo Wijayanto.",
+    "Pembahasan mencakup kesiapan implementasi ekspor satu pintu melalui Danantara Sumberdaya Indonesia dan perjanjian dagang IEU-CEPA."
    ],
-   "penting": "Kesiapan implementasi kebijakan perdagangan dan fiskal baru per awal 2027 dapat memengaruhi kepastian iklim usaha domestik."
+   "penting": "Kesiapan regulasi ekonomi baru memengaruhi kepastian hukum dan iklim bisnis bagi emiten yang beroperasi di sektor terkait."
   },
   {
    "title": "Siaga 2027, Trump Ancam Gelombang Baru Serangan Besar-besaran ke Iran",
@@ -48,11 +48,11 @@
    "link": "https://www.cnbcindonesia.com/news/20261231163136-4-798895/siaga-2027-trump-ancam-gelombang-baru-serangan-besar-besaran-ke-iran",
    "cat": "global",
    "poin": [
-    "Presiden AS Donald Trump mempertimbangkan opsi serangan militer baru terhadap fasilitas nuklir di wilayah Iran.",
-    "Ketegangan maritim meningkat seusai tujuh kapal tanker terbakar akibat ranjau laut di perairan Selat Hormuz.",
-    "Harga minyak Brent melonjak 5,3% ke US$88,80 per barel merespons ancaman konflik geopolitik di Timur Tengah."
+    "Presiden AS Donald Trump mempertimbangkan opsi serangan militer baru ke Iran menyusul insiden penyerangan kapal di Selat Hormuz.",
+    "Sebanyak tujuh kapal tanker dilaporkan terbakar akibat ranjau laut di perairan strategis tersebut sejak Rabu malam.",
+    "Dampak ketegangan geopolitik ini memicu lonjakan harga minyak mentah jenis Brent sebesar 5,3 persen menjadi US$88,80 per barel."
    ],
-   "penting": "Eskalasi konflik bersenjata di kawasan Selat Hormuz berdampak langsung pada volatilitas harga komoditas minyak mentah dunia."
+   "penting": "Perkembangan konflik geopolitik di Timur Tengah dapat meningkatkan volatilitas harga komoditas energi serta mempengaruhi pasar saham global."
   },
   {
    "title": "Harga Bitcoin dan Transaksi Kripto Tertekan Sepanjang 2026",
@@ -61,11 +61,11 @@
    "link": "https://ekonomi.republika.co.id/berita/tqwj1c416/harga-bitcoin-dan-transaksi-kripto-tertekan-sepanjang-2026",
    "cat": "kripto",
    "poin": [
-    "Harga Bitcoin terkoreksi 44,69% sepanjang 2026 dan menyentuh level 48.397,5 dolar AS pada akhir tahun.",
-    "Penurunan harga kripto global tertekan oleh dinamika kebijakan moneter serta kekhawatiran komputasi kuantum.",
-    "Jumlah akun konsumen aset kripto domestik justru naik menjadi 23,69 juta akun per Oktober 2026."
+    "Harga Bitcoin mencatatkan penurunan sebesar 44,69 persen sepanjang tahun 2026 hingga menyentuh level 48.397,5 dolar AS.",
+    "Di Indonesia, jumlah konsumen kripto naik menjadi 23,69 juta akun pada Oktober 2026 meski nilai transaksi bulanan turun 13,52 persen.",
+    "Nilai transaksi kripto domestik merosot menjadi Rp26,43 triliun dari bulan sebelumnya yang sebesar Rp30,56 triliun."
    ],
-   "penting": "Data transaksi dan harga ini mencerminkan dinamika likuiditas serta tingkat partisipasi pasar pada instrumen aset digital."
+   "penting": "Pergerakan harga dan tren transaksi kripto menjadi acuan bagi investor dalam mengukur dinamika serta risiko aset digital."
   },
   {
    "title": "Rekor Baru! Produksi Minyak Sumur Masyarakat Tembus 5.300 Barel",
@@ -74,24 +74,24 @@
    "link": "https://www.cnbcindonesia.com/news/20261231170459-4-798914/rekor-baru-produksi-minyak-sumur-masyarakat-tembus-5300-barel",
    "cat": "komoditas",
    "poin": [
-    "Produksi minyak dari sumur masyarakat menembus rekor harian 5.300 barel pada tanggal 29 Desember 2026.",
-    "Volume produksi harian tersebut naik 753 barel dibandingkan rekor sebelumnya pada 26 Desember 2026.",
-    "Sembilan badan usaha yang terdiri dari BUMD, UMKM, dan koperasi menjadi pengelola sumber sumur tersebut."
+    "Realisasi tersebut meningkat 753 barel dibanding rekor sebelumnya yakni 4.547 barel pada 26 Desember 2026.",
+    "Koperasi Produsen Batanghari Patra Nusantara menjadi penyumbang terbesar dengan volume produksi mencapai 1.920 barel.",
+    "Kepala SKK Migas Djoko Siswanto menyebutkan bahwa produksi tersebut berasal dari sembilan badan usaha pengelola sumur masyarakat."
    ],
-   "penting": "Realisasi pasokan dari sumur rakyat ini menunjukkan perkembangan volume kontribusi minyak mentah untuk badan usaha migas."
+   "penting": "Capaian produksi sumur masyarakat memberi gambaran perkembangan pasokan minyak mentah nasional yang diserap oleh perusahaan energi tercatat."
   },
   {
-   "title": "OJK Denda 5 Sekuritas Rp 20,88 M!",
-   "publisher": "detikFinance",
-   "ts": 1798721105.0,
-   "link": "https://finance.detik.com/bursa-dan-valas/d-8822216/ojk-denda-5-sekuritas-rp-20-88-m",
-   "cat": "makro",
+   "title": "13 Kejadian, Bank-Bank Asia Siaga Jelang Tahun Baru",
+   "publisher": "CNBC Indonesia",
+   "ts": 1798720200.0,
+   "link": "https://www.cnbcindonesia.com/market/20261231150956-17-798851/13-kejadian-bank-bank-asia-siaga-jelang-tahun-baru",
+   "cat": "global",
    "poin": [
-    "OJK menjatuhkan total denda administratif sebesar Rp20,88 miliar kepada lima perusahaan sekuritas di Indonesia.",
-    "Sanksi juga mencakup pembekuan izin operasional serta pembatasan aktivitas terhadap 17 orang perseorangan terkait.",
-    "Pelanggaran meliputi program Anti Pencucian Uang, Pencegahan Pendanaan Terorisme, dan pengendalian internal fungsi pemasaran."
+    "Rangkaian serangan siber melanda sektor keuangan di wilayah Asia menjelang periode libur akhir tahun 2026.",
+    "Reuters mencatat sedikitnya 13 insiden dan pengetatan keamanan siber terjadi di China, India, Jepang, Kamboja, hingga Singapura.",
+    "Insiden tersebut mengakibatkan gangguan perbankan digital, kebocoran data nasabah, hingga pembatasan nilai transaksi antarbank."
    ],
-   "penting": "Penegakan sanksi kepatuhan ini memperlihatkan pengawasan regulator terhadap tata kelola dan operasional perantara perdagangan efek."
+   "penting": "Maraknya gangguan keamanan siber menjadi perhatian investor terkait risiko operasional serta keandalan sistem teknologi pada industri perbankan."
   }
  ]
 }
