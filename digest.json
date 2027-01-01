@@ -1,6 +1,6 @@
 {
- "t": 1798825463.942453,
- "model": "gemini-flash-latest",
+ "t": 1798827419.9611287,
+ "model": "gemini-3.8-flash",
  "items": [
   {
    "title": "Kapan Perdagangan Bursa Pertama di 2027? Cek Jadwalnya",
@@ -9,11 +9,11 @@
    "link": "https://www.cnbcindonesia.com/market/20270101120409-17-799061/kapan-perdagangan-bursa-pertama-di-2027-cek-jadwalnya",
    "cat": "saham",
    "poin": [
-    "Perdagangan saham di Bursa Efek Indonesia kembali dibuka perdana tahun 2027 pada Senin, 4 Januari 2027.",
-    "Namun, bursa akan langsung libur kembali keesokan harinya pada Selasa, 5 Januari 2027 memperingati Isra Mikraj.",
-    "BEI menetapkan total hari perdagangan bursa sepanjang tahun 2027 sebanyak 241 hari operasional."
+    "Perdagangan saham di BEI dibuka pertama kali pada Senin, 4 Januari 2027 setelah libur Tahun Baru.",
+    "Otoritas bursa menetapkan total 241 hari perdagangan aktif sepanjang tahun 2027, dengan 19 hari bursa pada Januari.",
+    "Pada penutupan transaksi tahun 2026, IHSG berakhir menguat 0,60% ke level 5.151,49 dari total 239 hari perdagangan."
    ],
-   "penting": "Kalender bursa membantu investor mengatur jadwal transaksi serta likuiditas portofolio pada awal tahun perdagangan."
+   "penting": "Jadwal operasional bursa menentukan hari efektif transaksi perdagangan saham serta waktu penyelesaian kliring dana bagi para investor."
   },
   {
    "title": "Emiten GOOD Bakal Lepas Sebagian Saham KEJU ke Bel S.A",
@@ -22,24 +22,24 @@
    "link": "https://www.liputan6.com/bisnis/read/8363253/emiten-good-bakal-lepas-sebagian-saham-keju-ke-bel-sa",
    "cat": "saham",
    "poin": [
-    "PT Garudafood Putra Putri Jaya Tbk menyepakati perjanjian divestasi sebagian kepemilikan saham PT Mulia Boga Raya Tbk ke Bel S.A.",
-    "Nilai transaksi serta jumlah saham yang dialihkan masih belum ditetapkan secara final dalam kesepakatan bersyarat tersebut.",
-    "Perseroan menyatakan aksi ini bertujuan memperkuat struktur permodalan tanpa mengubah status GOOD sebagai pemegang saham mayoritas MBR."
+    "PT Garudafood Putra Putri Jaya Tbk menandatangani perjanjian bersyarat untuk menjual sebagian kepemilikan saham di Mulia Boga Raya ke Bel S.A.",
+    "Nilai transaksi dan jumlah saham yang dilepas belum ditetapkan karena masih menunggu pemenuhan persyaratan dalam perjanjian.",
+    "Garudafood tetap berposisi sebagai pemegang saham mayoritas dan bertindak sebagai pengendali bersama Mulia Boga Raya setelah transaksi tuntas."
    ],
-   "penting": "Transaksi ini mempengaruhi struktur kepemilikan anak usaha GOOD dan modal kerja perseroan ke depan."
+   "penting": "Rencana transaksi ini mempengaruhi kepemilikan saham pada emiten KEJU serta menambah struktur permodalan pengembangan usaha emiten GOOD."
   },
   {
-   "title": "Menkeu Tulis Surat Tangan untuk Anak Buah, Bicara APBN 2026",
-   "publisher": "CNN Indonesia",
-   "ts": 1798795083.0,
-   "link": "https://www.cnnindonesia.com/ekonomi/20270101150952-78-1445218/menkeu-tulis-surat-tangan-untuk-anak-buah-bicara-apbn-2026",
+   "title": "Rp 382 T Mengalir ke 25 Kawasan Ekonomi, Serap 302 Ribu Tenaga Kerja",
+   "publisher": "detikFinance",
+   "ts": 1798810732.0,
+   "link": "https://finance.detik.com/industri/d-8823522/rp-382-t-mengalir-ke-25-kawasan-ekonomi-serap-302-ribu-tenaga-kerja",
    "cat": "makro",
    "poin": [
-    "Menteri Keuangan Suahasil Nazara menuliskan surat tangan refleksi pelaksanaan APBN 2026 kepada seluruh jajaran kementeriannya.",
-    "Menkeu mengapresiasi kinerja jajarannya dalam menjaga kredibilitas anggaran di tengah dinamika perekonomian global maupun domestik.",
-    "Jajaran Kemenkeu diminta mempersiapkan diri untuk kembali mengawal pengelolaan keuangan negara serta implementasi APBN 2027."
+    "Realisasi investasi kumulatif pada 25 Kawasan Ekonomi Khusus telah mencapai Rp382,1 triliun dengan penyerapan sekitar 302 ribu tenaga kerja.",
+    "Pemerintah mengarahkan percepatan operasional KEK Tanjung Sauh seluas 840,7 hektare di Batam untuk kawasan logistik dan industri energi.",
+    "Hingga kuartal-III 2026, akumulasi investasi di KEK Tanjung Sauh menembus Rp7,22 triliun dan mempekerjakan sebanyak 1.787 orang."
    ],
-   "penting": "Kinerja dan kedisiplinan eksekusi APBN menjadi indikator penting stabilitas fiskal bagi pelaku pasar modal."
+   "penting": "Realisasi investasi kawasan ekonomi memberikan indikator langsung mengenai laju penyerapan modal riil dan perkembangan infrastruktur industri nasional."
   },
   {
    "title": "BI Wanti-wanti Risiko Global Masih Bayangi Ekonomi RI",
@@ -48,11 +48,11 @@
    "link": "https://www.cnnindonesia.com/ekonomi/20270101183657-78-1445278/bi-wanti-wanti-risiko-global-masih-bayangi-ekonomi-ri",
    "cat": "global",
    "poin": [
-    "Gubernur BI Destry Damayanti mengingatkan eskalasi geopolitik dan ketidakpastian keuangan global masih menjadi risiko perekonomian domestik.",
-    "BI mendorong percepatan investasi proyek strategis BPI Danantara guna menarik modal asing serta memperkuat cadangan devisa.",
-    "Bank sentral memprioritaskan stabilitas nilai tukar rupiah dan penyaluran kredit makroprudensial ke sektor prioritas seperti UMKM."
+    "Bank Indonesia menyatakan ketidakpastian sektor keuangan dan eskalasi geopolitik global masih menjadi sumber risiko utama perekonomian nasional.",
+    "Gubernur BI Destry Damayanti mendorong akselerasi investasi proyek Danantara guna menarik modal asing dan menjaga cadangan devisa.",
+    "Bank sentral memprioritaskan kebijakan stabilitas nilai tukar rupiah dan penyaluran kredit perbankan ke sektor prioritas seperti UMKM."
    ],
-   "penting": "Arah kebijakan moneter dan stabilitas rupiah mempengaruhi arus dana asing serta biaya dana korporasi."
+   "penting": "Arah kebijakan stabilitas moneter Bank Indonesia mempengaruhi pergerakan kurs rupiah, likuiditas kredit, serta stabilitas pasar keuangan domestik."
   },
   {
    "title": "Binance Wallet Stop Sementara Pengirimin Kripto Pasca Insiden Relay",
@@ -61,11 +61,11 @@
    "link": "https://www.cnbcindonesia.com/market/20270101203356-17-799126/binance-wallet-stop-sementara-pengirimin-kripto-pasca-insiden-relay",
    "cat": "kripto",
    "poin": [
-    "Binance Wallet menghentikan operasional jembatan lintas rantai Relay menyusul adanya insiden keamanan pada protokol tersebut.",
-    "Pihak dompet memblokir kontrak bermasalah dan mengimbau pengguna segera mencabut izin otorisasi protokol terkait.",
-    "Investigasi internal Binance menyatakan tidak ada aset pengguna dompet mereka yang hilang dalam peristiwa tersebut."
+    "Binance Wallet menghentikan sementara operasional jembatan lintas rantai Relay akibat adanya insiden keamanan pada protokol tersebut.",
+    "Pihak pengelola memblokir kontrak terkait dan mengimbau pengguna mencabut persetujuan izin akses melalui fitur manajemen otorisasi.",
+    "Pemeriksaan internal Binance Wallet menunjukkan tidak ada kehilangan aset pada para pengguna layanan jembatan lintas rantai."
    ],
-   "penting": "Keamanan protokol jembatan lintas rantai mempengaruhi mitigasi risiko penyimpanan dan transfer aset kripto investor."
+   "penting": "Insiden keamanan pada protokol transfer antarjaringan mempengaruhi kelancaran likuiditas transaksi dan operasional aset kripto bagi pengguna."
   },
   {
    "title": "Perdana Dikawal DSI, 58.000 Ton Batu Bara PTBA Diekspor ke Bangladesh",
@@ -74,24 +74,24 @@
    "link": "https://www.cnbcindonesia.com/news/20270101154232-4-799101/perdana-dikawal-dsi-58000-ton-batu-bara-ptba-diekspor-ke-bangladesh",
    "cat": "komoditas",
    "poin": [
-    "PT Danantara Sumberdaya Indonesia meresmikan portal ekspor satu pintu NADI mulai 1 Januari 2027.",
-    "Komoditas dari Pelabuhan Tarahan tersebut ditujukan untuk mencukupi bahan bakar pembangkit listrik tenaga uap Bangladesh.",
-    "Sistem NADI bertugas memverifikasi dokumen kontrak ekspor batu bara, sawit, dan ferroalloy sebelum diteruskan ke Bea Cukai."
+    "Pemerintah resmi mengaktifkan sistem perizinan satu pintu melalui portal National Data and Intelligence untuk ekspor komoditas strategis.",
+    "Sebagai pengiriman perdana sistem ini, PT Bukit Asam Tbk mengekspor 58.000 metrik ton batu bara menuju Bangladesh.",
+    "Direktur Utama DSI Luke Thomas Mahony menyatakan nilai ekspor batu bara, sawit, dan ferroalloy melebihi US$60 miliar sepanjang 2025."
    ],
-   "penting": "Perubahan alur birokrasi ekspor mempengaruhi kelancaran operasional logistik dan penjualan komoditas emiten tambang terkait."
+   "penting": "Penerapan sistem pengawasan ekspor terpadu mempengaruhi mekanisme kepatuhan administrasi serta kelancaran distribusi komoditas emiten tambang seperti PTBA."
   },
   {
-   "title": "Uji Coba Portal NADI, DSI Catat 500 Eksportir dan 3 Juta Ton Komoditas",
-   "publisher": "CNBC Indonesia",
-   "ts": 1798788659.0,
-   "link": "https://www.cnbcindonesia.com/news/20270101131059-4-799065/uji-coba-portal-nadi-dsi-catat-500-eksportir-dan-3-juta-ton-komoditas",
-   "cat": "komoditas",
+   "title": "Tipu-tipu Transaksi Kripto hingga Rp 22 Triliun, Pria 25 Tahun Ditangkap",
+   "publisher": "detikFinance",
+   "ts": 1798815667.0,
+   "link": "https://finance.detik.com/fintech/d-8823574/tipu-tipu-transaksi-kripto-hingga-rp-22-triliun-pria-25-tahun-ditangkap",
+   "cat": "kripto",
    "poin": [
-    "Uji coba portal NADI oleh DSI mencatatkan pendaftaran hampir 500 eksportir dalam waktu dua pekan.",
-    "Volume komoditas ekspor strategis yang melewati tahap pemeriksaan pelabuhan mencapai lebih dari 3 juta ton.",
-    "Sistem ini memvalidasi tiga komoditas utama bernilai di atas US$60 miliar pada 2025, yakni batu bara, sawit, dan ferroalloy."
+    "Otoritas Kamboja menahan seorang pria warga Korea Utara terkait dugaan penipuan online dan pencucian uang kripto US$1,2 miliar.",
+    "Tersangka berusia 25 tahun bernama Tong Kang Ryok diketahui memasuki wilayah Kamboja menggunakan dokumen paspor palsu asal Laos.",
+    "Kepolisian menyita uang tunai senilai lebih dari US$768.000 beserta dua unit kendaraan bermotor sebagai barang bukti kasus."
    ],
-   "penting": "Efektivitas verifikasi sistem NADI berdampak pada standardisasi pelaporan serta kepatuhan administrasi ekspor komoditas nasional."
+   "penting": "Tindakan penegakan hukum terhadap manipulasi aset digital menunjukkan besarnya risiko keamanan siber pada ekosistem transaksi kripto global."
   }
  ]
 }
